@@ -1,0 +1,13 @@
+oes_capture_row,stored_channel_name,session1_2026-12-02_nm,session2_2026-12-09_nm,note
+1,Ar 1 reference,750.6,750.6,argon reference line
+2,F-2,685.3,685.3,fluorine window
+3,OH-related,336.9,336.9,name is stale; likely the nitrogen 337 nm band (air/leak indicator) - unconfirmed
+4,F 1 emission,703.4,703.4,main fluorine window
+5,H-alpha,656.5,656.5,hydrogen (water) window
+6,H-beta,179.8,700.6,"S1: 179.8 nm = dead channel (~25 counts, ignore). S2: live"
+7,CO-related1,297.7,297.7,
+8,SiF candidate,439.4,439.4,
+9,CO-related2,179.8,451.0,"S1: 179.8 nm = dead channel (ignore). S2: live"
+10,CH-related,387.2,387.2,name is stale; possibly a CN band - unconfirmed
+11,Ar,706.9,706.9,argon partner for the F lines
+12,Ar/Siox,420.0,420.0,argon blue line
