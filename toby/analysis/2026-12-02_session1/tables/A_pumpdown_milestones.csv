@@ -1,0 +1,23 @@
+milestone,time_pc,min_after_MECH1_start,value,note
+Vent valve VE05 opened,10:12:43.7,-3.67,,logged; open for 5 s
+MECH1 start (Pump Contactor TRUE),10:16:23.7,0.0,,logged
+PRES2 leaves the 9.999 Torr clamp,10:16:43.7,0.33,<9.999 Torr,logged
+PRES2 first reading <= 1 Torr,10:16:56.7,0.55,1 Torr,
+PRES2 first reading <= 0.1 Torr,10:17:17.7,0.9,0.1 Torr,
+PRES2 first reading <= 0.01 Torr,10:19:38.8,3.25,0.01 Torr,
+PRES2 first reading <= 0.005 Torr,10:25:44.8,9.35,0.005 Torr,5e-3 Torr is the bottom of the gauge's rated range
+PRES2 first reading <= 0.002 Torr,10:36:05.0,19.69,0.002 Torr,
+PRES2 first reading <= 0.001 Torr,10:43:12.0,26.8,0.001 Torr,
+PRES2 31-s median <= 1e-3 Torr,10:44:10.0,27.77,1e-3 Torr,noise-robust version
+PRES2 first single reading at the 5.0e-4 clamp,10:45:31.1,29.12,5.0e-4 Torr,one sample only (noise)
+PRES2 starts to rise (inferred: AV1 closed),10:47:55.1,31.52,peak 1.47e-03 Torr at 10:48:03.1,inferred
+PRES2 pinned at the 5.0e-4 clamp from here (inferred: GV1 opened / turbo started),10:48:23.1,31.99,5.0e-4 Torr,inferred
+PRES1 starts to read (gauge isolation opened),10:51:22.2,34.98,peak 2.64e-02 Torr,logged signature
+PRES1 <= 0.001 Torr,10:52:58.2,36.58,0.001 Torr,
+PRES1 <= 0.0005 Torr,10:54:40.2,38.27,0.0005 Torr,
+PRES1 <= 0.0003 Torr,10:58:51.3,42.46,0.0003 Torr,SOP base-pressure criterion
+PRES1 <= 0.0002 Torr,11:03:15.3,46.86,0.0002 Torr,
+PRES1 <= 0.0001 Torr,11:17:30.5,61.11,0.0001 Torr,
+PRES1 last valid reading (gauge isolation closed),11:18:29.5,62.1,9.715e-05 Torr,base pressure at hand-off
+Gas valves open (recipe start),11:28:56.6,72.55,,logged
+ICP on,11:32:01.7,75.63,,logged

@@ -1,0 +1,77 @@
+S1 event mapped to B1/S3 ICP-clock seconds under each "chamber clock":
+  ICP-on time                                                  189-  232 s | seconds of trace after window end at 240/270/300/330:     8    38    68    98
+  RF energy (20 W x 166 s bias-only counted, 120 W after)      217-  260 s | seconds of trace after window end at 240/270/300/330:   -20    10    40    70
+  gas-on time                                                  234-  277 s | seconds of trace after window end at 240/270/300/330:   -37    -7    23    53
+  any-plasma time (bias-only counted in full)                  355-  398 s | seconds of trace after window end at 240/270/300/330:  -158  -128   -98   -68
+S1 time at which 76.6 nm would remain (148.6 nm start, S2 rate): 96.0 s -> S1 trace from there onward is the thickness-matched preview of S3
+S1 blue minima at 105-142 s correspond to remaining oxide 70 to 42 nm -> in S3 at 9 to 46 s (inside startup transient)
+S1 event amplitude (drift-corrected ramp fit) and ramp width s: {'703.4': np.float64(-0.244), '685.3': np.float64(-0.215), '387.2': np.float64(0.6940000000000001)} {'703.4': np.float64(37.599999999999994), '685.3': np.float64(42.5), '387.2': np.float64(37.30000000000001)}
+Injection of the S1 event shape into the S2 trace (S2 extended past 120 s by assumption):
+ extension  onset  ramp_end  size  ruleA_call  ruleB_call  ruleC_022
+     flat     60        98  1.00       90.52       90.52      95.02
+     flat     60        98  0.75      104.02       98.02        NaN
+     flat     60        98  0.50         NaN         NaN        NaN
+     flat     70       108  1.00      104.02       98.02     107.02
+     flat     70       108  0.75      110.02      107.02        NaN
+     flat     70       108  0.50         NaN         NaN        NaN
+     flat     80       118  1.00      111.52      107.02     120.52
+     flat     80       118  0.75      126.52      111.52        NaN
+     flat     80       118  0.50         NaN         NaN        NaN
+     flat     90       128  1.00      123.52      116.02     129.52
+     flat     90       128  0.75      131.02      123.52        NaN
+     flat     90       128  0.50         NaN         NaN        NaN
+     flat    100       138  1.00      132.52      126.52     140.02
+     flat    100       138  0.75      141.52      129.52        NaN
+     flat    100       138  0.50         NaN         NaN        NaN
+     flat    110       148  1.00      143.02      132.52     150.52
+     flat    110       148  0.75      150.52      138.52        NaN
+     flat    110       148  0.50         NaN      149.02        NaN
+     flat    130       168  1.00      162.52      152.02     170.02
+     flat    130       168  0.75      171.52      158.02        NaN
+     flat    130       168  0.50         NaN         NaN        NaN
+     flat    150       188  1.00      182.02      171.52     189.52
+     flat    150       188  0.75      191.02      177.52        NaN
+     flat    150       188  0.50         NaN      188.02        NaN
+    drift     60        98  1.00       90.52       90.52      95.02
+    drift     60        98  0.75      104.02       98.02        NaN
+    drift     60        98  0.50         NaN         NaN        NaN
+    drift     70       108  1.00      104.02       98.02     107.02
+    drift     70       108  0.75      110.02      107.02        NaN
+    drift     70       108  0.50         NaN         NaN        NaN
+    drift     80       118  1.00      111.52      107.02     120.52
+    drift     80       118  0.75      126.52      111.52        NaN
+    drift     80       118  0.50         NaN         NaN        NaN
+    drift     90       128  1.00      123.52      116.02     132.52
+    drift     90       128  0.75      132.52      123.52        NaN
+    drift     90       128  0.50         NaN         NaN        NaN
+    drift    100       138  1.00      134.02      126.52        NaN
+    drift    100       138  0.75      143.02      131.02        NaN
+    drift    100       138  0.50         NaN         NaN        NaN
+    drift    110       148  1.00      144.52      134.02        NaN
+    drift    110       148  0.75      153.52      140.02        NaN
+    drift    110       148  0.50         NaN         NaN        NaN
+    drift    130       168  1.00      164.02      153.52        NaN
+    drift    130       168  0.75      174.52      159.52        NaN
+    drift    130       168  0.50         NaN         NaN        NaN
+    drift    150       188  1.00      185.02      173.02        NaN
+    drift    150       188  0.75         NaN      179.02        NaN
+    drift    150       188  0.50         NaN         NaN        NaN
+no-event false calls on extended S2 (should be None): {'flat': (None, None), 'drift': (None, None)}
+S2 ratio 703.4/706.9: baseline 30-60 0.649 ; 100-120 0.6999 => rule A needs a 16.5 % drop from the 100-120 s level; S1 event gave -24.4 % raw 703.4, -19.3 % in the ratio
+S1 703.4/387.2: 10-30 s 0.214 30-60 0.232 min of 60-185 s 0.243 (rule C cutoff 0.22) ; S2 60-120 min 0.386
+S2 levels at 100-120 s (counts): {'703.4': 2577, '685.3': 2251, '387.2': 5683, '706.9': 3676, '750.6': 22047, '336.9': 8732, '420.0': 25184, '451.0': 10049}
+S1 levels just before its event (158-188 s): {'703.4': 2784, '685.3': 2836, '387.2': 8767, '706.9': 3516, '750.6': 20099, '336.9': 16543, '420.0': 24578}
+  703.4: expect 2577 -> 1948 counts (-24 %, -629 counts) over ~38 s = -17 counts/s; S1 actual -645 counts
+  685.3: expect 2251 -> 1767 counts (-22 %, -484 counts) over ~42 s = -11 counts/s; S1 actual -568 counts
+  387.2: expect 5683 -> 9627 counts (+69 %, +3944 counts) over ~37 s = +106 counts/s; S1 actual +5805 counts
+  startup-only drift in S2 703.4: 10-30 -> 30-60 -> 60-90 -> 90-120 : [3183, 2673, 2521, 2571]
+  startup-only drift in S2 685.3: 10-30 -> 30-60 -> 60-90 -> 90-120 : [2659, 2293, 2169, 2237]
+  startup-only drift in S2 387.2: 10-30 -> 30-60 -> 60-90 -> 90-120 : [7731, 6902, 6322, 5776]
+S2 20 s block medians (the no-clear reference):
+           703.4   685.3   387.2    750.6
+0-20     3499.0  2865.0  8672.0  31086.0
+20-40    2953.0  2488.0  7293.0  27306.0
+40-60    2626.0  2259.0  6782.0  23483.0
+60-80    2522.0  2170.0  6380.0  21908.0
+80-100   2517.0  2183.0  6038.0  21605.0
+100-120  2576.0  2252.0  5692.0  22044.0

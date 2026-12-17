@@ -1,0 +1,112 @@
+{
+ "post_event_total_change_pct": {
+  "ar750": 19.709868906552042,
+  "ar707": 15.512896271070842,
+  "cf4_flow": 15.874608754836995,
+  "gauge": -9.773312503779241,
+  "F703_707": -19.465413771437323,
+  "F685_750": -34.13898493301664
+ },
+ "corr_block_slopes_ar750_flow": -0.028398106469754925,
+ "corr_block_slopes_ar750_gauge": -0.3248492927778159,
+ "late_slow_step": [
+  {
+   "series": "387.2/336.9",
+   "width_s": 40,
+   "limit_fw": 1.45,
+   "max_abs_fitted": 1.02,
+   "most_negative": -1.02,
+   "absorbed_med": 0.9
+  },
+  {
+   "series": "387.2/336.9",
+   "width_s": 110,
+   "limit_fw": 3.35,
+   "max_abs_fitted": 1.8,
+   "most_negative": -1.8,
+   "absorbed_med": 0.96
+  },
+  {
+   "series": "387.2/336.9",
+   "width_s": 180,
+   "limit_fw": 6.23,
+   "max_abs_fitted": 3.94,
+   "most_negative": -2.99,
+   "absorbed_med": 0.98
+  },
+  {
+   "series": "685.3/706.9",
+   "width_s": 40,
+   "limit_fw": 0.98,
+   "max_abs_fitted": 0.7,
+   "most_negative": -0.63,
+   "absorbed_med": 0.9
+  },
+  {
+   "series": "685.3/706.9",
+   "width_s": 110,
+   "limit_fw": 2.0,
+   "max_abs_fitted": 1.84,
+   "most_negative": -1.84,
+   "absorbed_med": 0.96
+  },
+  {
+   "series": "685.3/706.9",
+   "width_s": 180,
+   "limit_fw": 3.89,
+   "max_abs_fitted": 3.7,
+   "most_negative": -3.7,
+   "absorbed_med": 0.98
+  },
+  {
+   "series": "685.3/750.6",
+   "width_s": 40,
+   "limit_fw": 0.81,
+   "max_abs_fitted": 0.65,
+   "most_negative": -0.6,
+   "absorbed_med": 0.9
+  },
+  {
+   "series": "685.3/750.6",
+   "width_s": 110,
+   "limit_fw": 1.59,
+   "max_abs_fitted": 1.67,
+   "most_negative": -1.67,
+   "absorbed_med": 0.96
+  },
+  {
+   "series": "685.3/750.6",
+   "width_s": 180,
+   "limit_fw": 3.34,
+   "max_abs_fitted": 2.79,
+   "most_negative": -2.79,
+   "absorbed_med": 0.98
+  },
+  {
+   "series": "703.4/706.9",
+   "width_s": 40,
+   "limit_fw": 0.78,
+   "max_abs_fitted": 0.73,
+   "most_negative": -0.54,
+   "absorbed_med": 0.9
+  },
+  {
+   "series": "703.4/706.9",
+   "width_s": 110,
+   "limit_fw": 1.61,
+   "max_abs_fitted": 1.65,
+   "most_negative": -1.22,
+   "absorbed_med": 0.96
+  },
+  {
+   "series": "703.4/706.9",
+   "width_s": 180,
+   "limit_fw": 3.36,
+   "max_abs_fitted": 3.53,
+   "most_negative": -1.55,
+   "absorbed_med": 0.98
+  }
+ ],
+ "rate_floor_if_cleared_by_rf_off_icp_only": 10.742168674698794,
+ "rate_floor_if_cleared_total_plasma": 8.965309200603318
+}

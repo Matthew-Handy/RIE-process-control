@@ -1,0 +1,54 @@
+S1 first RF1, first RF2, first subsequent RF1 false 2026-12-02 11:32:01.700000 2026-12-02 11:29:15.700000 2026-12-02 11:45:50.900000
+S1 train first half elapsed slope/intercept [3.810000e-03 2.517133e+01] second half RMSE sccm 1.2423
+S1 train first half integral slope/intercept [ 0.18577 25.14851] second half RMSE sccm 0.5636
+time vs integral correlation 0.986959
+S1 RF forward vs set mismatches, reflected unique
+1 0 1
+2 0 1
+empty OES Channel F 1 emission
+empty OES Channel F-2
+empty OES Channel H-beta
+empty OES Channel CO-related1
+RF1 forward power in Watts 240 2026-12-09 11:41:47 2026-12-09 11:43:47 [100.]
+RF2 forward power in Watts 242 2026-12-09 11:41:47 2026-12-09 11:43:47 [20.]
+Process Pressure S1 full 829 mean sd min max [8.2953, 0.616, 6.7128, 9.5045]
+Process Pressure S1 120 mean sd min max [8.7948, 0.3874, 7.4704, 9.1513]
+Process Pressure S2 120 mean sd min max [7.2686, 0.3312, 6.3438, 7.9152]
+MFC04 flow measurement S1 full 829 mean sd min max [27.2655, 1.5734, 25.0839, 30.4965]
+MFC04 flow measurement S1 120 mean sd min max [25.3743, 0.1182, 25.0839, 25.5614]
+MFC04 flow measurement S2 120 mean sd min max [25.0967, 0.0025, 25.0849, 25.1004]
+MFC01 flow measurement S1 full 829 mean sd min max [6.0074, 0.3217, 5.5284, 6.6687]
+MFC01 flow measurement S1 120 mean sd min max [5.6179, 0.0307, 5.5284, 5.6608]
+MFC01 flow measurement S2 120 mean sd min max [5.5733, 0.0083, 5.54, 5.5923]
+PRES1 rise Torr/s 0.0001268437718552036
+ratios in order 703.4/706.9, 685.3/750.6, 387.2/336.9
+S1
+disk samples 553 median/max step s [1.5   1.503]
+30 60 median ratios [0.797, 0.1444, 0.5474]
+60 90 median ratios [0.807, 0.1442, 0.5126]
+90 120 median ratios [0.8067, 0.1444, 0.5108]
+158 188 median ratios [0.7975, 0.1407, 0.5317]
+226 256 median ratios [0.6133, 0.1094, 0.8191]
+relative cutoff 0.71733 5s confirmation 207.82 8/10/12% sweep [203.32, 207.82, 207.82]
+baseline sensitivity 30 60 207.82
+baseline sensitivity 45 60 207.82
+baseline sensitivity 50 60 207.82
+late rearm 300-330 baseline, arm 330 584.32
+lagged median 8/10/12% sweep [203.32, 207.82, 207.82] late after 330 None
+pre/post % [-23.1, -22.27, 54.06]
+S2
+disk samples 80 median/max step s [1.5   1.509]
+30 60 median ratios [0.649, 0.0948, 0.7908]
+60 90 median ratios [0.6874, 0.0994, 0.7009]
+90 120 median ratios [0.698, 0.1019, 0.6562]
+relative cutoff 0.58413 5s confirmation None 8/10/12% sweep [None, None, None]
+baseline sensitivity 30 60 None
+baseline sensitivity 45 60 None
+baseline sensitivity 50 60 None
+S1 fixed cutoff on this run 66.52
+lagged median 8/10/12% sweep [None, None, None] late after 330 None
+plan before after removed rate [167.984  76.726  91.258  45.629]
+all before after removed rate [167.032  76.62   90.412  45.206]
+omit 9 before after removed rate [167.855  77.562  90.292  45.146]
+W2 local predictions s [99.6, 98.06, 104.08, 97.83, 107.77, 109.28, 119.48, 90.9, 90.73]
+W2 pooled predictions s [100.59, 100.95, 103.01, 99.21, 101.52, 109.21, 112.17, 96.9, 91.69]

@@ -1,0 +1,65 @@
+target,nm,spectrum,window_mean,max_within_8nm
+O I 777.19/777.42/777.54,777.4,Sept14_MidBackside_100ms,-32.9,139.0
+O I 777.19/777.42/777.54,777.4,Lab3_after_start_N2rich_100ms,1343.9,5102.0
+O I 777.19/777.42/777.54,777.4,Lab3_10min_100ms,443.0,3071.0
+O I 777.19/777.42/777.54,777.4,Lab3_end_100ms,104.3,2232.0
+O I 844.64,844.6,Sept14_MidBackside_100ms,80.7,211.0
+O I 844.64,844.6,Lab3_after_start_N2rich_100ms,967.3,1993.0
+O I 844.64,844.6,Lab3_10min_100ms,1148.3,2724.0
+O I 844.64,844.6,Lab3_end_100ms,975.9,2626.0
+Ar I 811.53,811.5,Sept14_MidBackside_100ms,530.4,585.0
+Ar I 811.53,811.5,Lab3_after_start_N2rich_100ms,5272.0,5849.0
+Ar I 811.53,811.5,Lab3_10min_100ms,7541.6,8379.0
+Ar I 811.53,811.5,Lab3_end_100ms,6858.1,7659.0
+Si I 288.16,288.2,Sept14_MidBackside_100ms,14.4,102.0
+Si I 288.16,288.2,Lab3_after_start_N2rich_100ms,851.0,5592.0
+Si I 288.16,288.2,Lab3_10min_100ms,1612.6,3760.0
+Si I 288.16,288.2,Lab3_end_100ms,1957.0,3240.0
+Si I 251.6 group,251.6,Sept14_MidBackside_100ms,-34.9,56.0
+Si I 251.6 group,251.6,Lab3_after_start_N2rich_100ms,9.7,79.0
+Si I 251.6 group,251.6,Lab3_10min_100ms,24.4,115.0
+Si I 251.6 group,251.6,Lab3_end_100ms,22.9,88.0
+CO Angstrom 451.1,451.1,Sept14_MidBackside_100ms,142.0,182.0
+CO Angstrom 451.1,451.1,Lab3_after_start_N2rich_100ms,9609.0,9857.0
+CO Angstrom 451.1,451.1,Lab3_10min_100ms,6580.3,6910.0
+CO Angstrom 451.1,451.1,Lab3_end_100ms,5405.7,5876.0
+CO Angstrom 483.5,483.5,Sept14_MidBackside_100ms,37.3,128.0
+CO Angstrom 483.5,483.5,Lab3_after_start_N2rich_100ms,6038.4,6325.0
+CO Angstrom 483.5,483.5,Lab3_10min_100ms,4000.6,5021.0
+CO Angstrom 483.5,483.5,Lab3_end_100ms,2838.0,4830.0
+CO Angstrom 519.8,519.8,Sept14_MidBackside_100ms,95.4,204.0
+CO Angstrom 519.8,519.8,Lab3_after_start_N2rich_100ms,4442.7,5114.0
+CO Angstrom 519.8,519.8,Lab3_10min_100ms,3420.6,3951.0
+CO Angstrom 519.8,519.8,Lab3_end_100ms,2463.0,2895.0
+N2+ 1st neg 391.44,391.44,Sept14_MidBackside_100ms,34.0,112.0
+N2+ 1st neg 391.44,391.44,Lab3_after_start_N2rich_100ms,19425.9,60000.0
+N2+ 1st neg 391.44,391.44,Lab3_10min_100ms,29489.0,60000.0
+N2+ 1st neg 391.44,391.44,Lab3_end_100ms,7393.3,16472.0
+F I 712.79,712.8,Sept14_MidBackside_100ms,7.9,119.0
+F I 712.79,712.8,Lab3_after_start_N2rich_100ms,2061.6,2156.0
+F I 712.79,712.8,Lab3_10min_100ms,1331.3,2398.0
+F I 712.79,712.8,Lab3_end_100ms,344.3,1788.0
+F I 739.87,739.87,Sept14_MidBackside_100ms,71.1,226.0
+F I 739.87,739.87,Lab3_after_start_N2rich_100ms,3064.3,5031.0
+F I 739.87,739.87,Lab3_10min_100ms,1894.0,3572.0
+F I 739.87,739.87,Lab3_end_100ms,1213.9,2552.0
+"N2 1st pos (6,3) 662.36",662.36,Sept14_MidBackside_100ms,21.7,92.0
+"N2 1st pos (6,3) 662.36",662.36,Lab3_after_start_N2rich_100ms,7471.4,8969.0
+"N2 1st pos (6,3) 662.36",662.36,Lab3_10min_100ms,2348.6,5385.0
+"N2 1st pos (6,3) 662.36",662.36,Lab3_end_100ms,493.6,3307.0
+"N2 1st pos (2,0) 775.37",775.4,Sept14_MidBackside_100ms,33.4,139.0
+"N2 1st pos (2,0) 775.37",775.4,Lab3_after_start_N2rich_100ms,2569.6,5102.0
+"N2 1st pos (2,0) 775.37",775.4,Lab3_10min_100ms,945.6,3071.0
+"N2 1st pos (2,0) 775.37",775.4,Lab3_end_100ms,413.1,2232.0
+gap near 700 nm,700.5,Sept14_MidBackside_100ms,-0.7,137.0
+gap near 700 nm,700.5,Lab3_after_start_N2rich_100ms,1351.3,2481.0
+gap near 700 nm,700.5,Lab3_10min_100ms,1026.9,2929.0
+gap near 700 nm,700.5,Lab3_end_100ms,367.4,1887.0
+gap near 680-682 nm,681.5,Sept14_MidBackside_100ms,-10.1,124.0
+gap near 680-682 nm,681.5,Lab3_after_start_N2rich_100ms,2433.0,6251.0
+gap near 680-682 nm,681.5,Lab3_10min_100ms,1090.1,2744.0
+gap near 680-682 nm,681.5,Lab3_end_100ms,282.7,1288.0
+Ar II 434.81,434.8,Sept14_MidBackside_100ms,153.9,481.0
+Ar II 434.81,434.8,Lab3_after_start_N2rich_100ms,12150.1,13403.0
+Ar II 434.81,434.8,Lab3_10min_100ms,7885.4,9822.0
+Ar II 434.81,434.8,Lab3_end_100ms,7090.0,10159.0

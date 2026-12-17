@@ -1,0 +1,19 @@
+=== b01 load / align ===
+trend : 2567 points, 11:26:44.500000 .. 11:48:07.500000, dt unique = [500] ms
+disk log: 856 rows, 11:26:44.519034 .. 11:48:07.019562, dt median 1.499 s (min 1.496, max 1.502); gaps > 2 s: 0
+datalog : 43620 rows, 2026-12-02 00:00:00.100000 .. 2026-12-02 12:07:08.100000, dt median 1.000 s, gaps > 2 s: 0
+disk log vs trend: nearest-point time offset median +0.019 s; max |value difference| over used channels = 0.005 counts (trend export rounds to 0.01) -> disk log = every 3rd trend point
+datalog OES: 0.1 % consecutive repeats; 100.0 % of its 750.6 nm values are exact trend values -> sample-held copy, NOT an independent measurement
+datalog OES columns non-NaN from 10:31:23.900000 to 12:07:08.100000
+--- timeline (PC clock) ---
+bias_on_datalog    2026-12-02 11:29:16.700000
+icp_on_datalog     2026-12-02 11:32:01.700000
+rf_off_datalog     2026-12-02 11:45:50.900000
+icp_on_oes         2026-12-02 11:32:01.500000
+rf_off_oes         2026-12-02 11:45:51
+t_on               2026-12-02 11:32:01.500000
+t_off              2026-12-02 11:45:51.250000
+icp_seconds        829.75
+bias-only (RF2 only) phase: 165 s
+ICP + bias plasma duration: 829.8 s = 13.83 min
+minimum mean rate if oxide cleared exactly at RF off: 10.75 nm/min (thickest point 152 nm: 10.99)

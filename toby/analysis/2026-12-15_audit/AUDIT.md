@@ -1,0 +1,100 @@
+> **15 Dec v2 update.** The 120 s W2 recommendation and old schedule below have been replaced. [Current roadmap and premortem](../../research/ENDPOINT_ROADMAP_S03_S10.md) and [S3 plan](../../lab_sessions/SESSION_3_PLAN.md) specify a 120 s gas-only hold followed by 270 s process on expendable W2. Keep the original numerical audit as historical evidence.
+
+# What would prove an automatic oxide endpoint?
+
+**NE490 · 15 December 2026 · FLRIE300-C · two winter plasma runs reviewed**
+
+**Decision.** Keep blanket SiO₂ as the primary demonstration. A repeatable optical transition, a compliant wafer and an automatic stop are three separate results. So far there is one candidate transition, one partial-etch estimate and no verified OES-driven shutdown. The best next use of three hours is to test whether the transition moves earlier on W2 and whether the recipe can see the same data. [Session 3 plan](../../lab_sessions/SESSION_3_PLAN.md) · [Print packet](../../lab_sessions/SESSION_3_PACKET.pdf) · [Student assignment](../../handoff/SESSION_3_CONTROL_ASSIGNMENT.md) · [Rev 6 review text](../../sop_drafts/REV6_ENDPOINT_AND_RECORDS.md)
+
+**Most consequential finding.** A plausible constant ratio threshold learned on Dec 2 calls the Dec 9 run at **66.52 s**. Nine reported thicknesses were still 69–85 nm after nominally 120 s. Even discounting the worst fit, the evidence strongly contradicts an all-site endpoint at that call. Do not transfer an absolute cutoff between these runs.
+
+## Start with the quantity we want to control
+
+For site i, remaining oxide is initial thickness minus the accumulated local removal, bounded below by zero. The first exposed site, the last acceptable site, the largest change in light, the algorithm's declaration and actual RF cessation can occur at five different times. An integrated light signal cannot identify the worst site by itself. A ratio cancels a common multiplicative gain only when the two signals share that gain and additive backgrounds are negligible. A time-varying denominator can create a ratio change on its own.
+
+**Define success before the next wafer.** Record the required sites, maximum residual, allowable Si loss or exposure, independent measurement method, uncertainty, recipe revision, time cap and what counts as a missed or premature call. If residual tolerance is below demonstrated measurement capability, report a detection limit or an unresolved result and obtain better metrology. If silicon loss matters, secure an approved protected step witness and a calibrated step measurement with known initial film and reference geometry, or another validated method. A bare-looking F20 readout cannot bound Si recession.
+
+A useful feasibility check is **latest acceptable oxide removal time ≤ actual RF-off time ≤ earliest Si exposure time + allowed exposure**. Include detection, persistence, command delay and RF decay. On W2, the local-rate model alone spans 28.75 s. If the allowed exposure were 20 s, no global stop time could satisfy those modeled sites. Improve uniformity, change the acceptance criterion with the owner or revisit the model before tuning a threshold. Exposure time translates to depth only with an independently measured Si rate.
+
+## Evidence ledger
+
+| Source | Recomputed or directly observed | Limit on interpretation |
+|---|---|---|
+| Dec 2 DATALOG and OES CSV | RF2 enable precedes RF1 by 166 s. RF1 flag interval 829.2 s. In [158,188) vs [226,256) s, median 703.4/706.9 falls 23.1%, 685.3/750.6 falls 22.3%, 387.2/336.9 rises 54.1%. | These are raw ratio differences in selected windows. Earlier fitted, drift-adjusted amplitudes use a different estimator. No independent clear timestamp. |
+| Dec 9 RF graph | RF1 has 240 positive samples, RF2 242, both spanning displayed 11:41:47–11:43:47. Resolution is whole seconds with repeats. | Neither forward series includes a zero/off edge. Use nominal 120 s. No resolved long bias-only phase. Physical simultaneity, delivered power and exact duration remain open. |
+| Dec 9 F20 CSV and [point 9 image](../../lab_sessions/photos/F20_after_map_pt9_gof0.795_login_blurred_2026-12-09.jpg) | Five selected sites 167.984 → 76.726 nm, loss 91.258 nm, effective 45.63 nm/min. Nine sites 45.21, omitting #9 gives 45.15. Image confirms SiO₂ on Si model, 69.08 nm, fit 0.79544 and visible spectral disagreement. | Remaining eight after-fit scores missing, site pairing inferred, baseline and repeatability undocumented. Dropping #9 changes the mean little. It cannot fix a shared model error. S2 missed the old all-fits-above-0.99 criterion. Treat the estimate as provisional. |
+| Dec 9 OES | 80 disk rows in [0,120), ~1.5 s apart. Four graph-export traces empty including both proposed numerator windows. | Missing export data do not establish a dead TCP link. They defeat reliance on that graph as a full backup. |
+| History | Archive hash check matched 254/254 files. All eight original winter acquisition files match their handoff copies. ZIP file contents matched the unpacked starter pack. SOP working copy matched root Rev 5. | Integrity and duplication checks add zero independent runs. Fall material and derived figures are background. No fall run was promoted to a labeled winter validation. |
+
+## Sixteen questions the earlier plans leave open or frame too narrowly
+
+### Is the signal about the film?
+
+**1. If the oxide disappeared exactly at the S1 transition, how much removal could have happened before ICP?** At the five-site S2 rate, by 188 s the ICP would have removed about 143 nm, leaving only 5.6 nm of the 148.6 nm starting mean for all prior removal. At 226 s it would have removed about 172 nm, already too much. Equal rates, a positive bias-only contribution and a late clear cannot all hold. Use matched B1 runs to test transfer. A 196 s numerical match cannot identify the event.
+
+**2. Does a broad distribution of predicted site times prove a broad optical ramp?** No. Nine local ratios predict 90.7–119.5 s. One pooled nine-site rate predicts 91.7–112.2 s. The local calculation uses the same after-reading twice, in opposite directions. An erroneously high residual also lowers the inferred rate, amplifying the predicted delay. Remeasure #7, #8 and #9, document coordinates and compare both forecasts before scoring. Nine sites do not specify optical weighting.
+
+**3. Is a failed thin-film fit a positive clear label?** No. The [KLA F20 family specifications, p. 2](https://www.kla.com/wp-content/uploads/Filmetrics_Datasheet_-_F20_Q8n.pdf#page=2) list 15 nm as the standard F20 lower range and different ranges for variants. Confirm model, optical stack and local performance with known references. Even a valid below-range indication is distinct from an invalid fit. Obtain an independent thin-film result if needed, for example validated ellipsometry on the same sites. Report “no resolved film at measured sites” only when the reference test supports it.
+
+**4. How much information does a four-minute W2 run buy about late events?** A 210 s run misses the last 16 s of the old window. A 240 s run covers it, at about 149 s possible exposure from the earliest local prediction. The older 270 s proposal implies about 179 s. Neither identifies *when* the film cleared. A 120 s repeat plus a separate control tests the early prediction with lower exposure. It cannot exclude a late event. Keep that limitation explicit.
+
+**5. Could a clean full-thickness repeat still fail to distinguish the hypotheses?** Yes. At the planning rate a 168 nm wafer predicts 221 s, inside the 188–226 s time hypothesis. Seek deliberately separated thickness predictions using inventory and matched preparation. W2 gives that separation but also adds a vent, previous plasma and storage. Treat restart history as a factor. A dedicated first-run Si control is more informative than a second ignition on a presumed bare wafer.
+
+**6. Can final metrology time-stamp the optical event?** No. If a wafer meets the criterion at 120 s after a 95 s call, it might have cleared anywhere before the end. If the question remains decisive, use the reserve session for a matched interruption on one side of predicted onset with measurable residual, or seek independent in-situ thickness data. Pair it with the later timed stop. Report an interval and its between-run assumptions. Do not use event-derived rates to validate that event.
+
+### Would a detector survive a new day?
+
+**7. Can a constant threshold survive even this one negative challenge?** The median primary ratio at 30–60 s was 0.7970 in S1 and 0.6490 in S2. A 10% drop from the first gives 0.71733, already above S2 at arming. With the same 5 s persistence it calls at 66.52 s. This rejects this transfer, without proving that all possible constants fail.
+
+**8. Does per-run normalization remove the drift problem?** Only partly. Freeze a second baseline on S1 at 300–330 s and rearm at 330 s. The same rule calls at 584.32 s. A comparison against the median 45 to 15 s before each sample avoids that late call and still calls at 207.82 s initially. That late segment is a stress test from the same run, not independent bare Si. A rolling reference can also follow a slow clear and miss it. Keep both tests frozen.
+
+**9. Can a recipe reproduce the successful offline calculation?** Unknown. The local FLRIE300-C manual p. 42 specifies CH1–CH10, while the primary reference sits at row 11 with the name Ar. Row number does not establish tag identity. Pages 49 and 52–53 describe conditions and arithmetic, without establishing median history, age checks or an independent timeout. Show the live name-to-value mapping and test the exact predicate in an authorized non-actuating setup. Ask the vendor about supported aliases, history, freshness and a watchdog. Do not rename channels or repurpose pressure control memory.
+
+**10. Which failure is worse than a frozen value above threshold?** A frozen value below it can satisfy a naive persistence timer. Require positive evidence of new source samples and stale-data rejection. Two threshold reads five seconds apart cannot establish uninterrupted truth. Test a short crossing, interrupted crossing, sustained crossing, frozen high and low, missing/invalid denominator, link loss and never-true input. Each case needs recorded expected and actual outcomes, including why the state ended.
+
+**11. Can the old over-etch and cap coexist?** W2's nominal 101 s × 1.3 gives ~131 s. A call at 101 s plus the old 60 s tail requests 161 s even before command latency. The proposed cap would win. A timer behind a blocking Wait For cannot end that wait. Derive a bounded end time from the approved exposure budget, establish a timeout independent of OES and of the blocked step, and verify what physical outputs actually do on both paths.
+
+### What can a process-control student establish?
+
+**12. Was fixed flow twice as stable as PID?** Comparing unequal runs gives pressure SD 0.616 vs 0.331 mTorr. Compare only their first 120 s and it becomes 0.387 vs 0.331, with means 8.795 vs 7.269. MFC04 SD still changes from 0.118 to 0.0025 sccm in the recorded signals. Differences in gauge, pressure, preparation, bias history and log format prevent a causal PID claim. Compare matched windows on future runs and record actual settings.
+
+**13. Can a pressure-integral fit identify the controller?** Integrated nominal error correlates 0.987 with elapsed time. Fitting the first half of S1 and predicting the second gives MFC04 RMSE 0.564 sccm using integrated error versus 1.242 using time alone. The integral proxy predicts better here. Flow readback, assumed 10 mTorr command and one trajectory do not identify firmware gains or units. The student's highest-value contribution is independently verifying what the controller saw and when. No tuning required.
+
+**14. Does an exact match to commanded forward power prove what the field is?** No. Both S1 forward fields equal their setpoints during RF1 enable, and each reflected field has one unique value. S2 graph channels are flat too. These could reflect quantization, a copied command or real regulation. Record aligned screen, tag definition and DC bias. Use enable and independent light edges for timing, and label delivered power unknown. The S2 note that reflected columns never existed is inaccurate for S1.
+
+**15. Is the gas-load conversion in S2 consistent?** No. For 11:30:30–11:31:20 the average-per-second PRES1 slope is 1.268×10⁻⁴ Torr/s. Using the earlier *hypothetical* 20 L yields 0.00254 Torr·L/s. At equal reference temperature, 1 sccm = 760 × 0.001 / 60 = 0.01267 Torr·L/s. That is **about 0.20 sccm**, roughly 0.66% of 30.7, versus the report's 0.003 sccm. Actual effective volume, temperature, source, isolation and gauge behavior remain unknown. No leak diagnosis or negligible-impact conclusion follows. Defer further isolation tests to the owner.
+
+**16. Can we prove an automated stop when a timer would have ended the run anyway?** Require the condition, completion of persistence, sequencer transition, stop cause, independent deadline, both RF off markers, optical extinction and wafer result on one clock. The trigger path must precede the deadline by more than timing uncertainty. A timeout, operator intervention, coincident timer or unverified output is a separate outcome. For practical value, record the counterfactual timed end before each trial and compare unnecessary exposure and residual failures.
+
+## Freeze this offline analysis before S3
+
+Use [replay.py](replay.py) and [saved results](results.txt). Python 3.10+, pandas and NumPy. From this folder run `python replay.py`. For another OES Capture disk CSV, supply `--new FILE --on "YYYY-MM-DD HH:MM:SS.s" --seconds N` using independently verified RF timing and a duration excluding shutdown. The input must use the existing wavelength headers. Never connect this script to the tool.
+
+- Primary R = 703.4/706.9. Start checking at 60 s. First sample completing at least 5 elapsed seconds of consecutive R < 0.90 × median R in [30,60) is the call. Secondary comparator uses [t−45,t−15) instead. At the observed disk cadence five qualifying samples span about six seconds. A mid-window break resets persistence. No centered smoothing. Review absolute traces and the two other ratios separately.
+- First RF1 enable at 11:32:01.7 anchors S1. First forward graph timestamp 11:41:47 anchors S2 approximately. Repeated graph times averaged per second before comparing pressure. Disk clocks have decimal precision but instrument latency is uncalibrated. Hundredths here identify rows. They do not measure response accuracy.
+- Both relative rules call S1 at 207.82 s and neither calls S2 before 120 s. With drops of 8%, 10%, 12% the S1 calls are 203.32, 207.82 and 207.82 s. S2 provides only ~60 armed seconds. All choices used existing data. No independent specificity or detection probability can be claimed.
+- Preflight flags missing coverage, gaps over 2 s, nonpositive/nonfinite primary inputs and four identical consecutive primary pairs. These are screening heuristics. Inspect headers, saturation, frozen feeds, scan settings and clock alignment independently. Blank, clipped, stale or censored data never earn a negative-control pass. Saving a full spectrum with verified acquisition continuity is useful for line identity. Chemical labels remain hypotheses.
+- Keep both timing and physical labels for every attempt. Freeze code and acceptance criteria before seeing the next trace. A changed rule gets a new version and needs new prospective tests. Do not drop misses. Report counts by day and wafer, including exclusions with reasons.
+
+## Eight sessions left, 24 hours total
+
+One decision per three-hour slot. Use the [next plan](../../lab_sessions/SESSION_3_PLAN.md) as the timing template. Prioritize a defensible blanket demonstration. Defer patterned PR qualification and extra chemistry until the blanket evidence is complete. Document those remaining use cases as open. Confirm inventory now. The base path consumes W2, four additional oxide wafers (S4, S6, S8, S9) and a separate acceptable Si control, plus a spare if repeating. No inventory is assumed.
+
+| Slot | Experiment or decision | Student evidence and SOP deliverable |
+|---|---|---|
+| 3 | W2 short-clock prediction. Timed and attended. Determine whether recipe inputs are accessible. | Clock and channel audit. Annotate logging section. |
+| 4 | Fresh mapped blanket. Freeze detector and end criteria before exposure. Score a full-thickness timed shadow run. | Equal-duration process plot and activation delay. Complete recipe and tag inventory. |
+| 5 | First-run independently characterized Si control if approved, covering the armed interval including 188–226 s when permitted. Record shorter coverage as censored. | Score any calls. Document false triggers and the metrology decision tree. |
+| 6 | Third prospectively scored oxide day, preferably with a distinct predicted time. If S3 was partial, count only qualifying days. | Results table, site failures, reference behavior and exposure budget. |
+| 7 | Closure slot for missing oxide evidence or approved non-actuating controller tests. Finish fault matrix and owner review before live automation. | Time transitions, test freshness and timeout, draft release limits. |
+| 8 | First attended automatic demonstration only if all gates below pass. Otherwise close the largest missing gate with timed or offline work. | Record actual cause, latency and wafer outcome. Annotate SOP screenshots. |
+| 9 | Independent repeat under frozen conditions, or a first demo if delayed. | Student walks through the draft on saved screens and records ambiguous steps. |
+| 10 | Reserve for failed evidence, confirmation or review. No new process family by default. | Archive raw inputs, figures, adverse cases, signed decisions and a versioned Rev 6 candidate. |
+
+**Decision gates.** Retain the project's minimum of three qualifying oxide days and one adequate independent negative control, now using a fixed rule under comparable B1 conditions. S1 is discovery only. S2 is partial. Each oxide day must have usable data, accepted final sites, a call consistent with the predeclared physical and latency budget, and no unexplained earlier call. Independently constrain clearance with interrupted or independent metrology. The control must receive no call over the claimed interval. These are proposed engineering screens, not statistical qualification.
+
+Before actuation, require documented owner approval, a defined failure response and alarm policy, matching live tags, demonstrated equivalence of the implemented rule, bounded independent shutdown and successful non-actuating fault tests. A read-only list or stopwatch alone does not pass. If native capability is absent, pursue a vendor-supported option early. Keep a timed approved process with offline detection until it is demonstrated. Label operator calls, shadow detections and automatic stops separately. A timed calibration still needs independent rate repeats. Two successful attended stops would be a repeat demonstration within the tested envelope only.
+
+## Review scope and record trail
+
+Recomputed from root Session 1 DATALOG and OES CSV, Session 2 graph exports and OES CSV, and [paired F20 map](../../data/2026-12-09_W2_before_after_map.csv). Cross-checked the [S1 audit](../2026-12-02_session1/C_AUDIT_AND_NEXT_STEPS.md), [S2 interpretation](../2026-12-09_session2/S2_ANALYSIS.md), [S2 notebook](../../lab_sessions/2026-12-09.md), S1 alignment tables, Week 2 deck source, [earlier series](../../research/EXPERIMENT_SERIES_SESSIONS_2-10.md), roadmap, research summaries, student brief and scripts, Rev 5, [Rev 6 log](../../sop_drafts/SOP_REV6_CHANGE_LOG.md), syllabus and [local operation manual](../../handoff/RIE_ProcessControl_StarterPack/reference/FLRIE300C_Operation_Manual_Plasmionique.pdf). Historical materials were checked for provenance and relevant claims, without independently reinterpreting every image, spectrum or literature citation. No hardware was tested. Site authorization and installed behavior remain local decisions.

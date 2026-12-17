@@ -1,0 +1,178 @@
+row,name,stored_nm,instructed_nm,kind,species,line_nm,delta_nm,nist_rel_intensity,Aki_s,upper_level_eV,transition,window_capture,source,plausibility_class,nist_int_num,rank_in_species
+1,Ar 1 reference,750.6,750.3,atomic (NIST ASD),Ar I,751.4652,0.865,15000,40000000.0,13.273,3s2.3p5.(2P*<3/2>).4s 2[3/2]* J=1 - 3s2.3p5.(2P*<3/2>).4p 2[1/2] J=0,0.803,NIST ASD v5 lines query (fetched 2026-12-02),1,15000.0,2.0
+1,Ar 1 reference,750.6,750.3,atomic (NIST ASD),F I,751.4919,0.892,900,6540000.0,14.4,2s2.2p4.(3P).3s 4P J=1/2 - 2s2.2p4.(3P).3p 4P* J=1/2,0.796,NIST ASD v5 lines query (fetched 2026-12-02),1,900.0,3.0
+1,Ar 1 reference,750.6,750.3,atomic (NIST ASD),Ar I,750.3869,-0.213,20000,45000000.0,13.48,3s2.3p5.(2P*<1/2>).4s 2[1/2]* J=1 - 3s2.3p5.(2P*<1/2>).4p 2[1/2] J=0,0.772,NIST ASD v5 lines query (fetched 2026-12-02),1,20000.0,1.0
+1,Ar 1 reference,750.6,750.3,molecular band head,"N2 1st pos (4,2)",750.47,-0.13,,,,degraded V,0.222,"Lofthus & Krupenie 1977, JPCRD 6, 113 (fetched, OCR of tables) Table 28",1,,
+1,Ar 1 reference,750.6,750.3,atomic (NIST ASD),F I,748.9155,-1.685,2500,5480000.0,14.68,2s2.2p4.(3P).3s 2P J=1/2 - 2s2.2p4.(3P).3p 2S* J=1/2,0.203,NIST ASD v5 lines query (fetched 2026-12-02),1,2500.0,1.0
+1,Ar 1 reference,750.6,750.3,atomic (NIST ASD),F I,748.2723,-2.328,2200,6490000.0,14.387,2s2.2p4.(3P).3s 4P J=3/2 - 2s2.2p4.(3P).3p 4P* J=3/2,0.068,NIST ASD v5 lines query (fetched 2026-12-02),1,2200.0,2.0
+1,Ar 1 reference,750.6,750.3,atomic (NIST ASD),O I,748.067,-2.533,120,,15.782,2s2.2p3.(2P*).3s 3P* J=0 - 2s2.2p3.(2P*).3p 3D J=1,0.045,NIST ASD v5 lines query (fetched 2026-12-02),1,120.0,2.0
+1,Ar 1 reference,750.6,750.3,atomic (NIST ASD),O I,747.908,-2.692,120,,15.782,2s2.2p3.(2P*).3s 3P* J=1 - 2s2.2p3.(2P*).3p 3D J=2,0.032,NIST ASD v5 lines query (fetched 2026-12-02),1,120.0,1.0
+1,Ar 1 reference,750.6,750.3,atomic (NIST ASD),O I,747.724,-2.876,100,,15.782,2s2.2p3.(2P*).3s 3P* J=1 - 2s2.2p3.(2P*).3p 3D J=1,0.021,NIST ASD v5 lines query (fetched 2026-12-02),1,100.0,3.0
+1,Ar 1 reference,750.6,750.3,atomic (NIST ASD),C I,750.567,-0.033,4300*,,10.982,2s.2p3 3P* J=2 - 2s2.2p.(2P*<1/2>).7f 2[5/2] J=2,0.821,NIST ASD v5 lines query (fetched 2026-12-02),2,4300.0,2.0
+1,Ar 1 reference,750.6,750.3,atomic (NIST ASD),C I,748.341,-2.259,15000,1010000.0,10.427,2s2.2p.3p 3S J=1 - 2s2.2p.4d 3P* J=2,0.078,NIST ASD v5 lines query (fetched 2026-12-02),2,15000.0,1.0
+1,Ar 1 reference,750.6,750.3,atomic (NIST ASD),Ar II,750.5153,-0.085,1,,21.624,3s2.3p4.(3P).4p 2S* J=1/2 - 3s2.3p4.(1D).3d 2P J=3/2,0.808,NIST ASD v5 lines query (fetched 2026-12-02),3,1.0,1.0
+1,Ar 1 reference,750.6,750.3,atomic (NIST ASD),C II,750.977,0.377,23*,2180000.0,23.838,2s2.5f 2F* J=5/2 - 2s2.10g 2G J=7/2,0.869,NIST ASD v5 lines query (fetched 2026-12-02),4,23.0,1.0
+1,Ar 1 reference,750.6,750.3,atomic (NIST ASD),C II,751.95,1.35,23m(He I),7610000.0,22.571,2p3 2P* J=3/2 - 2s.2p.(3P*).3p 2P J=3/2,0.634,NIST ASD v5 lines query (fetched 2026-12-02),4,23.0,2.0
+1,Ar 1 reference,750.6,750.3,atomic (NIST ASD),C II,751.986,1.386,22l*,6070000.0,22.568,2p3 2P* J=1/2 - 2s.2p.(3P*).3p 2P J=1/2,0.619,NIST ASD v5 lines query (fetched 2026-12-02),4,22.0,3.0
+1,Ar 1 reference,750.6,750.3,atomic (NIST ASD),O II,752.7011,2.101,4,691000.0,30.504,2s2.2p2.(3P).3d 4D J=5/2 - 2s2.2p2.(3P).4p 4D* J=7/2,0.317,NIST ASD v5 lines query (fetched 2026-12-02),4,4.0,2.0
+1,Ar 1 reference,750.6,750.3,atomic (NIST ASD),O II,753.062,2.462,10,4150000.0,30.504,2s2.2p2.(3P).3d 4D J=7/2 - 2s2.2p2.(3P).4p 4D* J=7/2,0.196,NIST ASD v5 lines query (fetched 2026-12-02),4,10.0,1.0
+2,F-2,685.3,685.6,atomic (NIST ASD),F I,685.603,0.303,50000,48700000.0,14.505,2s2.2p4.(3P).3s 4P J=5/2 - 2s2.2p4.(3P).3p 4D* J=7/2,0.881,NIST ASD v5 lines query (fetched 2026-12-02),1,50000.0,1.0
+2,F-2,685.3,685.6,molecular band head,"N2 1st pos (3,0)",687.52,2.22,,,,degraded V,0.617,"Lofthus & Krupenie 1977, JPCRD 6, 113 (fetched, OCR of tables) Table 28",1,,
+2,F-2,685.3,685.6,atomic (NIST ASD),F I,687.0215,1.721,8000,40100000.0,14.555,2s2.2p4.(3P).3s 4P J=1/2 - 2s2.2p4.(3P).3p 4D* J=1/2,0.537,NIST ASD v5 lines query (fetched 2026-12-02),1,8000.0,3.0
+2,F-2,685.3,685.6,atomic (NIST ASD),Ar I,687.1289,1.829,150,2780000.0,14.711,3s2.3p5.(2P*<3/2>).4p 2[1/2] J=1 - 3s2.3p5.(2P*<3/2>).4d 2[1/2]* J=1,0.491,NIST ASD v5 lines query (fetched 2026-12-02),1,150.0,1.0
+2,F-2,685.3,685.6,molecular band head,"N2 1st pos (10,8)",685.93,0.63,,,,degraded V,0.389,"Lofthus & Krupenie 1977, JPCRD 6, 113 (fetched, OCR of tables) Table 28",1,,
+2,F-2,685.3,685.6,atomic (NIST ASD),Ar I,687.9582,2.658,5,180000.0,14.955,3s2.3p5.(2P*<3/2>).4p 2[3/2] J=1 - 3s2.3p5.(2P*<1/2>).4d 2[5/2]* J=2,0.19,NIST ASD v5 lines query (fetched 2026-12-02),1,5.0,2.0
+2,F-2,685.3,685.6,atomic (NIST ASD),F I,683.4264,-1.874,9000,21800000.0,14.544,2s2.2p4.(3P).3s 4P J=3/2 - 2s2.2p4.(3P).3p 4D* J=3/2,0.161,NIST ASD v5 lines query (fetched 2026-12-02),1,9000.0,2.0
+2,F-2,685.3,685.6,atomic (NIST ASD),Si I,684.8568,-0.443,30,,,,0.691,NIST ASD v5 lines query (fetched 2026-12-02),2,30.0,1.0
+2,F-2,685.3,685.6,atomic (NIST ASD),C I,682.8117,-2.488,27000,990000.0,10.352,2s2.2p.3p 1P J=1 - 2s2.2p.4d 1D* J=2,0.056,NIST ASD v5 lines query (fetched 2026-12-02),2,27000.0,1.0
+2,F-2,685.3,685.6,atomic (NIST ASD),Ar II,686.1269,0.827,112,2400000.0,19.867,3s2.3p4.(3P).3d 2P J=3/2 - 3s2.3p4.(3P).4p 2P* J=3/2,0.85,NIST ASD v5 lines query (fetched 2026-12-02),3,112.0,1.0
+2,F-2,685.3,685.6,atomic (NIST ASD),Ar II,686.3535,1.053,35,2500000.0,19.549,3s2.3p4.(3P).3d 4F J=5/2 - 3s2.3p4.(3P).4p 4D* J=5/2,0.794,NIST ASD v5 lines query (fetched 2026-12-02),3,35.0,2.0
+2,F-2,685.3,685.6,atomic (NIST ASD),Ar II,688.6612,3.361,26,900000.0,19.495,3s2.3p4.(3P).3d 4F J=7/2 - 3s2.3p4.(3P).4p 4D* J=7/2,0.059,NIST ASD v5 lines query (fetched 2026-12-02),3,26.0,3.0
+2,F-2,685.3,685.6,atomic (NIST ASD),O II,684.6813,-0.619,11,3170000.0,30.504,2s2.2p2.(3P).3d 4F J=7/2 - 2s2.2p2.(3P).4p 4D* J=7/2,0.621,NIST ASD v5 lines query (fetched 2026-12-02),4,11.0,1.0
+2,F-2,685.3,685.6,atomic (NIST ASD),O II,686.9485,1.649,11,5350000.0,30.488,2s2.2p2.(3P).3d 4F J=5/2 - 2s2.2p2.(3P).4p 4D* J=5/2,0.569,NIST ASD v5 lines query (fetched 2026-12-02),4,11.0,2.0
+2,F-2,685.3,685.6,atomic (NIST ASD),O II,688.4911,3.191,11,6120000.0,30.477,2s2.2p2.(3P).3d 4F J=3/2 - 2s2.2p2.(3P).4p 4D* J=3/2,0.081,NIST ASD v5 lines query (fetched 2026-12-02),4,11.0,3.0
+2,F-2,685.3,685.6,atomic (NIST ASD),Si II,682.982,-2.318,50,2160000.0,14.695,3s2.5p 2P* J=3/2 - 3s2.6d 2D J=3/2,0.077,NIST ASD v5 lines query (fetched 2026-12-02),4,50.0,1.0
+3,OH-related,336.9,336.9,atomic (NIST ASD),Ar I,337.347,0.447,7,,,,0.901,NIST ASD v5 lines query (fetched 2026-12-02),1,7.0,1.0
+3,OH-related,336.9,336.9,molecular band head,"NH A-X (0,0)",336.0,-0.9,,,,degraded ?,0.768,recall; not verified,1,,
+3,OH-related,336.9,336.9,molecular band head,"N2 2nd pos (0,0)",337.13,0.23,,,,degraded V,0.514,"Lofthus & Krupenie 1977, JPCRD 6, 113 (fetched, OCR of tables) Table 29",1,,
+3,OH-related,336.9,336.9,atomic (NIST ASD),Ar I,339.373,2.473,7,,,,0.263,NIST ASD v5 lines query (fetched 2026-12-02),1,7.0,2.0
+3,OH-related,336.9,336.9,molecular band head,"N2 2nd pos (1,1)",333.89,-3.01,,,,degraded V,0.026,"Lofthus & Krupenie 1977, JPCRD 6, 113 (fetched, OCR of tables) Table 29",1,,
+3,OH-related,336.9,336.9,atomic (NIST ASD),Ar II,337.6436,0.744,155,150000000.0,24.814,3s2.3p4.(1D).4p 2F* J=7/2 - 3s2.3p4.(1D).4d 2F J=7/2,0.836,NIST ASD v5 lines query (fetched 2026-12-02),3,155.0,2.0
+3,OH-related,336.9,336.9,atomic (NIST ASD),Ar II,335.0924,-1.808,129,150000000.0,24.826,3s2.3p4.(1D).4p 2F* J=5/2 - 3s2.3p4.(1D).4d 2F J=5/2,0.493,NIST ASD v5 lines query (fetched 2026-12-02),3,129.0,3.0
+3,OH-related,336.9,336.9,atomic (NIST ASD),Ar II,338.8531,1.953,195,190000000.0,23.63,3s2.3p4.(3P).4p 2S* J=1/2 - 3s2.3p4.(3P).4d 2P J=3/2,0.425,NIST ASD v5 lines query (fetched 2026-12-02),3,195.0,1.0
+3,OH-related,336.9,336.9,atomic (NIST ASD),O II,337.1683,0.268,9,,32.382,2s2.2p2.(3P).3d 4F J=9/2 - 2s2.2p2.(3P).5p 4D* J=7/2,0.926,NIST ASD v5 lines query (fetched 2026-12-02),4,9.0,3.0
+3,OH-related,336.9,336.9,atomic (NIST ASD),C II,336.1721,-0.728,54,11300000.0,21.733,2s2.3d 2D J=3/2 - 2s2.5p 2P* J=1/2,0.851,NIST ASD v5 lines query (fetched 2026-12-02),4,54.0,2.0
+3,OH-related,336.9,336.9,atomic (NIST ASD),C II,336.1051,-0.795,88,10200000.0,21.734,2s2.3d 2D J=5/2 - 2s2.5p 2P* J=3/2,0.835,NIST ASD v5 lines query (fetched 2026-12-02),4,88.0,1.0
+3,OH-related,336.9,336.9,atomic (NIST ASD),C II,336.0891,-0.811,27,1130000.0,21.734,2s2.3d 2D J=3/2 - 2s2.5p 2P* J=3/2,0.83,NIST ASD v5 lines query (fetched 2026-12-02),4,27.0,3.0
+3,OH-related,336.9,336.9,atomic (NIST ASD),O II,337.7146,0.815,21,133000000.0,28.956,2s2.2p2.(3P).3p 2S* J=1/2 - 2s2.2p2.(3P).3d 2P J=1/2,0.817,NIST ASD v5 lines query (fetched 2026-12-02),4,21.0,2.0
+3,OH-related,336.9,336.9,atomic (NIST ASD),O II,339.0209,2.121,23,131000000.0,28.942,2s2.2p2.(3P).3p 2S* J=1/2 - 2s2.2p2.(3P).3d 2P J=3/2,0.369,NIST ASD v5 lines query (fetched 2026-12-02),4,23.0,1.0
+3,OH-related,336.9,336.9,atomic (NIST ASD),Si II,333.982,-2.918,500,20000000.0,13.785,3s2.4p 2P* J=3/2 - 3s2.6s 2S J=1/2,0.171,NIST ASD v5 lines query (fetched 2026-12-02),4,500.0,1.0
+4,F 1 emission,703.4,703.4,atomic (NIST ASD),F I,703.7469,0.347,45000,42300000.0,14.746,2s2.2p4.(3P).3s 2P J=3/2 - 2s2.2p4.(3P).3p 2P* J=3/2,0.876,NIST ASD v5 lines query (fetched 2026-12-02),1,45000.0,1.0
+4,F 1 emission,703.4,703.4,atomic (NIST ASD),Ar I,703.0251,-0.375,150,2670000.0,14.839,3s2.3p5.(2P*<3/2>).4p 2[5/2] J=3 - 3s2.3p5.(2P*<3/2>).6s 2[3/2]* J=2,0.71,NIST ASD v5 lines query (fetched 2026-12-02),1,150.0,2.0
+4,F 1 emission,703.4,703.4,molecular band head,"N2 1st pos (8,6)",705.95,2.55,,,,degraded V,0.612,"Lofthus & Krupenie 1977, JPCRD 6, 113 (fetched, OCR of tables) Table 28",1,,
+4,F 1 emission,703.4,703.4,atomic (NIST ASD),Ar I,706.7218,3.322,10000,3800000.0,13.302,3s2.3p5.(2P*<3/2>).4s 2[3/2]* J=2 - 3s2.3p5.(2P*<1/2>).4p 2[3/2] J=2,0.06,NIST ASD v5 lines query (fetched 2026-12-02),1,10000.0,1.0
+4,F 1 emission,703.4,703.4,atomic (NIST ASD),Ar I,706.8736,3.474,100,2000000.0,14.848,3s2.3p5.(2P*<3/2>).4p 2[5/2] J=2 - 3s2.3p5.(2P*<3/2>).6s 2[3/2]* J=1,0.044,NIST ASD v5 lines query (fetched 2026-12-02),1,100.0,3.0
+4,F 1 emission,703.4,703.4,atomic (NIST ASD),Si I,703.4903,0.09,250,,,,0.844,NIST ASD v5 lines query (fetched 2026-12-02),2,250.0,1.0
+4,F 1 emission,703.4,703.4,atomic (NIST ASD),C I,705.6871,2.287,2700,160000.0,10.399,2s2.2p.3p 3D J=2 - 2s2.2p.5s 1P* J=1,0.3,NIST ASD v5 lines query (fetched 2026-12-02),2,2700.0,1.0
+4,F 1 emission,703.4,703.4,atomic (NIST ASD),Si I,701.7646,-1.635,90,,,,0.219,NIST ASD v5 lines query (fetched 2026-12-02),2,90.0,3.0
+4,F 1 emission,703.4,703.4,atomic (NIST ASD),Si I,700.5883,-2.812,180,3830000.0,7.753,3s2.3p.4p 3D J=3 - 3s2.3p.6d 3F* J=4,0.027,NIST ASD v5 lines query (fetched 2026-12-02),2,180.0,2.0
+4,F 1 emission,703.4,703.4,atomic (NIST ASD),Ar II,705.4993,2.099,3,,21.624,3s2.3p4.(3P).4p 2P* J=3/2 - 3s2.3p4.(1D).3d 2P J=3/2,0.37,NIST ASD v5 lines query (fetched 2026-12-02),3,3.0,1.0
+4,F 1 emission,703.4,703.4,atomic (NIST ASD),C II,704.626,1.226,11,32100000.0,24.658,2s.2p.(3P*).3p 4S J=3/2 - 2s.2p.(3P*).3d 4P* J=1/2,0.728,NIST ASD v5 lines query (fetched 2026-12-02),4,11.0,3.0
+4,F 1 emission,703.4,703.4,atomic (NIST ASD),C II,705.309,1.909,18,31900000.0,24.656,2s.2p.(3P*).3p 4S J=3/2 - 2s.2p.(3P*).3d 4P* J=3/2,0.448,NIST ASD v5 lines query (fetched 2026-12-02),4,18.0,2.0
+4,F 1 emission,703.4,703.4,atomic (NIST ASD),C II,706.37,2.97,31,31700000.0,24.654,2s.2p.(3P*).3p 4S J=3/2 - 2s.2p.(3P*).3d 4P* J=5/2,0.113,NIST ASD v5 lines query (fetched 2026-12-02),4,31.0,1.0
+5,H-alpha,656.5,656.3,atomic (NIST ASD),F I,656.9694,0.469,450,386000.0,14.583,2s2.2p4.(3P).3s 4P J=5/2 - 2s2.2p4.(3P).3p 2D* J=5/2,0.891,NIST ASD v5 lines query (fetched 2026-12-02),1,450.0,1.0
+5,H-alpha,656.5,656.3,atomic (NIST ASD),H I,656.279,-0.221,500000,44101000.0,12.088,,0.794,NIST ASD v5 lines query (fetched 2026-12-02),1,500000.0,1.0
+5,H-alpha,656.5,656.3,atomic (NIST ASD),F I,658.0389,1.539,300,251000.0,14.614,2s2.2p4.(3P).3s 4P J=3/2 - 2s2.2p4.(3P).3p 2D* J=3/2,0.607,NIST ASD v5 lines query (fetched 2026-12-02),1,300.0,2.0
+5,H-alpha,656.5,656.3,molecular band head,"CO Angstrom B-A (0,5)",662.0,5.5,,,,degraded V,0.141,Krupenie 1966 NSRDS-NBS 5 (fetched text: 6620 A),1,,
+5,H-alpha,656.5,656.3,molecular band head,"N2 1st pos (6,3)",662.36,5.86,,,,degraded V,0.092,"Lofthus & Krupenie 1977, JPCRD 6, 113 (fetched, OCR of tables) Table 28",1,,
+5,H-alpha,656.5,656.3,atomic (NIST ASD),Ar I,653.8112,-2.689,15,110000.0,14.972,3s2.3p5.(2P*<3/2>).4p 2[5/2] J=3 - 3s2.3p5.(2P*<1/2>).4d 2[5/2]* J=3,0.048,NIST ASD v5 lines query (fetched 2026-12-02),1,15.0,1.0
+5,H-alpha,656.5,656.3,molecular band head,"N2 1st pos (7,4)",654.49,-2.01,,,,degraded V,0.021,"Lofthus & Krupenie 1977, JPCRD 6, 113 (fetched, OCR of tables) Table 28",1,,
+5,H-alpha,656.5,656.3,atomic (NIST ASD),C I,656.8708,0.371,4100,350000.0,10.89,2s2.2p.3p 1D J=2 - 2s2.2p.6d 1P* J=1,0.892,NIST ASD v5 lines query (fetched 2026-12-02),2,4100.0,2.0
+5,H-alpha,656.5,656.3,atomic (NIST ASD),C I,657.8772,1.377,3600,,10.887,2s2.2p.3p 1D J=2 - 2s2.2p.6d 1F* J=3,0.672,NIST ASD v5 lines query (fetched 2026-12-02),2,3600.0,3.0
+5,H-alpha,656.5,656.3,atomic (NIST ASD),Si I,655.5462,-0.954,45,690000.0,7.875,3s2.3p.4p 3D J=3 - 3s2.3p.7d 3F* J=4,0.514,NIST ASD v5 lines query (fetched 2026-12-02),2,45.0,1.0
+5,H-alpha,656.5,656.3,atomic (NIST ASD),C I,658.7608,2.261,40000,5100000.0,10.419,2s2.2p.3p 1P J=1 - 2s2.2p.4d 1P* J=1,0.315,NIST ASD v5 lines query (fetched 2026-12-02),2,40000.0,1.0
+5,H-alpha,656.5,656.3,atomic (NIST ASD),Ar II,655.1498,-1.35,3,,25.441,3s2.3p4.(3P).4d 2P J=1/2 - 3s2.3p4.(3P<2>).5f 2[1]* J=3/2,0.354,NIST ASD v5 lines query (fetched 2026-12-02),3,3.0,3.0
+5,H-alpha,656.5,656.3,atomic (NIST ASD),Ar II,654.735,-1.765,3,,24.16,3s2.3p4.(1S).3d 2D J=5/2 - 3s2.3p4.(3P<2>).4f 2[3]* J=5/2,0.216,NIST ASD v5 lines query (fetched 2026-12-02),3,3.0,2.0
+5,H-alpha,656.5,656.3,atomic (NIST ASD),Ar II,653.8045,-2.695,20,,24.162,3s2.3p4.(1S).3d 2D J=5/2 - 3s2.3p4.(3P<2>).4f 2[3]* J=7/2,0.047,NIST ASD v5 lines query (fetched 2026-12-02),3,20.0,1.0
+5,H-alpha,656.5,656.3,atomic (NIST ASD),O II,657.11,0.61,18,29900000.0,30.749,2s2.2p2.(3P).3d 2F J=5/2 - 2s2.2p2.(3P).4p 2D* J=3/2,0.881,NIST ASD v5 lines query (fetched 2026-12-02),4,18.0,2.0
+5,H-alpha,656.5,656.3,atomic (NIST ASD),O II,656.5283,0.028,20,28600000.0,30.771,2s2.2p2.(3P).3d 2F J=7/2 - 2s2.2p2.(3P).4p 2D* J=5/2,0.856,NIST ASD v5 lines query (fetched 2026-12-02),4,20.0,1.0
+5,H-alpha,656.5,656.3,atomic (NIST ASD),C II,657.8048,1.305,510,36600000.0,16.333,2s2.3s 2S J=1/2 - 2s2.3p 2P* J=3/2,0.7,NIST ASD v5 lines query (fetched 2026-12-02),4,510.0,1.0
+5,H-alpha,656.5,656.3,atomic (NIST ASD),C II,658.2876,1.788,310,36500000.0,16.332,2s2.3s 2S J=1/2 - 2s2.3p 2P* J=1/2,0.502,NIST ASD v5 lines query (fetched 2026-12-02),4,310.0,2.0
+5,H-alpha,656.5,656.3,atomic (NIST ASD),O II,655.0144,-1.486,16,,30.749,2s2.2p2.(3P).3d 4D J=5/2 - 2s2.2p2.(3P).4p 2D* J=3/2,0.305,NIST ASD v5 lines query (fetched 2026-12-02),4,16.0,3.0
+7,CO-related1,297.7,297.5,atomic (NIST ASD),O I,297.229,-0.471,265,0.0754,4.19,2s2.2p4 3P J=1 - 2s2.2p4 1S J=0,0.903,NIST ASD v5 lines query (fetched 2026-12-02),1,265.0,1.0
+7,CO-related1,297.7,297.5,molecular band head,"CO 3rd pos b-a (0,1)",297.7,0.0,,,,degraded V,0.464,Krupenie 1966 NSRDS-NBS 5 (fetched text: '0-1 band at 2977 A'),1,,
+7,CO-related1,297.7,297.5,molecular band head,"N2 2nd pos (2,0)",297.68,-0.02,,,,degraded V,0.46,"Lofthus & Krupenie 1977, JPCRD 6, 113 (fetched, OCR of tables) Table 29",1,,
+7,CO-related1,297.7,297.5,molecular band head,"N2 2nd pos (3,1)",296.2,-1.5,,,,degraded V,0.163,"Lofthus & Krupenie 1977, JPCRD 6, 113 (fetched, OCR of tables) Table 29",1,,
+7,CO-related1,297.7,297.5,molecular band head,"N2 2nd pos (4,2)",295.32,-2.38,,,,degraded V,0.064,"Lofthus & Krupenie 1977, JPCRD 6, 113 (fetched, OCR of tables) Table 29",1,,
+7,CO-related1,297.7,297.5,atomic (NIST ASD),Si I,297.0355,-0.664,55,60000.0,4.954,3s2.3p2 1D J=2 - 3s2.3p.4s 3P* J=2,0.864,NIST ASD v5 lines query (fetched 2026-12-02),2,55.0,2.0
+7,CO-related1,297.7,297.5,atomic (NIST ASD),C I,296.7224,-0.978,13000000r,21.0,4.183,2s2.2p2 3P J=2 - 2s.2p3 5S* J=2,0.78,NIST ASD v5 lines query (fetched 2026-12-02),2,13000000.0,1.0
+7,CO-related1,297.7,297.5,atomic (NIST ASD),Si I,298.7645,1.065,150,2660000.0,4.93,3s2.3p2 1D J=2 - 3s2.3p.4s 3P* J=1,0.765,NIST ASD v5 lines query (fetched 2026-12-02),2,150.0,1.0
+7,CO-related1,297.7,297.5,atomic (NIST ASD),C I,296.4846,-1.215,6900000r,9.0,4.183,2s2.2p2 3P J=1 - 2s.2p3 5S* J=2,0.704,NIST ASD v5 lines query (fetched 2026-12-02),2,6900000.0,2.0
+7,CO-related1,297.7,297.5,atomic (NIST ASD),Si I,300.6739,2.974,50,1100.0,4.132,3s2.3p2 3P J=1 - 3s.3p3 5S* J=2,0.171,NIST ASD v5 lines query (fetched 2026-12-02),2,50.0,3.0
+7,CO-related1,297.7,297.5,atomic (NIST ASD),Ar II,297.905,0.205,263,41600000.0,21.426,3s2.3p4.(3P).4s 2P J=1/2 - 3s2.3p4.(1D).4p 2P* J=1/2,0.94,NIST ASD v5 lines query (fetched 2026-12-02),3,263.0,1.0
+7,CO-related1,297.7,297.5,atomic (NIST ASD),Ar II,296.0274,-1.673,23,,25.862,3s2.3p4.(1D).3d 2P J=1/2 - 3s2.3p4.(1D<2>).4f 2[1]* J=1/2,0.542,NIST ASD v5 lines query (fetched 2026-12-02),3,23.0,3.0
+7,CO-related1,297.7,297.5,atomic (NIST ASD),Ar II,295.5388,-2.161,68,,23.874,3s2.3p4.(3P).4p 2D* J=5/2 - 3s2.3p4.(3P).4d 2D J=5/2,0.375,NIST ASD v5 lines query (fetched 2026-12-02),3,68.0,2.0
+7,CO-related1,297.7,297.5,atomic (NIST ASD),C II,296.7868,-0.913,110,63400000.0,27.295,2s.2p.(3P*).3p 4P J=5/2 - 2s.2p.(3P*).4d 4D* J=7/2,0.799,NIST ASD v5 lines query (fetched 2026-12-02),4,110.0,2.0
+7,CO-related1,297.7,297.5,atomic (NIST ASD),C II,296.6871,-1.013,65,44400000.0,27.294,2s.2p.(3P*).3p 4P J=3/2 - 2s.2p.(3P*).4d 4D* J=5/2,0.769,NIST ASD v5 lines query (fetched 2026-12-02),4,65.0,3.0
+7,CO-related1,297.7,297.5,atomic (NIST ASD),C II,299.262,1.562,690h*,77300000.0,22.188,2s2.3d 2D J=3/2 - 2s2.5f 2F* J=5/2,0.595,NIST ASD v5 lines query (fetched 2026-12-02),4,690.0,1.0
+7,CO-related1,297.7,297.5,atomic (NIST ASD),O II,300.5958,2.896,10,,32.945,2s2.2p2.(3P).3d 4P J=5/2 - 2s2.2p2.(3P).5f G 2[3]* J=7/2,0.187,NIST ASD v5 lines query (fetched 2026-12-02),4,10.0,2.0
+7,CO-related1,297.7,297.5,atomic (NIST ASD),N II,300.683,2.983,220,91900000.0,24.531,2s2.2p.3p 1P J=1 - 2s2.2p.4s 1P* J=1,0.169,NIST ASD v5 lines query (fetched 2026-12-02),4,220.0,1.0
+7,CO-related1,297.7,297.5,atomic (NIST ASD),O II,300.7035,3.004,14bl*,,32.98,2s2.2p2.(3P).3d 4D J=7/2 - 2s2.2p2.(3P).5f F 2[4]* J=9/2,0.165,NIST ASD v5 lines query (fetched 2026-12-02),4,14.0,1.0
+7,CO-related1,297.7,297.5,atomic (NIST ASD),O II,300.8318,3.132,9,,32.951,2s2.2p2.(3P).3d 4P J=3/2 - 2s2.2p2.(3P).5f D 2[2]* J=5/2,0.142,NIST ASD v5 lines query (fetched 2026-12-02),4,9.0,3.0
+8,SiF candidate,439.4,439.6,molecular band head,SiF ~440 nm feature,440.0,0.6,,,,degraded ?,0.791,US patents 4637938 / endpoint patents (search snippet),1,,
+8,SiF candidate,439.4,439.6,molecular band head,"N2 2nd pos (3,8)",441.67,2.27,,,,degraded V,0.697,"Lofthus & Krupenie 1977, JPCRD 6, 113 (fetched, OCR of tables) Table 29 (OCR digit unclear: 441x.7 A)",1,,
+8,SiF candidate,439.4,439.6,molecular band head,"SiF A-X (0,0)",436.8,-2.6,,,,degraded ?,0.241,"RSC Faraday Trans. 2 82, 937 (1986) (search snippet)",1,,
+8,SiF candidate,439.4,439.6,atomic (NIST ASD),O I,436.825,-2.575,100,758000.0,12.359,2s2.2p3.(4S*).3s 3S* J=1 - 2s2.2p3.(4S*).4p 3P J=1,0.216,NIST ASD v5 lines query (fetched 2026-12-02),1,100.0,1.0
+8,SiF candidate,439.4,439.6,atomic (NIST ASD),C I,437.1381,-2.262,33000,1270000.0,10.52,2s2.2p.3s 1P* J=1 - 2s2.2p.5p 1P J=1,0.304,NIST ASD v5 lines query (fetched 2026-12-02),2,33000.0,1.0
+8,SiF candidate,439.4,439.6,atomic (NIST ASD),Ar II,440.0986,0.699,8710,30400000.0,19.223,3s2.3p4.(3P).3d 4D J=7/2 - 3s2.3p4.(3P).4p 4P* J=5/2,0.816,NIST ASD v5 lines query (fetched 2026-12-02),3,8710.0,1.0
+8,SiF candidate,439.4,439.6,atomic (NIST ASD),Ar II,437.988,-1.412,794,,22.803,3s2.3p4.(3P).4p 2S* J=1/2 - 3s2.3p4.(3P).5s 2P J=1/2,0.608,NIST ASD v5 lines query (fetched 2026-12-02),3,794.0,3.0
+8,SiF candidate,439.4,439.6,atomic (NIST ASD),Ar II,442.6001,3.2,1514,81700000.0,19.549,3s2.3p4.(3P).4s 4P J=3/2 - 3s2.3p4.(3P).4p 4D* J=5/2,0.081,NIST ASD v5 lines query (fetched 2026-12-02),3,1514.0,2.0
+8,SiF candidate,439.4,439.6,atomic (NIST ASD),C II,441.1163,1.716,140,186000000.0,27.412,2s.2p.(3P*).3d 2D* J=3/2 - 2s.2p.(3P*).4f 2F J=5/2,0.454,NIST ASD v5 lines query (fetched 2026-12-02),4,140.0,3.0
+8,SiF candidate,439.4,439.6,atomic (NIST ASD),C II,441.1506,1.751,160,53000000.0,27.413,2s.2p.(3P*).3d 2D* J=5/2 - 2s.2p.(3P*).4f 4F J=7/2,0.441,NIST ASD v5 lines query (fetched 2026-12-02),4,160.0,2.0
+8,SiF candidate,439.4,439.6,atomic (NIST ASD),C II,437.4272,-1.973,190,172000000.0,27.487,2s.2p.(3P*).3d 4P* J=5/2 - 2s.2p.(3P*).4f 4D J=7/2,0.399,NIST ASD v5 lines query (fetched 2026-12-02),4,190.0,1.0
+8,SiF candidate,439.4,439.6,atomic (NIST ASD),O II,441.4905,2.091,27,84700000.0,26.249,2s2.2p2.(3P).3s 2P J=3/2 - 2s2.2p2.(3P).3p 2D* J=5/2,0.324,NIST ASD v5 lines query (fetched 2026-12-02),4,27.0,1.0
+8,SiF candidate,439.4,439.6,atomic (NIST ASD),O II,441.6974,2.297,25,71600000.0,26.225,2s2.2p2.(3P).3s 2P J=1/2 - 2s2.2p2.(3P).3p 2D* J=3/2,0.262,NIST ASD v5 lines query (fetched 2026-12-02),4,25.0,2.0
+8,SiF candidate,439.4,439.6,atomic (NIST ASD),O II,436.6892,-2.711,20,39200000.0,25.837,2s2.2p2.(3P).3s 4P J=5/2 - 2s2.2p2.(3P).3p 4P* J=3/2,0.184,NIST ASD v5 lines query (fetched 2026-12-02),4,20.0,3.0
+10,CH-related,387.2,387.4,molecular band head,"N2 2nd pos (3,6)",389.46,2.26,,,,degraded V,0.715,"Lofthus & Krupenie 1977, JPCRD 6, 113 (fetched, OCR of tables) Table 29",1,,
+10,CH-related,387.2,387.4,molecular band head,"N2+ 1st neg (1,1)",388.43,1.23,,,,degraded V,0.679,"Lofthus & Krupenie 1977, JPCRD 6, 113 (fetched, OCR of tables) Table 42",1,,
+10,CH-related,387.2,387.4,molecular band head,"CN violet (0,0)",388.34,1.14,,,,degraded V,0.668,Brooke et al. 2014 arXiv:1408.3828 (snippet: heads 3883 and 3871 A),1,,
+10,CH-related,387.2,387.4,atomic (NIST ASD),H I,388.9064,1.706,70000,221480.0,13.386,,0.484,NIST ASD v5 lines query (fetched 2026-12-02),1,70000.0,1.0
+10,CH-related,387.2,387.4,molecular band head,"CN violet (1,1)",387.14,-0.06,,,,degraded V,0.438,Brooke et al. 2014 arXiv:1408.3828 (snippet),1,,
+10,CH-related,387.2,387.4,molecular band head,"N2+ 1st neg (0,0)",391.44,4.24,,,,degraded V,0.378,"Lofthus & Krupenie 1977, JPCRD 6, 113 (fetched, OCR of tables) Table 42",1,,
+10,CH-related,387.2,387.4,molecular band head,"CN violet (2,2)",386.19,-1.01,,,,degraded V,0.234,recall (Pearse & Gaydon); not verified,1,,
+10,CH-related,387.2,387.4,atomic (NIST ASD),F I,389.8478,2.648,5,,16.164,2s2.2p4.(3P).3s 2P J=3/2 - 2s2.2p4.(3P).4p 2P* J=3/2,0.195,NIST ASD v5 lines query (fetched 2026-12-02),1,5.0,1.0
+10,CH-related,387.2,387.4,molecular band head,"N2 2nd pos (4,7)",385.79,-1.41,,,,degraded V,0.164,"Lofthus & Krupenie 1977, JPCRD 6, 113 (fetched, OCR of tables) Table 29",1,,
+10,CH-related,387.2,387.4,molecular band head,"N2+ 1st neg (2,2)",385.79,-1.41,,,,degraded V,0.164,"Lofthus & Krupenie 1977, JPCRD 6, 113 (fetched, OCR of tables) Table 42",1,,
+10,CH-related,387.2,387.4,atomic (NIST ASD),Si I,390.5523,3.352,300,13300000.0,5.082,3s2.3p2 1S J=0 - 3s2.3p.4s 1P* J=1,0.076,NIST ASD v5 lines query (fetched 2026-12-02),2,300.0,1.0
+10,CH-related,387.2,387.4,atomic (NIST ASD),Ar II,386.8528,-0.347,166,140000000.0,23.172,3s2.3p4.(3P).4p 4S* J=3/2 - 3s2.3p4.(3P).4d 4P J=5/2,0.918,NIST ASD v5 lines query (fetched 2026-12-02),3,166.0,2.0
+10,CH-related,387.2,387.4,atomic (NIST ASD),Ar II,387.5264,0.326,78,8200000.0,19.643,3s2.3p4.(3P).3d 4D J=3/2 - 3s2.3p4.(3P).4p 4D* J=1/2,0.91,NIST ASD v5 lines query (fetched 2026-12-02),3,78.0,3.0
+10,CH-related,387.2,387.4,atomic (NIST ASD),Ar II,385.0581,-2.142,263,38700000.0,19.967,3s2.3p4.(3P).4s 4P J=3/2 - 3s2.3p4.(3P).4p 4S* J=3/2,0.361,NIST ASD v5 lines query (fetched 2026-12-02),3,263.0,1.0
+10,CH-related,387.2,387.4,atomic (NIST ASD),C II,387.6187,0.419,300,263000000.0,27.476,2s.2p.(3P*).3d 4F* J=9/2 - 2s.2p.(3P*).4f 4G J=11/2,0.895,NIST ASD v5 lines query (fetched 2026-12-02),4,300.0,1.0
+10,CH-related,387.2,387.4,atomic (NIST ASD),C II,387.6408,0.441,250,230000000.0,27.472,2s.2p.(3P*).3d 4F* J=7/2 - 2s.2p.(3P*).4f 4G J=9/2,0.891,NIST ASD v5 lines query (fetched 2026-12-02),4,250.0,2.0
+10,CH-related,387.2,387.4,atomic (NIST ASD),C II,387.6664,0.466,210,194000000.0,27.469,2s.2p.(3P*).3d 4F* J=5/2 - 2s.2p.(3P*).4f 4G J=7/2,0.887,NIST ASD v5 lines query (fetched 2026-12-02),4,210.0,3.0
+10,CH-related,387.2,387.4,atomic (NIST ASD),Si II,386.26,-0.94,200w,39100000.0,10.066,3s.3p2 2D J=3/2 - 3s2.4p 2P* J=1/2,0.787,NIST ASD v5 lines query (fetched 2026-12-02),4,200.0,2.0
+10,CH-related,387.2,387.4,atomic (NIST ASD),O II,388.2192,1.019,20,51000000.0,28.858,2s2.2p2.(3P).3p 4D* J=7/2 - 2s2.2p2.(3P).3d 4D J=7/2,0.735,NIST ASD v5 lines query (fetched 2026-12-02),4,20.0,1.0
+10,CH-related,387.2,387.4,atomic (NIST ASD),O II,385.7166,-1.483,17,6590000.0,28.863,2s2.2p2.(3P).3p 4D* J=5/2 - 2s2.2p2.(3P).3d 2F J=5/2,0.598,NIST ASD v5 lines query (fetched 2026-12-02),4,17.0,3.0
+10,CH-related,387.2,387.4,atomic (NIST ASD),Si II,385.602,-1.598,500w,44000000.0,10.074,3s.3p2 2D J=5/2 - 3s2.4p 2P* J=3/2,0.555,NIST ASD v5 lines query (fetched 2026-12-02),4,500.0,1.0
+10,CH-related,387.2,387.4,atomic (NIST ASD),Si II,385.366,-1.834,100w,5110000.0,10.074,3s.3p2 2D J=3/2 - 3s2.4p 2P* J=3/2,0.468,NIST ASD v5 lines query (fetched 2026-12-02),4,100.0,3.0
+10,CH-related,387.2,387.4,atomic (NIST ASD),F II,385.167,-2.033,250,130000000.0,25.101,2s2.2p3.(4S*).3s 5S* J=2 - 2s2.2p3.(4S*).3p 5P J=1,0.398,NIST ASD v5 lines query (fetched 2026-12-02),4,250.0,3.0
+10,CH-related,387.2,387.4,atomic (NIST ASD),O II,385.1032,-2.097,17,15200000.0,28.857,2s2.2p2.(3P).3p 4D* J=3/2 - 2s2.2p2.(3P).3d 4D J=3/2,0.376,NIST ASD v5 lines query (fetched 2026-12-02),4,17.0,2.0
+10,CH-related,387.2,387.4,atomic (NIST ASD),F II,384.999,-2.201,260,130000000.0,25.102,2s2.2p3.(4S*).3s 5S* J=2 - 2s2.2p3.(4S*).3p 5P J=2,0.342,NIST ASD v5 lines query (fetched 2026-12-02),4,260.0,2.0
+10,CH-related,387.2,387.4,atomic (NIST ASD),F II,384.709,-2.491,270,130000000.0,25.104,2s2.2p3.(4S*).3s 5S* J=2 - 2s2.2p3.(4S*).3p 5P J=3,0.256,NIST ASD v5 lines query (fetched 2026-12-02),4,270.0,1.0
+10,CH-related,387.2,387.4,atomic (NIST ASD),N II,383.837,-3.363,285,69800000.0,24.389,2s2.2p.3p 3P J=2 - 2s2.2p.4s 3P* J=2,0.086,NIST ASD v5 lines query (fetched 2026-12-02),4,285.0,1.0
+11,Ar,706.9,706.6,atomic (NIST ASD),Ar I,706.8736,-0.026,100,2000000.0,14.848,3s2.3p5.(2P*<3/2>).4p 2[5/2] J=2 - 3s2.3p5.(2P*<3/2>).6s 2[3/2]* J=1,0.829,NIST ASD v5 lines query (fetched 2026-12-02),1,100.0,2.0
+11,Ar,706.9,706.6,atomic (NIST ASD),Ar I,706.7218,-0.178,10000,3800000.0,13.302,3s2.3p5.(2P*<3/2>).4s 2[3/2]* J=2 - 3s2.3p5.(2P*<1/2>).4p 2[3/2] J=2,0.79,NIST ASD v5 lines query (fetched 2026-12-02),1,10000.0,1.0
+11,Ar,706.9,706.6,molecular band head,"N2 1st pos (8,6)",705.95,-0.95,,,,degraded V,0.096,"Lofthus & Krupenie 1977, JPCRD 6, 113 (fetched, OCR of tables) Table 28",1,,
+11,Ar,706.9,706.6,atomic (NIST ASD),C I,708.7827,1.883,18000,690000.0,10.396,2s2.2p.3p 3D J=3 - 2s2.2p.4d 3D* J=3,0.436,NIST ASD v5 lines query (fetched 2026-12-02),2,18000.0,2.0
+11,Ar,706.9,706.6,atomic (NIST ASD),C I,709.325,2.425,12000p,530000.0,10.395,2s2.2p.3p 3D J=3 - 2s2.2p.4d 3D* J=2,0.235,NIST ASD v5 lines query (fetched 2026-12-02),2,12000.0,3.0
+11,Ar,706.9,706.6,atomic (NIST ASD),C I,710.0124,3.112,19000,900000.0,10.389,2s2.2p.3p 3D J=2 - 2s2.2p.5s 3P* J=2,0.08,NIST ASD v5 lines query (fetched 2026-12-02),2,19000.0,1.0
+11,Ar,706.9,706.6,atomic (NIST ASD),Ar II,707.7024,0.802,5,100000.0,19.495,3s2.3p4.(3P).3d 4F J=5/2 - 3s2.3p4.(3P).4p 4D* J=7/2,0.834,NIST ASD v5 lines query (fetched 2026-12-02),3,5.0,1.0
+11,Ar,706.9,706.6,atomic (NIST ASD),Ar II,709.056,2.156,1,,21.428,3s2.3p4.(3P).4p 2D* J=5/2 - 3s2.3p4.(1D).3d 2D J=3/2,0.327,NIST ASD v5 lines query (fetched 2026-12-02),3,1.0,3.0
+11,Ar,706.9,706.6,atomic (NIST ASD),Ar II,705.4993,-1.401,3,,21.624,3s2.3p4.(3P).4p 2P* J=3/2 - 3s2.3p4.(1D).3d 2P J=3/2,0.313,NIST ASD v5 lines query (fetched 2026-12-02),3,3.0,2.0
+11,Ar,706.9,706.6,atomic (NIST ASD),C II,706.37,-0.53,31,31700000.0,24.654,2s.2p.(3P*).3p 4S J=3/2 - 2s.2p.(3P*).3d 4P* J=5/2,0.668,NIST ASD v5 lines query (fetched 2026-12-02),4,31.0,1.0
+11,Ar,706.9,706.6,atomic (NIST ASD),O II,708.3975,1.498,11,2280000.0,30.812,2s2.2p2.(3P).3d 2D J=3/2 - 2s2.2p2.(3P).4p 2P* J=3/2,0.6,NIST ASD v5 lines query (fetched 2026-12-02),4,11.0,1.0
+11,Ar,706.9,706.6,atomic (NIST ASD),C II,705.309,-1.591,18,31900000.0,24.656,2s.2p.(3P*).3p 4S J=3/2 - 2s.2p.(3P*).3d 4P* J=3/2,0.248,NIST ASD v5 lines query (fetched 2026-12-02),4,18.0,3.0
+11,Ar,706.9,706.6,atomic (NIST ASD),C II,710.268,3.368,20p(Ni II)*,1900000.0,23.933,2s2.5f 2F* J=5/2 - 2s2.11g 2G J=7/2,0.049,NIST ASD v5 lines query (fetched 2026-12-02),4,20.0,2.0
+12,Ar/Siox,420.0,420.0,atomic (NIST ASD),Ar I,420.0674,0.067,400,970000.0,14.499,3s2.3p5.(2P*<3/2>).4s 2[3/2]* J=2 - 3s2.3p5.(2P*<3/2>).5p 2[5/2] J=3,0.931,NIST ASD v5 lines query (fetched 2026-12-02),1,400.0,1.0
+12,Ar/Siox,420.0,420.0,atomic (NIST ASD),Ar I,419.8317,-0.168,200,2570000.0,14.576,3s2.3p5.(2P*<3/2>).4s 2[3/2]* J=1 - 3s2.3p5.(2P*<3/2>).5p 2[1/2] J=0,0.927,NIST ASD v5 lines query (fetched 2026-12-02),1,200.0,2.0
+12,Ar/Siox,420.0,420.0,atomic (NIST ASD),Ar I,419.0713,-0.929,100,280000.0,14.506,3s2.3p5.(2P*<3/2>).4s 2[3/2]* J=2 - 3s2.3p5.(2P*<3/2>).5p 2[5/2] J=2,0.773,NIST ASD v5 lines query (fetched 2026-12-02),1,100.0,3.0
+12,Ar/Siox,420.0,420.0,molecular band head,"N2+ 1st neg (1,2)",423.65,3.65,,,,degraded V,0.506,"Lofthus & Krupenie 1977, JPCRD 6, 113 (fetched, OCR of tables) Table 42",1,,
+12,Ar/Siox,420.0,420.0,molecular band head,"N2 2nd pos (2,6)",420.05,0.05,,,,degraded V,0.447,"Lofthus & Krupenie 1977, JPCRD 6, 113 (fetched, OCR of tables) Table 29 (label inferred from sequence order)",1,,
+12,Ar/Siox,420.0,420.0,molecular band head,"N2+ 1st neg (2,3)",419.91,-0.09,,,,degraded V,0.416,"Lofthus & Krupenie 1977, JPCRD 6, 113 (fetched, OCR of tables) Table 42",1,,
+12,Ar/Siox,420.0,420.0,atomic (NIST ASD),O I,423.327,3.327,80,404000.0,15.287,2s2.2p3.(4S*).4p 3P J=2 - 2s2.2p3.(2D*<3/2>).3d 3P* J=2,0.074,NIST ASD v5 lines query (fetched 2026-12-02),1,80.0,1.0
+12,Ar/Siox,420.0,420.0,atomic (NIST ASD),C I,421.2342,1.234,9200*,,10.888,2s.2p3 3D* J=3 - 2s2.2p.(2P*<3/2>).6f 2[7/2] J=4,0.657,NIST ASD v5 lines query (fetched 2026-12-02),2,9200.0,2.0
+12,Ar/Siox,420.0,420.0,atomic (NIST ASD),C I,422.3159,2.316,9200*,,10.881,2s.2p3 3D* J=1 - 2s2.2p.(2P*<1/2>).6f 2[5/2] J=2,0.274,NIST ASD v5 lines query (fetched 2026-12-02),2,9200.0,3.0
+12,Ar/Siox,420.0,420.0,atomic (NIST ASD),C I,422.8326,2.833,13000,,10.616,2s2.2p.3s 1P* J=1 - 2s2.2p.5p 1S J=0,0.149,NIST ASD v5 lines query (fetched 2026-12-02),2,13000.0,1.0
+12,Ar/Siox,420.0,420.0,atomic (NIST ASD),Ar II,422.2637,2.264,76,69000000.0,22.803,3s2.3p4.(3P).4p 2P* J=3/2 - 3s2.3p4.(3P).5s 2P J=1/2,0.289,NIST ASD v5 lines query (fetched 2026-12-02),3,76.0,3.0
+12,Ar/Siox,420.0,420.0,atomic (NIST ASD),Ar II,422.6987,2.699,89,41000000.0,24.284,3s2.3p4.(1D).4p 2P* J=3/2 - 3s2.3p4.(1D).5s 2D J=5/2,0.177,NIST ASD v5 lines query (fetched 2026-12-02),3,89.0,2.0
+12,Ar/Siox,420.0,420.0,atomic (NIST ASD),Ar II,422.8158,2.816,331,13100000.0,19.68,3s2.3p4.(3P).4s 4P J=3/2 - 3s2.3p4.(3P).4p 2D* J=5/2,0.152,NIST ASD v5 lines query (fetched 2026-12-02),3,331.0,1.0
+12,Ar/Siox,420.0,420.0,atomic (NIST ASD),Si II,419.813,-0.187,50,,,,0.926,NIST ASD v5 lines query (fetched 2026-12-02),4,50.0,2.0
+12,Ar/Siox,420.0,420.0,atomic (NIST ASD),F II,420.715,0.715,140,,,,0.827,NIST ASD v5 lines query (fetched 2026-12-02),4,140.0,2.0
+12,Ar/Siox,420.0,420.0,atomic (NIST ASD),Si II,419.072,-0.928,100w,,,,0.773,NIST ASD v5 lines query (fetched 2026-12-02),4,100.0,1.0
+12,Ar/Siox,420.0,420.0,atomic (NIST ASD),O II,418.9789,-1.021,20,198000000.0,31.319,2s2.2p2.(1D).3p 2F* J=7/2 - 2s2.2p2.(1D).3d 2G J=9/2,0.743,NIST ASD v5 lines query (fetched 2026-12-02),4,20.0,1.0
+12,Ar/Siox,420.0,420.0,atomic (NIST ASD),O II,418.5449,-1.455,19,191000000.0,31.32,2s2.2p2.(1D).3p 2F* J=5/2 - 2s2.2p2.(1D).3d 2G J=7/2,0.586,NIST ASD v5 lines query (fetched 2026-12-02),4,19.0,2.0
+12,Ar/Siox,420.0,420.0,atomic (NIST ASD),Si II,418.335,-1.665,10w,,,,0.507,NIST ASD v5 lines query (fetched 2026-12-02),4,10.0,3.0
+12,Ar/Siox,420.0,420.0,atomic (NIST ASD),N II,417.616,-2.384,285,,,,0.265,NIST ASD v5 lines query (fetched 2026-12-02),4,285.0,1.0
+12,Ar/Siox,420.0,420.0,atomic (NIST ASD),F II,422.516,2.516,170w,,,,0.22,NIST ASD v5 lines query (fetched 2026-12-02),4,170.0,1.0
+12,Ar/Siox,420.0,420.0,atomic (NIST ASD),N II,422.774,2.774,285,108000000.0,24.531,2s2.2p.3p 1D J=2 - 2s2.2p.4s 1P* J=1,0.161,NIST ASD v5 lines query (fetched 2026-12-02),4,285.0,2.0
+12,Ar/Siox,420.0,420.0,atomic (NIST ASD),O II,416.9225,-3.077,15,24900000.0,28.822,2s2.2p2.(3P).3p 4P* J=5/2 - 2s2.2p2.(3P).3d 4P J=5/2,0.113,NIST ASD v5 lines query (fetched 2026-12-02),4,15.0,3.0

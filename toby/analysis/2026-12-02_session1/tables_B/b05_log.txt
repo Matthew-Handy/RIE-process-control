@@ -1,0 +1,123 @@
+=== (A) thin-film theory, vacuum/SiO2/Si, normal incidence ===
+     key  wavelength_nm  period_nm_normal  period_nm_30deg  period_nm_60deg  fringes_in_148.6nm  R_bareSi  R_min  R_at_148.6nm  max_swing_pct_g1                              extrema_below_149nm
+0  Ar750          750.6           258.076          274.831          321.254               0.576     0.332  0.076         0.095            23.835                                  min at 129.0 nm
+1  Ar707          706.9           242.898          258.646          302.257               0.612     0.337  0.078         0.119            23.945                                  min at 121.4 nm
+2  Ar420          420.0           143.043          152.138          177.147               1.039     0.451  0.164         0.448            24.646                  min at 71.0 nm; max at 142.6 nm
+3   F703          703.4           241.682          257.350          300.735               0.615     0.337  0.079         0.121            23.954                                  min at 120.8 nm
+4   F685          685.3           235.395          250.646          292.866               0.631     0.339  0.080         0.135            24.009                                  min at 117.6 nm
+5   H656          656.5           225.391          239.977          280.342               0.659     0.343  0.083         0.160            24.097                                  min at 112.6 nm
+6   X439          439.4           149.823          159.374          185.659               0.992     0.429  0.145         0.429            24.787                                   min at 74.5 nm
+7  CN387          387.2           131.559          139.880          162.720               1.130     0.521  0.233         0.488            23.441                  min at 64.8 nm; max at 130.6 nm
+8   N337          336.9           113.877          120.998          140.466               1.305     0.564  0.279         0.370            22.263                  min at 52.3 nm; max at 109.2 nm
+9   X298          297.7           100.003          106.173          122.958               1.486     0.630  0.357         0.362            20.091  min at 45.2 nm; max at 95.2 nm; min at 145.2 nm
+
+=== (B) observed extrema, 20-230 s after ICP on (present for all 10-30 s smoothing windows; curvature |t| > 5; column depth_over_noise = |t|) ===
+      key  wavelength_nm type     t_s  t_sd_noise_s  boot_found_frac  t_spread_smoothing_s  t_shift_tilt_minus_s  t_shift_tilt_plus_s  curvature_counts_per_s2  depth_over_noise
+0   Ar750          750.6  min   45.50          6.64             1.00                   5.5                 18.50               -13.00                     0.61             17.54
+1   Ar750          750.6  max  211.50          5.49             1.00                   4.5                 -7.00                  NaN                    -0.75             17.59
+2   Ar707          706.9  min   49.75          5.17             1.00                   4.0                 21.75                -4.25                     0.13              7.27
+3   Ar707          706.9  max  200.50          6.40             1.00                   5.5                -32.00                14.00                    -0.10              6.75
+4   Ar420          420.0  min  105.50          5.84             1.00                   2.0                  7.00                -9.00                     1.46             35.77
+5   Ar420          420.0  max  201.50          5.42             1.00                   2.0                -29.00                 4.50                    -1.27             27.18
+6    F703          703.4  max  186.50          3.95             1.00                   6.0                -28.00                -0.50                    -0.43             20.00
+7    F685          685.3  max  187.00          5.00             1.00                   4.5                   NaN                 0.00                    -0.32             17.82
+8    H656          656.5  min   59.50          5.35             1.00                   4.0                 30.00                -8.50                     0.16              8.92
+9    H656          656.5  min  186.75          8.10             0.86                   4.5                   NaN                  NaN                    -0.09              5.75
+10   H656          656.5  max  195.50          7.87             1.00                   5.0                   NaN                 2.50                    -0.17             10.51
+11   X439          439.4  min  107.50          6.36             1.00                   6.0                  9.00               -15.50                     0.28             13.27
+12   X439          439.4  max  209.50          3.72             1.00                   1.5                 -0.50                 3.50                    -1.38             30.06
+13  CN387          387.2  min  118.00          5.29             1.00                   2.0                 14.50                -4.50                     0.50             20.62
+14   N337          336.9  max   39.00          4.27             1.00                   4.5                 -4.50                10.00                    -0.99             28.71
+15   N337          336.9  min  130.25          4.33             1.00                   3.5                  9.25                -5.25                     1.11             37.79
+16   N337          336.9  max  211.50          2.52             1.00                   1.0                 -2.00                 1.50                    -2.74             31.05
+17   X298          297.7  min  142.25          4.36             1.00                   2.5                  2.75                -2.25                     0.17             12.40
+18   X298          297.7  max  202.50          4.93             1.00                   5.0                 -2.00                10.50                    -0.14             10.06
+
+most significant minimum before the event, per channel, vs the thickness of the first reflectance minimum:
+  note: H656 has more than one qualifying minimum before the event (time s, |t|): [(59.5, 8.9), (186.8, 5.7)]; the most significant is used
+  Ar750   750.6 nm  d_min(theory)  129.0 nm   t_min(obs)   45.5 s (noise sd 6.6, tilt shift +18.5/-13.0)
+  Ar707   706.9 nm  d_min(theory)  121.4 nm   t_min(obs)   49.8 s (noise sd 5.2, tilt shift +21.8/-4.2)
+  Ar420   420.0 nm  d_min(theory)   71.0 nm   t_min(obs)  105.5 s (noise sd 5.8, tilt shift +7.0/-9.0)
+  H656    656.5 nm  d_min(theory)  112.6 nm   t_min(obs)   59.5 s (noise sd 5.4, tilt shift +30.0/-8.5)
+  X439    439.4 nm  d_min(theory)   74.5 nm   t_min(obs)  107.5 s (noise sd 6.4, tilt shift +9.0/-15.5)
+  CN387   387.2 nm  d_min(theory)   64.8 nm   t_min(obs)  118.0 s (noise sd 5.3, tilt shift +14.5/-4.5)
+  N337    336.9 nm  d_min(theory)   52.3 nm   t_min(obs)  130.2 s (noise sd 4.3, tilt shift +9.2/-5.2)
+  X298    297.7 nm  d_min(theory)   45.2 nm   t_min(obs)  142.2 s (noise sd 4.4, tilt shift +2.8/-2.2)
+
+=== (C) blue/UV minima regression t_min = t_c - d_min/rate  (n = 5) ===
+rate = 0.813 nm/s = 48.8 nm/min ; fringes end (d = 0) at t_c = 196.4 s = 3.27 min ; extrapolated d(t=0) = 159.7 nm ; rms residual = 2.3 s
+95 % intervals (noise + baseline-tilt + optical-constant systematics; n = 5 points, treat as rough):
+  t_c  s      : 201 [169, 238]
+  rate nm/min : 46.1 [31.1, 80.1]
+  d(t=0) nm   : 155 [122, 228]   (F20 pre-etch mean 148.6, range 145-152)
+label-permutation test (120 permutations): RSS rank 2/120 -> p = 0.0167 (floor 1/120 = 0.0083); Spearman rho(d_min, t_min) = -0.90, exact one-sided p = 0.0417
+  note: 420.0/439.4 are near-duplicates in wavelength, so the effective number of distinct labels is ~4.
+Monte-Carlo null (minima uniform in 40-180 s): P(rate>0) = 0.500; & t_c in event window = 0.0986; & d(0) within +-20 % of F20 = 0.0625; & rms residual <= observed = 0.00002
+observed: t_c = 196 s in [188, 226]? True;  d(0) = 160 nm within +-20 % of 148.6? True
+leave-one-out: predict each channel's minimum time from the other four
+  X298   predicted  138.4 s, observed  142.2 s, error  +3.8 s
+  N337   predicted  133.0 s, observed  130.2 s, error  -2.8 s
+  CN387  predicted  116.5 s, observed  118.0 s, error  +1.5 s
+  Ar420  predicted  110.9 s, observed  105.5 s, error  -5.4 s
+  X439   predicted  102.3 s, observed  107.5 s, error  +5.2 s
+ALL 8 last-minima found by the rule (Ar750, Ar707, Ar420, H656, X439, CN387, N337, X298): rate = 51.5 nm/min, d = 0 at 192 s, d(t=0) = 165 nm, rms residual 2.4 s
+  label permutation over all 8 minima (20000 random permutations): p = 0.00010  (not independent evidence: near-duplicate wavelengths share nearly the same minimum, and the red minima sit in the start-up transient)
+  red minima alone (H656, Ar707, Ar750): slope gives 70 nm/min, d = 0 at 156 s (three points spanning only 16 nm: no leverage on their own)
+order of the five blue/UV minima in time: observed Ar420 < X439 < CN387 < N337 < X298; etching predicts X439 < Ar420 < CN387 < N337 < X298; a film GROWING from 148.6 nm would give N337 < CN387 < Ar420 < X439 < X298 (added thickness to first minimum: N337 18 nm, CN387 48 nm, Ar420 66 nm, X439 76 nm, X298 97 nm)
+out-of-sample predictions from the fitted line (not used in the fit):
+      key  wavelength_nm type   d_nm  t_pred_s  t_obs_nearest_s  obs_minus_pred_s  used_in_fit
+0   Ar750          750.6  min  129.0      37.8             45.5               7.7        False
+1   Ar707          706.9  min  121.4      47.2             49.8               2.6        False
+2   Ar420          420.0  min   71.0     109.0            105.5              -3.5         True
+3   Ar420          420.0  max  142.6      21.1            201.5             180.4        False
+4    F703          703.4  min  120.8      47.9              NaN               NaN        False
+5    F685          685.3  min  117.6      51.8              NaN               NaN        False
+6    H656          656.5  min  112.6      58.0             59.5               1.5        False
+7    X439          439.4  min   74.6     104.7            107.5               2.8         True
+8    X439          439.4  max  149.5      12.6            209.5             196.9        False
+9   CN387          387.2  min   64.8     116.8            118.0               1.2         True
+10  CN387          387.2  max  130.6      35.9              NaN               NaN        False
+11   N337          336.9  min   52.3     132.1            130.2              -1.8         True
+12   N337          336.9  max  109.2      62.1             39.0             -23.1        False
+13   X298          297.7  min   45.2     140.8            142.2               1.4         True
+14   X298          297.7  max   95.2      79.3            202.5             123.2        False
+15   X298          297.7  min  145.2      17.9            142.2             124.4        False
+
+implied wafer-view factor g from min -> pre-clear rise (confounded by emission trends; indicative only):
+  X298   observed x1.069 between t=142 s (d~45 nm) and 180 s (d~13 nm); theory for g=1 x1.165; implied g = 0.35
+  N337   observed x1.077 between t=130 s (d~52 nm) and 180 s (d~13 nm); theory for g=1 x1.191; implied g = 0.35
+  CN387  observed x1.071 between t=118 s (d~65 nm) and 180 s (d~13 nm); theory for g=1 x1.217; implied g = 0.28
+  Ar420  observed x1.137 between t=106 s (d~71 nm) and 180 s (d~13 nm); theory for g=1 x1.232; implied g = 0.55
+  X439   observed x1.097 between t=108 s (d~75 nm) and 180 s (d~13 nm); theory for g=1 x1.234; implied g = 0.38
+  Ar750  observed x1.183 between t=46 s (d~129 nm) and 180 s (d~13 nm); theory for g=1 x1.234; implied g = 0.77
+
+=== (D) late window (240 s .. RF off): is there a fringe pattern of a LATE clear? ===
+shared template amplitude alpha (~g for small g) over T_clear = 5..14 min: min -0.2080, max +0.0725; family-wise 95 % null |alpha| (block bootstrap, 60 s blocks, max over T_clear) = 0.1721
+  T_clear  5.00 min ( 29.7 nm/min): alpha = -0.2080
+  T_clear  6.00 min ( 24.8 nm/min): alpha = -0.1221
+  T_clear  7.00 min ( 21.2 nm/min): alpha = +0.0273
+  T_clear  8.00 min ( 18.6 nm/min): alpha = +0.0713
+  T_clear  9.00 min ( 16.5 nm/min): alpha = +0.0479
+  T_clear 10.00 min ( 14.9 nm/min): alpha = +0.0119
+  T_clear 11.00 min ( 13.5 nm/min): alpha = -0.0195
+  T_clear 12.00 min ( 12.4 nm/min): alpha = -0.0323
+  T_clear 13.00 min ( 11.4 nm/min): alpha = -0.0312
+  T_clear 14.00 min ( 10.6 nm/min): alpha = -0.0307
+  caveat: a cubic nuisance per channel absorbs most of a fringe whose period is comparable to the 10 min window; this test is only sensitive to the curvature change (kink) at the clear and to the faster UV fringes.
+injection test (does the method see a late-clear fringe of wafer-view factor g added to drift + bootstrap noise?):
+  g = 0.05, injected clear at  8.0 min: detected in  45 % of surrogates
+  g = 0.05, injected clear at 10.0 min: detected in  12 % of surrogates
+  g = 0.05, injected clear at 12.0 min: detected in  23 % of surrogates
+  g = 0.05, injected clear at 13.5 min: detected in  13 % of surrogates
+  g = 0.10, injected clear at  8.0 min: detected in  92 % of surrogates
+  g = 0.10, injected clear at 10.0 min: detected in  65 % of surrogates
+  g = 0.10, injected clear at 12.0 min: detected in  55 % of surrogates
+  g = 0.10, injected clear at 13.5 min: detected in  33 % of surrogates
+  g = 0.20, injected clear at  8.0 min: detected in 100 % of surrogates
+  g = 0.20, injected clear at 10.0 min: detected in 100 % of surrogates
+  g = 0.20, injected clear at 12.0 min: detected in 100 % of surrogates
+  g = 0.20, injected clear at 13.5 min: detected in 100 % of surrogates
+  g = 0.30, injected clear at  8.0 min: detected in 100 % of surrogates
+  g = 0.30, injected clear at 10.0 min: detected in 100 % of surrogates
+  g = 0.30, injected clear at 12.0 min: detected in 100 % of surrogates
+  g = 0.30, injected clear at 13.5 min: detected in 100 % of surrogates

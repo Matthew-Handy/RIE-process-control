@@ -1,0 +1,4 @@
+null,p_event,p_d0,p_both,p_both_and_tight,p_both_with_drop_one_freedom,p_d0_given_event
+independent uniform 40-180 s,0.0053,0.00747,0.00135,1e-05,0.01657,0.25471698113207547
+"common dip 60-160 s + 16 s scatter, random order",0.07051,0.112885,0.02874,9e-05,0.116865,0.40760175861579917
+"common dip, band-like channels later than Ar-like",0.05976,0.080645,0.019325,0.0,0.14665,0.32337684069611783

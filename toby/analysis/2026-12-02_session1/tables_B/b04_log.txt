@@ -1,0 +1,43 @@
+=== ratio metrics, late window 240 s .. RF off (log scale; % values) ===
+         signal                                                 class  late_linear_change_pct  mid_sd_pct  fast_sd_pct  r_mid_vs_pressure  r_mid_vs_CF4flow  event_change_pct  event_contrast_vs_mid_sd  drift_vs_numerator  mid_var_vs_numerator  fast_var_vs_numerator
+0         Ar750                 single channel Ar I 750.4 (reference)                  22.263       0.226        0.285              0.396             0.313             4.224                    18.716                 NaN                   NaN                    NaN
+1         Ar707                             single channel Ar I 706.7                  17.576       0.274        0.777              0.308             0.238             0.509                     1.856                 NaN                   NaN                    NaN
+2         Ar420                      single channel Ar I 420.1 (blue)                   4.555       0.244        0.273              0.311             0.163            -0.286                     1.171                 NaN                   NaN                    NaN
+3          F703           single channel F I 703.7 (on Ar 706.7 wing)                  -6.157       0.365        1.188              0.167            -0.006           -22.891                    62.670                 NaN                   NaN                    NaN
+4          F685                              single channel F I 685.6                 -21.574       0.345        1.249              0.257            -0.009           -19.844                    57.548                 NaN                   NaN                    NaN
+5          H656      single channel H-alpha 656.3 (or band/continuum)                 -40.147       0.345        1.145              0.078            -0.103           -12.397                    35.951                 NaN                   NaN                    NaN
+6          X439  single channel SiF 440 / Ar II / N2 band (undecided)                 -20.032       0.409        0.598              0.265            -0.087             7.732                    18.917                 NaN                   NaN                    NaN
+7         CN387          single channel CN 388 band (N + C) candidate                 -46.233       0.443        0.486              0.282            -0.032            67.452                   152.264                 NaN                   NaN                    NaN
+8          N337                single channel N2 337.1 band candidate                 -47.531       0.208        0.364              0.149            -0.093             9.325                    44.793                 NaN                   NaN                    NaN
+9          X298  single channel CO 297.7 or N2 297.7 band (undecided)                 -22.625       0.343        1.251              0.261             0.033             0.996                     2.908                 NaN                   NaN                    NaN
+10   F685/Ar750                 chemistry, classic F/Ar (65 nm apart)                 -35.855       0.243        1.225             -0.003            -0.305           -23.092                    95.140               1.662                 0.495                  0.962
+11   F703/Ar750                 chemistry, classic F/Ar (47 nm apart)                 -23.245       0.247        1.155             -0.115            -0.295           -26.016                   105.265               3.775                 0.458                  0.945
+12   F703/Ar707         chemistry, wavelength-matched (optics cancel)                 -20.185       0.261        1.178             -0.090            -0.258           -23.282                    89.057               3.278                 0.512                  0.984
+13   F685/Ar707                    chemistry, near wavelength-matched                 -33.298       0.254        1.204              0.016            -0.270           -20.251                    79.592               1.543                 0.544                  0.929
+14   X439/Ar750                                    SiF candidate / Ar                 -34.594       0.252        0.585              0.075            -0.422             3.370                    13.364               1.727                 0.381                  0.956
+15   X439/Ar420                SiF candidate / Ar, wavelength-matched                 -23.516       0.215        0.579              0.151            -0.351             8.033                    37.281               1.174                 0.278                  0.937
+16   X298/Ar750                                     CO candidate / Ar                 -36.714       0.229        1.226             -0.001            -0.259            -3.089                    13.465               1.623                 0.449                  0.962
+17  CN387/Ar750                                               CN / Ar                 -56.023       0.267        0.482              0.133            -0.318            60.668                   227.342               1.212                 0.363                  0.982
+18   CN387/N337            CN / N2 (nitrogen-normalised, 50 nm apart)                   2.473       0.277        0.515              0.339             0.019            53.169                   191.646               0.053                 0.392                  1.119
+19   N337/Ar750                          chamber state: nitrogen / Ar                 -57.085       0.144        0.403             -0.406            -0.625             4.905                    34.003               1.201                 0.480                  1.220
+20   H656/Ar750                                 chamber state: H / Ar                 -51.046       0.257        1.123             -0.243            -0.413           -15.948                    61.977               1.271                 0.557                  0.962
+21  Ar420/Ar750                      optics: blue / red, same species                 -14.483       0.078        0.321             -0.175            -0.397            -4.322                    55.753               3.179                 0.101                  1.385
+22  Ar707/Ar750                 control: same species, similar colour                  -3.834       0.166        0.773             -0.029            -0.032            -3.564                    21.416               0.218                 0.368                  0.988
+23    F685/F703                 control: same species, similar colour                 -16.428       0.279        1.333              0.099            -0.004             3.953                    14.163               0.761                 0.655                  1.140
+
+=== process record (PID flows / pressure) ===
+ICP on +30..60 s   P = 8.90 mTorr (sd 0.21); CF4 = 25.34 sccm; MFC01 = 5.61 sccm; CF4/MFC01 = 4.517; total = 30.95
+event 188..226 s   P = 8.62 mTorr (sd 0.35); CF4 = 26.06 sccm; MFC01 = 5.76 sccm; CF4/MFC01 = 4.526; total = 31.82
+240..270 s         P = 8.96 mTorr (sd 0.38); CF4 = 26.21 sccm; MFC01 = 5.80 sccm; CF4/MFC01 = 4.522; total = 32.01
+last 30 s          P = 8.07 mTorr (sd 0.16); CF4 = 30.34 sccm; MFC01 = 6.64 sccm; CF4/MFC01 = 4.570; total = 36.98
+pressure never reached the 10 mTorr set point during ICP: max 9.49, mean 8.29, min 6.72 mTorr; PID raised CF4 25.3 -> 30.5 sccm (+20 %) and MFC01 5.60 -> 6.67 sccm (+19 %), flow ratio changed only +1.1 %
+
+=== unmixing checks (least squares, no intercept) ===
+F703 = +0.523*F685 +0.374*Ar707  [pre-event 40..180 s]  residual sd 1.05 % ; implied Ar-wing share of the 703.4 window = 47 %
+F703 = +0.569*F685 +0.242*Ar707  [late 240 s..end]  residual sd 1.15 % ; implied Ar-wing share of the 703.4 window = 45 %
+F703 = +0.810*F685 +0.118*Ar707  [whole 40 s..end]  residual sd 3.08 % ; implied Ar-wing share of the 703.4 window = 20 %
+Ar420 = +0.485*Ar750 +0.850*N337  [pre-event 40..180 s]  residual sd 3.74 % ; implied nitrogen-band share of the 420.0 window = 62 %
+Ar420 = +0.872*Ar750 +0.343*N337  [late 240 s..end]  residual sd 0.43 % ; implied nitrogen-band share of the 420.0 window = 18 %
+Ar420 = +0.814*Ar750 +0.454*N337  [whole 40 s..end]  residual sd 2.82 % ; implied nitrogen-band share of the 420.0 window = 26 %
+  (coefficients that change sign or size between windows mean the two-component picture is NOT adequate; thin-film optics and unlisted bands also move these channels. Line shares cannot be settled without full spectra.)
+420/750 today: 1.157 at 4 min -> 1.000 at the end; N337/Ar750 0.842 -> 0.387 (archive: 0.92 with N337/Ar750 = 0.14 on 2026-09-14; 2.7 -> 1.7 with N337/Ar750 = 5.2 -> 0.9 in Lab 3)

@@ -1,0 +1,4 @@
+file,rows,columns,first_timestamp,last_timestamp,span_s,dt_median_s,dt_min_s,dt_max_s,gaps_over_1p5x_nominal,duplicate_timestamps,non_monotonic_steps,nan_cells,note
+DATALOG_2026-12-02.csv,43620,41,00:00:00.100,12:07:08.100,43628.0,1.0,0.9,1.1,0,0,0,454512,"NaN only in the 12 OES columns, 37876 rows each (before the first OES scan of the day)"
+OES_2026-12-02_S1_RUN1.csv,856,13,11:26:44.519,11:48:07.019,1282.5,1.4999,1.4969,1.5029,0,0,0,0,Log Interval was set to 1000 ms but rows are 1.5 s apart: every 3rd 0.5 s scan
+S1_OES-trend.txt,2567,24,11:26:44.500,11:48:07.500,1283.0,0.5,0.5,0.5,0,0,0,0,12 Time/Intensity pairs; all 12 time columns identical: True; 2567 of 3600 buffer points used

@@ -1,0 +1,11 @@
+row,name,stored_nm,Sept14_MidBackside_100ms_window,Sept14_MidBackside_100ms_base,Sept14_MidBackside_100ms_line_fraction,Lab3_after_start_N2rich_100ms_window,Lab3_after_start_N2rich_100ms_base,Lab3_after_start_N2rich_100ms_line_fraction,Lab3_10min_100ms_window,Lab3_10min_100ms_base,Lab3_10min_100ms_line_fraction,Lab3_end_100ms_window,Lab3_end_100ms_base,Lab3_end_100ms_line_fraction
+1,Ar 1 reference,750.6,690,2,1.0,9242,3578,0.61,10494,1140,0.89,9150,294,0.97
+2,F-2,685.3,33,-35,,3069,1938,0.37,1650,1034,0.37,635,392,0.38
+3,OH-related,336.9,99,21,,47805,5048,0.89,18749,7566,0.6,8183,6889,0.16
+4,F 1 emission,703.4,18,-16,,1882,1482,0.21,1590,1378,0.13,816,767,0.06
+5,H-alpha,656.5,-11,-61,,7579,8110,-0.07,4932,2850,0.42,2859,587,0.79
+7,CO-related1,297.7,54,-27,,4637,1573,0.66,3662,2654,0.28,3485,3082,0.12
+8,SiF candidate,439.4,21,-7,,8452,7726,0.09,5121,4900,0.04,4085,4058,0.01
+10,CH-related,387.2,52,-20,,60000,18804,0.69,60000,16709,0.72,15896,7632,0.52
+11,Ar,706.9,96,-42,,1971,1577,0.2,2142,1259,0.41,1548,542,0.65
+12,Ar/Siox,420.0,633,116,0.82,25001,12033,0.52,21360,9917,0.54,15409,6774,0.56

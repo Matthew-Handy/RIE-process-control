@@ -1,0 +1,13 @@
+oes_capture_row,stale_label,wavelength_set_nm,wavelength_typed_per_addendum_nm,aligned_column,pointed_at_unconfirmed,used,window_px,datalog_column,oes_csv_column,trend_columns
+1,Ar 1 reference,750.6,750.3,oes_750p6,"Ar I 750.4 (reference, red)",True,7,OES Channel Ar 1 reference [Counts],Ar 1 reference [750.6 nm],Time - Ar 1 reference | Intensity (Counts) - Ar 1 reference
+2,F-2,685.3,685.6,oes_685p3,F I 685.6 (second F line),True,7,OES Channel F-2 [Counts],F-2 [685.3 nm],Time - F-2 | Intensity (Counts) - F-2
+3,OH-related,336.9,336.9,oes_336p9,N2 337.1 band (air). NOT OH,True,7,OES Channel OH-related [Counts],OH-related [336.9 nm],Time - OH-related | Intensity (Counts) - OH-related
+4,F 1 emission,703.4,703.4,oes_703p4,F I 703.7 (main F line),True,7,OES Channel F 1 emission [Counts],F 1 emission [703.4 nm],Time - F 1 emission | Intensity (Counts) - F 1 emission
+5,H-alpha,656.5,656.3,oes_656p5,H-alpha 656.3 (water / hydrogen),True,7,OES Channel H-alpha [Counts],H-alpha [656.5 nm],Time - H-alpha | Intensity (Counts) - H-alpha
+6,H-beta,179.8,,oes_179p8_a,unused (left at 179.8 nm). NOT H-beta,False,as found (1?),OES Channel H-beta [Counts],H-beta [179.8 nm],Time - H-beta | Intensity (Counts) - H-beta
+7,CO-related1,297.7,297.5,oes_297p7,CO 297.7 candidate (oxide product),True,7,OES Channel CO-related1 [Counts],CO-related1 [297.7 nm],Time - CO-related1 | Intensity (Counts) - CO-related1
+8,SiF candidate,439.4,439.6,oes_439p4,"SiF 440 / Ar II, undecided",True,7,OES Channel SiF candidate [Counts],SiF candidate [439.4 nm],Time - SiF candidate | Intensity (Counts) - SiF candidate
+9,CO-related2,179.8,,oes_179p8_b,unused (left at 179.8 nm),False,as found (1?),OES Channel CO-related2 [Counts],CO-related2 [179.8 nm],Time - CO-related2 | Intensity (Counts) - CO-related2
+10,CH-related,387.2,387.4,oes_387p2,CN 387-388 band (N + C). NOT CH,True,7,OES Channel CH-related [Counts],CH-related [387.2 nm],Time - CH-related | Intensity (Counts) - CH-related
+11,Ar,706.9,706.6,oes_706p9,Ar I 706.7 (partner for the F lines),True,7,OES Channel Ar [Counts],Ar [706.9 nm],Time - Ar | Intensity (Counts) - Ar
+12,Ar/Siox,420.0,420.0,oes_420p0,"Ar I 420.1 (blue, fringe channel)",True,7,OES Channel Ar/Siox [Counts],Ar/Siox [420.0 nm],Time - Ar/Siox | Intensity (Counts) - Ar/Siox

@@ -1,0 +1,13 @@
+key,stale_name,wavelength_nm,working_label
+Ar750,Ar 1 reference,750.6,Ar I 750.4 (reference)
+Ar707,Ar,706.9,Ar I 706.7
+Ar420,Ar/Siox,420.0,Ar I 420.1 (blue)
+F703,F 1 emission,703.4,F I 703.7 (on Ar 706.7 wing)
+F685,F-2,685.3,F I 685.6
+H656,H-alpha,656.5,H-alpha 656.3 (or band/continuum)
+X439,SiF candidate,439.4,SiF 440 / Ar II / N2 band (undecided)
+CN387,CH-related,387.2,CN 388 band (N + C) candidate
+N337,OH-related,336.9,N2 337.1 band candidate
+X298,CO-related1,297.7,CO 297.7 or N2 297.7 band (undecided)
+unused_a,H-beta,179.8,"unused (179.8 nm, no light)"
+unused_b,CO-related2,179.8,"unused (179.8 nm, no light)"

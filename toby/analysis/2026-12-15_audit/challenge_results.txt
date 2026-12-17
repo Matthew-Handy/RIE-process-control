@@ -1,0 +1,51 @@
+S1 60-120 medians [2510.0, 3114.928, 2574.5, 17944.358, 8696.5, 17273.928]
+ratio median, successive-difference variation % 0.80681 0.924
+C 703/387 threshold .22, -10%, nominal, +10% ratio scaling [207.82, 212.32, 216.82]
+max 420 39069.145 primary & rolling calls (207.82, 207.82)
+stateless calls, ratio error -5%,0,+5%,+10% [254.32, 230.32, 227.32, 222.82]
+S2 60-120 medians [2532.143, 3654.572, 2190.214, 21808.144, 6037.857, 8942.142]
+ratio median, successive-difference variation % 0.69346 0.962
+C 703/387 threshold .22, -10%, nominal, +10% ratio scaling [None, None, None]
+max 420 63087.855 primary & rolling calls (None, None)
+stateless calls, ratio error -5%,0,+5%,+10% [None, None, None, 66.52]
+S2 451 reference comparison. S1 row 9 was 179.8 nm.
+Exploratory only. Confirm pixel saturation status, settings and map separately.
+Seconds n   raw451   raw420   raw750.6   451/420   451/750.6    % change from first window in same order
+ 30- 60 20  13958.79 34963.36 24180.57  0.39845    0.57579     +0.00 +0.00 +0.00 +0.00 +0.00
+ 60- 90 20  11473.14 29289.36 21744.21  0.39212    0.52681     -17.81 -16.23 -10.08 -1.59 -8.51
+ 90-120 20  10176.57 25681.57 21850.71  0.39582    0.46596     -27.10 -26.55 -9.64 -0.66 -19.07
+Windows beyond verified pre-shutdown coverage omitted. No endpoint inferred.
+S1 threshold starts, completed calls
+0.94 [195.82, 200.32, 201.82]
+0.92 [197.32, 201.82, 203.32]
+0.9 [198.82, 206.32, 207.82]
+0.88 [201.82, 206.32, 207.82]
+S2 pressure last 10 gas, first 10 RF, 30-60, 90-120 [7.7323, 6.7797, 7.165, 7.5717]
+Synthetic ramp injected only into S2 703.4 counts from t=65s. S2 ends at 120s.
+15 0.1 (None, None)
+15 0.15 (None, 84.52)
+15 0.2 (83.02, 83.02)
+15 0.25 (81.52, 81.52)
+30 0.1 (None, None)
+30 0.15 (None, None)
+30 0.2 (96.52, 93.52)
+30 0.25 (90.52, 89.02)
+45 0.1 (None, None)
+45 0.15 (None, None)
+45 0.2 (107.02, 107.02)
+45 0.25 (104.02, 98.02)
+C injected 25s ramps start, 703 drop, 387 rise, trigger
+65 0.2 0.6 93.52
+65 0.2 0.3 None
+65 0.15 0.5 None
+85 0.2 0.6 None
+85 0.2 0.3 None
+85 0.15 0.5 None
+S1 trend subsampling, seconds after DATALOG RF1 enable
+1 x0.5s [(205.8, 205.8)]
+2 x0.5s [(206.3, 206.3), (203.8, 203.8)]
+3 x0.5s [(205.8, 205.8), (207.8, 207.8), (205.3, 205.3)]
+Projected seconds at nominal 120 s RF; unrounded local crossings, slower by 20% and faster by 20%
+1 [ 90.73 119.48  28.75 179.27 150.52]
+0.8 [113.41 149.35  35.94 156.59 120.65]
+1.2 [ 75.6   99.56  23.96 194.4  170.44]
