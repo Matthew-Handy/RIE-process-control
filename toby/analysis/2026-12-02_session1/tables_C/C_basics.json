@@ -1,0 +1,21 @@
+{
+ "sha12_DATALOG_2026-12-02.csv": "d1e64d2200ff",
+ "sha12_OES_2026-12-02_S1_RUN1.csv": "9ae787e83098",
+ "sha12_S1_OES-trend.txt": "511decff434f",
+ "bias_on_flag": "2026-12-02 11:29:15.700000",
+ "icp_on_flag": "2026-12-02 11:32:01.700000",
+ "rf_off_first_row_after": "2026-12-02 11:45:50.900000",
+ "first_light": "2026-12-02 11:29:17",
+ "icp_light_first_sample": "2026-12-02 11:32:01.500000",
+ "last_bright_sample": "2026-12-02 11:45:51",
+ "icp_duration_from_light_s": 830.0,
+ "icp_duration_from_flags_s": 829.2,
+ "bias_only_s": 166.0,
+ "csv_vs_trend_max_abs_diff_counts": 0.005000000001018634,
+ "csv_is_every_nth_trend": [
+  3
+ ],
+ "datalog_rows_in_span": 1284,
+ "datalog_rows_matched": 1284,
+ "t0_icp_convention": "2026-12-02 11:32:01"
+}

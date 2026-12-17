@@ -1,0 +1,48 @@
+time_pc,time_end_pc,t_since_icp_on_s,event,evidence,basis,uncertainty_s,student_reported,agreement
+00:00:00.1,,-41521.6,"DATALOG starts (PLASMICON auto-logging, new file at midnight)","first row; tool idle, PRES2 = 9.999 Torr (clamp: chamber above gauge range), pump off, water flow ~0",logged,0.5,,
+09:35:58.3,,-6963.4,Chiller running: water flow > 2.0 L/min,Water Flow rises from ~0.001 to 2.49 L/min; temperature falls from 22.55 C to 18.9 C over the next ~20 min,logged,1.0,"chamber at atmosphere 09:28-09:31 (photos), chiller off",consistent
+10:10:24.7,,-4897.0,Flow pulses on MFC01 and MFC02 with all MFC valves closed,"MFC01 peak 82.7 sccm, MFC02 peak 45.5 sccm, lasting ~6 s","inferred (gas cylinders / manifold opened, lines pressurised)",2.0,,
+10:12:43.7,10:12:48.7,-4758.0,Vent valve VE05 open,VE05 TRUE for 5 s; MFC02 (N2) flow blip 19 sccm as it closes; PRES2 stays at 9.999 (chamber was already at atmosphere),logged,1.0,"door opened alarm 10:12:51, wafer loaded",consistent (alarm 2-7 s after the vent pulse)
+10:16:23.7,,-4538.0,MECH1 start (roughing begins),Pump Contactor FALSE -> TRUE,logged,1.0,(not stated),
+10:16:43.7,,-4518.0,PRES2 comes on scale,"PRES2 < 9.999 Torr; 1 Torr at 10:16:56, 10 mTorr at 10:19:38",logged,1.0,,
+10:31:23.9,10:31:43.9,-3637.8,OES values arrive in DATALOG (short scan),"21 fresh 1 s rows, then the last value is held (stale)",logged,1.0,OES scan + background test ~10:30-10:32,consistent
+10:32:03.9,10:32:15.9,-3597.8,OES values arrive in DATALOG (short scan),"13 fresh 1 s rows, then the last value is held (stale)",logged,1.0,OES scan + background test ~10:30-10:32,consistent
+10:44:10.0,,-2871.7,Roughing reaches 1 mTorr on PRES2 (31 s median),median then flattens near 0.91 mTorr; single reading at the 0.5 mTorr clamp at 10:45:31,logged,30.0,,
+10:47:55.1,,-2646.6,PRES2 rises (chamber briefly not pumped),0.91 -> 1.47 mTorr in 8 s,inferred (AV1 closed before opening GV1),5.0,,
+10:48:23.1,,-2618.6,PRES2 drops to the 0.5 mTorr clamp within ~4 s and stays there,"PRES2 = 5.0e-4 Torr from here until gas on (41 min), except 3 samples when the gauge isolation valve opened",inferred (GV1 opened and turbo started; neither is logged),5.0,turbo started ~10:51-10:52,DISAGREES by ~3 min unless 10:51 was the turbo reaching NORMAL
+10:51:22.2,,-2439.5,Gauge isolation valve opened: PRES1 starts to read,"PRES1 leaves the 5.95e-11 placeholder, overshoots to 26 mTorr (gas trapped behind the valve: PRES2 also jumps to 7.5 mTorr for 3 samples), then decays",logged signature,2.0,gauge isolation opened 10:51:21,agrees within ~2 s
+10:53:08.0,,-2333.7,"PRES1 burst (single-sample jump, decays in ~10 s)",9.21e-04 -> 1.14e-03 Torr,logged; cause unknown (operator action? virtual leak?),1.0,,
+10:58:51.3,,-1990.4,PRES1 <= 3e-4 Torr (SOP base-pressure criterion),PRES1 reading,logged,2.0,,
+10:59:50.0,,-1931.7,"PRES1 burst (single-sample jump, decays in ~10 s)",2.70e-04 -> 3.57e-04 Torr,logged; cause unknown (operator action? virtual leak?),1.0,,
+11:05:39.0,,-1582.7,"PRES1 burst (single-sample jump, decays in ~10 s)",1.66e-04 -> 2.58e-04 Torr,logged; cause unknown (operator action? virtual leak?),1.0,,
+11:10:51.0,,-1270.7,"PRES1 burst (single-sample jump, decays in ~10 s)",1.26e-04 -> 1.94e-04 Torr,logged; cause unknown (operator action? virtual leak?),1.0,,
+11:18:29.5,,-812.2,Gauge isolation valve closed: last valid PRES1 = base pressure,"PRES1 = 9.71e-05 Torr, still falling 3.0 %/min; then back to placeholder",logged signature,2.0,gauge isolation later closed,consistent
+11:26:44.5,,-317.2,OES scan and disk log start (main scan),"first row of OES CSV, of the trend export, and first fresh OES row in DATALOG",logged,0.5,OES scan restarted ~11:34 with plasma already on,DISAGREES: scan started 151 s BEFORE bias on and ran without a break
+11:28:56.6,,-185.1,"Recipe starts: VE04 (CF4) opens, VE01 ('Ar') 1 s later",VE04 TRUE; VE01 TRUE at 11:28:57.6; PRES2 burst to 9.4 mTorr for one sample,logged,1.0,,
+11:28:58.6,,-183.1,CF4 flow starts,MFC04 > 0; reaches 24.9 sccm at 11:29:04; PRES2 settles at 6.64 mTorr with CF4 only,logged,1.0,,
+11:29:15.7,,-166.0,'Ar' flow reading appears,"MFC01 reads 0 for 18 s after VE01 opened, then 4.16 sccm","logged (the 0 reading may be a low-flow cut-off, not zero flow)",1.0,,
+11:29:15.7,,-166.0,"BIAS ON (RF2 enable), recipe step 7",RF2 enable FALSE -> TRUE between 11:29:14.7 and 11:29:15.7; forward 20 W at 11:29:16.7,logged,1.0,bias on at step 7 before ICP,agrees
+11:29:16.7,,-165.0,Bias match TUNE capacitor step,match2_bias_tune_pct: 34 % -> 37 % (1 % resolution),logged,1.0,,
+11:29:17.0,,-164.7,First light (bias-only glow),750.6 nm channel 1016 counts (dark 4 +/- 14); 2969 counts 1 s later,"logged (OES trend, 0.5 s)",0.5,plasma visible ~11:32,"glow is 165 s EARLIER than stated (dim, bias only)"
+11:29:17.7,,-164.0,Bias match TUNE capacitor step,match2_bias_tune_pct: 37 % -> 36 % (1 % resolution),logged,1.0,,
+11:29:22.7,,-159.0,Bias reflected power 1 W (single sample),RF2 reflected = 1 W; only non-zero reflected reading of the day,logged,1.0,,
+11:29:23.7,,-158.0,Bias match LOAD capacitor step,match2_bias_load_pct: 32 % -> 35 % (1 % resolution),logged,1.0,,
+11:29:38.7,11:30:17.7,-143.0,Pressure falls at constant flow,"PRES2 6.2 -> 1.1 mTorr by 11:30:17 while MFC04 = 25.10, MFC01 = 5.57 sccm",inferred (GV1 being OPENED; not logged),5.0,closed GV1 at step 8,"pressure history implies GV1 was opened first, then closed"
+11:30:56.7,,-65.0,Bias match LOAD capacitor step,match2_bias_load_pct: 35 % -> 36 % (1 % resolution),logged,1.0,,
+11:31:37.7,11:32:01.7,-24.0,Pressure rises at constant flow,PRES2 1.1 -> 7.0 mTorr at 11:31:57; 8.12 mTorr in the last row before ICP on,inferred (GV1 being CLOSED; not logged),5.0,pressure read 8.0E-3 vs 1.0E-2 setpoint at ~11:32,agrees (8.12 mTorr)
+11:32:01.5,,-0.2,ICP ignition seen by OES,750.6 nm 292 -> 7445 -> 16282 counts in consecutive 0.5 s samples,"logged (OES trend, 0.5 s)",0.5,,
+11:32:01.7,,0.0,"ICP ON (RF1 enable), recipe steps 8-14 pass within 1 s; PID starts",RF1 enable FALSE -> TRUE between 11:32:00.7 and 11:32:01.7; forward 100 W in the same row; flows start to creep up from the next row,logged,1.0,plasma visible ~11:32; Pressure Control enabled ~11:32,agrees
+11:32:02.7,,1.0,Bias match TUNE capacitor step,match2_bias_tune_pct: 36 % -> 33 % (1 % resolution),logged,1.0,,
+11:32:02.7,,1.0,Bias match LOAD capacitor step,match2_bias_load_pct: 36 % -> 33 % (1 % resolution),logged,1.0,,
+11:34:28.7,,147.0,ICP match LOAD capacitor step,match1_icp_load_pct: 44 % -> 43 % (1 % resolution),logged,1.0,,
+11:34:59.7,,178.0,ICP match TUNE capacitor step,match1_icp_tune_pct: 37 % -> 38 % (1 % resolution),logged,1.0,,
+11:36:17.7,,256.0,DATALOG OES sampling phase slip,"one DATALOG row advanced 1 trend sample, the next 3 (normally 2); no data lost in the trend export",logged,1.0,,
+11:45:50.9,,829.2,RF OFF: ICP and bias disabled in the same row (recipe steps 16-17),RF1 and RF2 enable TRUE -> FALSE between 11:45:49.9 and 11:45:50.9; MFC flows drop in the next row,logged,1.0,plasma off / recipe done 11:46 PC (11:43 phone),agrees (11:45:51)
+11:45:51.5,,829.8,Light out,750.6 nm 25042 -> 658 counts,"logged (OES trend, 0.5 s)",0.5,,
+11:46:15.9,,854.2,Gas valves VE01 and VE04 close (recipe end),MFC04 reading decays to 0 by 11:46:14,logged,1.0,,
+11:48:07.5,,965.8,OES scan stopped,last trend sample and last OES CSV row; DATALOG OES columns hold the last value from here on (stale),logged,0.5,,
+11:52:41.0,11:56:27.0,1239.3,Ar purge through MFC01,"VE01 open 11:52:41-11:56:27; flow > 45 sccm from 11:52:58 to 11:56:10 (193 s), plateau 50.5 sccm at 8.6 mTorr",logged,1.0,Ar purge ~11:48-11:52,"DISAGREES by ~4 min (matches the phone clock, 3 min behind)"
+11:56:48.0,,1486.3,MFC01 flow blip with VE01 closed,10.9 sccm for 2 s,inferred (manifold switched for the line purge),1.0,,
+11:57:01.0,12:00:38.1,1499.3,CF4-line Ar purge through MFC04,"VE04 open 11:57:01-12:00:38; MFC04 pegged at 50.000 sccm (its full scale: saturated, real Ar flow unknown); PRES2 14.4 mTorr",logged,1.0,then CF4-line Ar purge,consistent
+11:59:18.1,,1636.4,Pressure step during the line purge,PRES2 14.4 -> 34.0 mTorr with MFC04 still pegged,"inferred (GV1 closed further, or more Ar through the pegged MFC; cannot tell)",5.0,,
+12:07:08.1,,2106.4,DATALOG copy ends,"last row; Pump Contactor still TRUE, PRES2 at the 0.5 mTorr clamp, so the turbo was still pumping 6.5 min after the purge. Turbo STOP is not in this file.",logged,0.5,then turbo STOP; files copied ~12:04-12:09,copy time consistent; turbo stop not visible

@@ -1,0 +1,25 @@
+signal,class,late_linear_change_pct,mid_sd_pct,fast_sd_pct,r_mid_vs_pressure,r_mid_vs_CF4flow,event_change_pct,event_contrast_vs_mid_sd,drift_vs_numerator,mid_var_vs_numerator,fast_var_vs_numerator
+Ar750,single channel Ar I 750.4 (reference),22.26,0.2257,0.2848,0.3963,0.3133,4.224,18.72,,,
+Ar707,single channel Ar I 706.7,17.58,0.2745,0.7775,0.3084,0.2381,0.5094,1.856,,,
+Ar420,single channel Ar I 420.1 (blue),4.555,0.2444,0.2727,0.3106,0.1634,-0.2863,1.171,,,
+F703,single channel F I 703.7 (on Ar 706.7 wing),-6.157,0.3653,1.188,0.1671,-0.005795,-22.89,62.67,,,
+F685,single channel F I 685.6,-21.57,0.3448,1.249,0.257,-0.009484,-19.84,57.55,,,
+H656,single channel H-alpha 656.3 (or band/continuum),-40.15,0.3448,1.145,0.0781,-0.1033,-12.4,35.95,,,
+X439,single channel SiF 440 / Ar II / N2 band (undecided),-20.03,0.4087,0.5982,0.2653,-0.08738,7.732,18.92,,,
+CN387,single channel CN 388 band (N + C) candidate,-46.23,0.443,0.4865,0.2819,-0.03168,67.45,152.3,,,
+N337,single channel N2 337.1 band candidate,-47.53,0.2082,0.3645,0.1486,-0.09305,9.325,44.79,,,
+X298,single channel CO 297.7 or N2 297.7 band (undecided),-22.63,0.3426,1.251,0.2608,0.03293,0.9963,2.908,,,
+F685/Ar750,"chemistry, classic F/Ar (65 nm apart)",-35.85,0.2427,1.225,-0.003391,-0.3048,-23.09,95.14,1.662,0.4954,0.9623
+F703/Ar750,"chemistry, classic F/Ar (47 nm apart)",-23.24,0.2471,1.155,-0.115,-0.2947,-26.02,105.3,3.775,0.4579,0.9454
+F703/Ar707,"chemistry, wavelength-matched (optics cancel)",-20.19,0.2614,1.178,-0.0904,-0.2581,-23.28,89.06,3.278,0.5123,0.9837
+F685/Ar707,"chemistry, near wavelength-matched",-33.3,0.2544,1.204,0.01563,-0.2697,-20.25,79.59,1.543,0.5444,0.9292
+X439/Ar750,SiF candidate / Ar,-34.59,0.2522,0.5848,0.07532,-0.4221,3.37,13.36,1.727,0.3806,0.9556
+X439/Ar420,"SiF candidate / Ar, wavelength-matched",-23.52,0.2155,0.5789,0.151,-0.351,8.033,37.28,1.174,0.2779,0.9367
+X298/Ar750,CO candidate / Ar,-36.71,0.2294,1.226,-0.0005474,-0.2591,-3.089,13.47,1.623,0.4485,0.9616
+CN387/Ar750,CN / Ar,-56.02,0.2669,0.4821,0.1328,-0.3176,60.67,227.3,1.212,0.3629,0.982
+CN387/N337,"CN / N2 (nitrogen-normalised, 50 nm apart)",2.473,0.2774,0.5147,0.3386,0.01925,53.17,191.6,0.05349,0.3922,1.119
+N337/Ar750,chamber state: nitrogen / Ar,-57.08,0.1443,0.4025,-0.4056,-0.6245,4.905,34,1.201,0.4802,1.22
+H656/Ar750,chamber state: H / Ar,-51.05,0.2573,1.123,-0.243,-0.4132,-15.95,61.98,1.271,0.5568,0.9617
+Ar420/Ar750,"optics: blue / red, same species",-14.48,0.07752,0.321,-0.1748,-0.3972,-4.322,55.75,3.179,0.1006,1.385
+Ar707/Ar750,"control: same species, similar colour",-3.834,0.1664,0.773,-0.02884,-0.03224,-3.564,21.42,0.2181,0.3676,0.9885
+F685/F703,"control: same species, similar colour",-16.43,0.2791,1.333,0.09892,-0.004134,3.953,14.16,0.7615,0.6551,1.14

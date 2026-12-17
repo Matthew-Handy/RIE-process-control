@@ -1,0 +1,7 @@
+recipe_steps,start,end,duration_s,boundary
+"steps 0-6: valves open, flows set, wait for flows",11:28:56.6,11:29:15.7,19.1,VE04 open row to RF2 enable row
+"steps 7-8: bias on, 'User closes GV1' wait",11:29:15.7,11:32:01.7,166.0,RF2 enable row to RF1 enable row
+"steps 9-14: pressure SV, PID on, auto-tune, ICP SV, ICP on",11:32:01.7,11:32:01.7,0.0,all inside one 1 s log row
+step 15: 'Do process' (from OES light),11:32:01.5,11:45:51.5,830.0,"0.5 s trend, +/- 0.5 s"
+step 15: 'Do process' (from enable flags),11:32:01.7,11:45:50.9,829.2,"1 s rows, +/- 1 s"
+"steps 16-24: RF off, PID off, flows to 0, valves close",11:45:50.9,11:46:15.9,25.0,RF enable row to VE04 closed row

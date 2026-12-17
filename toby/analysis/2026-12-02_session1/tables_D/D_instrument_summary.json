@@ -1,0 +1,53 @@
+{
+ "n_pixels": 3648,
+ "first_nm": 179.8,
+ "last_nm": 1208.42,
+ "pitch_nm_at": {
+  "300": 0.25,
+  "400": 0.26,
+  "500": 0.27,
+  "600": 0.28,
+  "700": 0.29,
+  "750": 0.285
+ },
+ "fwhm_median_nm": 2.4,
+ "fwhm_range_nm": [
+  1.97,
+  3.98
+ ],
+ "fwhm_linear_fit_nm": {
+  "slope": -0.002410094458837294,
+  "intercept": 4.284564119016254
+ },
+ "offset_median_nm": -0.282,
+ "offset_red_650_780_median_nm": -0.414,
+ "offset_note": "Instrument reads LOW in the red by about this much (apparent = NIST + offset). Below 600 nm not measured reliably (only Ar I 404.44, probably blended with the N2 405.9 band); treat as unknown +/-0.4 nm.",
+ "offset_by_line": {
+  "404.4418": 0.358,
+  "696.5431": -0.407,
+  "727.2936": -0.553,
+  "738.398": -0.423,
+  "763.5106": -0.407,
+  "794.8176": -0.164,
+  "801.4786": -0.306,
+  "826.4522": 0.001,
+  "842.4648": -0.167,
+  "852.1442": -0.096,
+  "912.2967": -0.322
+ },
+ "fwhm_by_line": {
+  "404.4418": 3.23,
+  "696.5431": 2.41,
+  "727.2936": 2.4,
+  "738.398": 2.49,
+  "763.5106": 2.4,
+  "794.8176": 2.16,
+  "801.4786": 2.37,
+  "826.4522": 1.98,
+  "842.4648": 2.71,
+  "852.1442": 2.22,
+  "912.2967": 2.12
+ },
+ "n_fits": 32,
+ "note": "FWHM and offset from Gaussian+linear fits to isolated Ar I lines in four archive snapshots (same device, same 3648-pixel grid as Session 1: photo 20 pixels 817/1984/942 = 387.16/706.89/419.99 nm on this grid)."
+}

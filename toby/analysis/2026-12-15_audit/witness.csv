@@ -1,0 +1,10 @@
+run,site,quality,H1,u_H1,H0,u_H0,T0,u_T0,R,u_R,P,u_P,blank,u_blank,notes
+S05,center,pending,,,,,,,,,,,,,nm and absolute bounds
+S05,side_A,pending,,,,,,,,,,,,,enter exact coordinates in notes
+S05,side_B,pending,,,,,,,,,,,,,replace site list with all required sites
+S06,center,pending,,,,,,,,,,,,,
+S06,side_A,pending,,,,,,,,,,,,,
+S06,side_B,pending,,,,,,,,,,,,,
+S07,center,pending,,,,,,,,,,,,,
+S07,side_A,pending,,,,,,,,,,,,,
+S07,side_B,pending,,,,,,,,,,,,,

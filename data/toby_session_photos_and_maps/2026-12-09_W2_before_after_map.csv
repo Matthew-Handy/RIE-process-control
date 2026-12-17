@@ -1,0 +1,10 @@
+order,position,before_nm,after_nm,removed_nm,after_gof
+1,Center,167.1,75.79,91.31,not reported
+2,Left plan,169.14,76.06,93.08,not reported
+3,Left edge,167.09,77.61,89.48,not reported
+4,Right edge,166.44,74.75,91.69,not reported
+5,Right plan,161.66,76.49,85.17,not reported
+6,Bottom plan,172.63,82.28,90.35,not reported
+7,Bottom edge,169.39,84.51,84.88,not reported
+8,Top plan,169.39,73.01,96.38,not reported
+9,Top edge,160.45,69.08,91.37,0.795

@@ -1,0 +1,10 @@
+run,site,quality,H1,u_H1,H0,u_H0,T0,u_T0,R,u_R,P,u_P,blank,u_blank,notes,pair_quality,H2,u_H2,Si0,u_Si0,blank2,u_blank2,coordinates_mm,profile_ids,mask_id,blank_id,ellipsometry_id,AFM_id
+S05,center,pending,,,,,,,,,,,,,nm and absolute bounds,pending,,,,,,,,,,,,
+S05,side_A,pending,,,,,,,,,,,,,enter exact coordinates in notes,pending,,,,,,,,,,,,
+S05,side_B,pending,,,,,,,,,,,,,replace site list with all required sites,pending,,,,,,,,,,,,
+S06,center,pending,,,,,,,,,,,,,,pending,,,,,,,,,,,,
+S06,side_A,pending,,,,,,,,,,,,,,pending,,,,,,,,,,,,
+S06,side_B,pending,,,,,,,,,,,,,,pending,,,,,,,,,,,,
+S07,center,pending,,,,,,,,,,,,,,pending,,,,,,,,,,,,
+S07,side_A,pending,,,,,,,,,,,,,,pending,,,,,,,,,,,,
+S07,side_B,pending,,,,,,,,,,,,,,pending,,,,,,,,,,,,

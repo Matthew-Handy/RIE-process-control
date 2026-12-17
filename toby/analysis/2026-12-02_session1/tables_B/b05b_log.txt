@@ -1,0 +1,73 @@
+=== EARLY window: species-matched Ar ratio fits, data 40-185 s only (before the chemistry event) ===
+Ar420/Ar750: g = 0.79 [0.76, 0.83]; rate = 42.9 nm/min [40.9, 45.0]; extrapolated clear t_c = 202 s [197, 206]; d(t=0) = 144 nm; baseline drift -4.5 %/min; rms residual 0.43 % (a 4-parameter cubic gives 1.27 %)
+Ar420/Ar707: g = 0.77 [0.73, 0.80]; rate = 43.2 nm/min [41.8, 44.7]; extrapolated clear t_c = 201 s [197, 204]; d(t=0) = 144 nm; baseline drift -4.1 %/min; rms residual 0.93 % (a 4-parameter cubic gives 1.51 %)
+  caveats: 5 free parameters on a smooth 145 s curve; the drift term and g trade off; the intervals are statistical only.
+  the fit is a consistency check of the fringe hypothesis, not a proof (see the robustness sweep below).
+
+=== robustness of the 420.0/750.6 early fit: window start, window end, drift term ===
+    start_s  end_s  drift_order     g  rate_nm_min  t_clear_s  d_at_icp_on_nm  rms_pct  at_bound
+0        40    170            0  1.50        28.32     259.76          122.60     0.80      True
+1        40    170            1  0.75        44.68     197.27          146.91     0.43     False
+2        40    170            2  0.32        63.25     168.28          177.39     0.42     False
+3        40    185            0  1.50        26.94     269.84          121.17     1.13      True
+4        40    185            1  0.79        42.89     201.78          144.23     0.43     False
+5        40    185            2  0.44        54.68     179.33          163.43     0.41     False
+6        60    170            0  1.50        28.23     260.22          122.43     0.85      True
+7        60    170            1  0.80        43.44     199.28          144.27     0.42     False
+8        60    170            2  0.52        53.49     500.35          446.04     0.41     False
+9        60    185            0  1.01        43.79     600.00          437.93     1.09      True
+10       60    185            1  0.89        40.36     206.50          138.92     0.42     False
+11       60    185            2  0.62        49.68     531.20          439.80     0.40     False
+12       80    170            0  0.52        58.06     480.68          465.16     0.52     False
+13       80    170            1  1.35        34.76     217.95          126.25     0.36     False
+14       80    170            2  0.75        45.27     571.44          431.13     0.36     False
+15       80    185            0  0.57        52.92     516.49          455.56     0.50     False
+16       80    185            1  1.50        32.96     223.98          123.05     0.35      True
+17       80    185            2  0.35        54.69     334.84          305.18     0.35     False
+18      100    170            0  0.30        57.71     184.86          177.79     0.36     False
+19      100    170            1  1.49        33.54     221.25          123.67     0.36      True
+20      100    170            2  0.37        58.66     469.91          459.41     0.36     False
+21      100    185            0  0.32        53.53     190.21          169.69     0.36     False
+22      100    185            1  1.50        32.07     226.78          121.20     0.35      True
+23      100    185            2  0.95        42.77     388.11          276.63     0.35     False
+all 24 fits (n = 24): rate 26.9 to 63.3 (median 44.2) nm/min; t_clear 168 to 600 (median 243) s; d(0) 121 to 465 (median 167) nm; g 0.30 to 1.50
+fits not at a parameter bound (n = 17): rate 34.8 to 63.3 (median 52.9) nm/min; t_clear 168 to 571 (median 218) s; d(0) 126 to 465 (median 178) nm; g 0.30 to 1.35
+linear or quadratic drift only (n = 16): rate 32.1 to 63.3 (median 44.1) nm/min; t_clear 168 to 571 (median 223) s; d(0) 121 to 459 (median 155) nm; g 0.32 to 1.50
+profile over a FIXED clear time (fit window 40-185 s; everything else refitted):
+                rms_pct       rate_nm_min        d_at_icp_on_nm             g      
+drift_order           1     2           1      2              1       2     1     2
+t_clear_fixed_s                                                                    
+160                1.47  0.47       69.74  70.60         185.98  188.28  0.58  0.29
+170                1.06  0.42       61.42  61.53         174.02  174.32  0.61  0.35
+180                0.72  0.41       54.40  54.24         163.19  162.72  0.65  0.45
+190                0.50  0.42       48.53  48.38         153.69  153.21  0.71  0.58
+200                0.43  0.42       43.67  43.63         145.55  145.42  0.78  0.74
+210                0.45  0.44       39.60  39.70         138.60  138.94  0.86  0.95
+220                0.51  0.45       36.17  36.40         132.63  133.48  0.96  1.20
+230                0.59  0.46       33.25  33.60         127.47  128.81  1.07  1.50
+240                0.65  0.52       30.75  97.10         122.99  388.41  1.21  0.12
+250                0.71  0.51       28.58  90.15         119.08  375.63  1.36  0.13
+260                0.77  0.50       26.79  84.14         116.09  364.61  1.50  0.15
+280                1.09  0.49       24.66  74.27         115.10  346.60  1.50  0.19
+300                1.28  0.48       67.75  66.50         338.76  332.52  0.47  0.24
+350                0.63  0.47       53.11  52.77         309.80  307.84  0.56  0.41
+400                0.48  0.44       43.77  71.10         291.81  473.99  0.67  0.31
+500                0.65  0.43       32.42  53.47         270.19  445.59  1.01  0.51
+600                0.58  0.42       42.95  42.91         429.51  429.06  1.17  0.87
+  point-to-point noise of this log ratio is about 0.33 %, so an rms much above ~0.4 % is a visibly worse fit.
+
+=== LATE window (240 s .. RF off): amplitude of a late-clear fringe ratio in Ar420/Ar750 ===
+drift poly deg 1, T_clear  7.10 min (20.9 nm/min): alpha = -0.038 [-0.069, -0.003] (alpha ~ g; g = 0.3-0.8 suggested by the early window), residual sd 0.36 %
+drift poly deg 1, T_clear  8.00 min (18.6 nm/min): alpha = -0.040 [-0.070, -0.008] (alpha ~ g; g = 0.3-0.8 suggested by the early window), residual sd 0.36 %
+drift poly deg 1, T_clear  9.90 min (15.0 nm/min): alpha = -0.026 [-0.061, +0.006] (alpha ~ g; g = 0.3-0.8 suggested by the early window), residual sd 0.37 %
+drift poly deg 1, T_clear 11.70 min (12.7 nm/min): alpha = +0.008 [-0.015, +0.034] (alpha ~ g; g = 0.3-0.8 suggested by the early window), residual sd 0.37 %
+drift poly deg 1, T_clear 13.00 min (11.4 nm/min): alpha = +0.016 [-0.000, +0.032] (alpha ~ g; g = 0.3-0.8 suggested by the early window), residual sd 0.37 %
+drift poly deg 1, T_clear 13.83 min (10.7 nm/min): alpha = +0.018 [+0.004, +0.032] (alpha ~ g; g = 0.3-0.8 suggested by the early window), residual sd 0.36 %
+drift poly deg 2, T_clear  7.10 min (20.9 nm/min): alpha = +0.050 [+0.025, +0.075] (alpha ~ g; g = 0.3-0.8 suggested by the early window), residual sd 0.33 %
+drift poly deg 2, T_clear  8.00 min (18.6 nm/min): alpha = +0.067 [+0.046, +0.087] (alpha ~ g; g = 0.3-0.8 suggested by the early window), residual sd 0.33 %
+drift poly deg 2, T_clear  9.90 min (15.0 nm/min): alpha = -0.011 [-0.028, +0.007] (alpha ~ g; g = 0.3-0.8 suggested by the early window), residual sd 0.34 %
+drift poly deg 2, T_clear 11.70 min (12.7 nm/min): alpha = -0.020 [-0.030, -0.009] (alpha ~ g; g = 0.3-0.8 suggested by the early window), residual sd 0.33 %
+drift poly deg 2, T_clear 13.00 min (11.4 nm/min): alpha = -0.028 [-0.036, -0.020] (alpha ~ g; g = 0.3-0.8 suggested by the early window), residual sd 0.33 %
+drift poly deg 2, T_clear 13.83 min (10.7 nm/min): alpha = -0.035 [-0.042, -0.028] (alpha ~ g; g = 0.3-0.8 suggested by the early window), residual sd 0.33 %
+for reference, a g = 0.5 late clear at 9.9 min would move this ratio by 7.6 % peak-to-peak non-monotonically; the measured ratio falls monotonically by 13.6 %.
+for reference, a g = 0.5 late clear at 13.83 min would move this ratio by 13.4 % peak-to-peak non-monotonically; the measured ratio falls monotonically by 13.6 %.

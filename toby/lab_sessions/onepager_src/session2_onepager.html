@@ -1,0 +1,95 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Session 2 one-pager</title>
+<style>
+@page{size:letter;margin:0.32in 0.4in}
+body{font-family:Arial,Helvetica,sans-serif;font-size:8.3pt;line-height:1.2;color:#171717;margin:0}
+h1{font-size:14pt;margin:0;color:#B50938}
+.sub{font-size:8.6pt;color:#555;margin:1px 0 5px;border-bottom:2px solid #B50938;padding-bottom:4px}
+h2{font-size:9.6pt;margin:7px 0 3px;color:#B50938;text-transform:uppercase;letter-spacing:.3px}
+table{border-collapse:collapse;width:100%}
+td,th{border:1px solid #bbb;padding:2px 4px;vertical-align:top}
+th{background:#f1f1f1;color:#B50938;text-align:left;font-size:8.4pt}
+td.t{white-space:nowrap;font-weight:bold;width:58px}
+.cols{display:flex;gap:10px}.cols>div{flex:1}
+ul{margin:1px 0 0 14px;padding:0}li{margin:0 0 1px}
+.box{border:1.5px solid #B50938;padding:4px 6px;margin-top:5px}
+.gate{background:#fbe9ee}
+b.r{color:#B50938}
+.small{font-size:7.8pt;color:#444}
+.chk{font-family:Arial}
+</style></head><body>
+<h1>Session 2 (Dec 9): is the Session 1 event the oxide clear?</h1>
+<div class="sub">Goal: one <b>2:00 etch</b> on a fresh oxide wafer (W2) with recipe <b>B1</b>, then measure nm removed. Plus: abort dry test (D3), leak-up test, turbo spin-down time. <b>All times = tool PC clock.</b> SOP safety rules win over this sheet.</div>
+
+<div class="box gate"><b class="r">GO / NO-GO GATES.</b>
+(1) Professor has seen B1? If not: no B1 plasma; do D3, leak-up, re-seat test and spin-down only.
+(2) Turbo start at 1 mTorr approved in writing? If not: wait for the 5e-4 Torr reading (costs ~4 min).
+(3) D3 must pass (typing a step number jumps the recipe) before any B1 plasma.
+(4) <b>Run B1 no later than 1:55</b> after arrival, or you cannot finish the after-map by 3:00.</div>
+
+<h2>Timeline (pump-down will not be faster: rough ~28 min, turbo to 1e-4 Torr ~29 min)</h2>
+<table>
+<tr><th>Clock</th><th>Do</th><th>Write / photograph</th></tr>
+<tr><td class="t">0:00</td><td>Chiller on (flow ≥ 2.0 L/min, 17-28 C). ACK alarms. <b>Manifold CH1 = Ar, CH4 = CF4</b> (all OFF at rest). Tank room: Ar, CF4 open; H2 closed. Data log button running? Start OES scan.</td><td>Manifold photo; alarm state; flow/temp</td></tr>
+<tr><td class="t">0:10</td><td>F20: <b>fresh baseline</b> + bare-Si reference. W2: re-seat test (centre and one edge, 3x each), then <b>nine-point map</b> (5 plan + 4 edge, flat toward you).</td><td>All readings + fit quality</td></tr>
+<tr><td class="t">0:30</td><td>Load W2 (flat toward door), lid, <b>MECH1 start = T0</b>. AV1 + AV2 open.</td><td>T0 time</td></tr>
+<tr><td class="t">T0→+28</td><td>While roughing: <b>build B1 + B1a</b> by Save As (never Save; table below). OES rows: <b>row 6 "H-beta" → 700.5</b>, <b>row 9 "CO-related2" → 451.0</b>; type, read back, accept ±0.3 nm; names never change. Run <b>D3</b> dry test (no gas, no RF).</td><td>Step table photo; stored wavelengths; D3 result</td></tr>
+<tr><td class="t">~0:58</td><td>1 mTorr (or 5e-4 if gate 2 not met): <b>close AV1, open GV1 fully, start turbo</b>. Turbo NORMAL → open gauge isolation (PRES1 reads low pressure; PRES2 floors at 5e-4).</td><td>Time at 1 mTorr; turbo start</td></tr>
+<tr><td class="t">→ ~1:28</td><td>Wait for 1e-4 Torr. Meanwhile: photo Pressure Control gear (Cancel, never OK), Scan Setup, fibre entry, holder.</td><td>Times at 3e-4, 1e-4</td></tr>
+<tr><td class="t">~1:30</td><td><b>Leak-up test, 5 min</b> (box below). If running late, do it after the purge instead (before turbo STOP).</td><td>PRES1 every 30 s</td></tr>
+<tr><td class="t">~1:40</td><td>Gauge isolation closed. <b>Run B1</b>. ~7 min total.</td><td>See "during the run"</td></tr>
+<tr><td class="t">~1:48</td><td>Ar chamber purge 3 min, then Ar through CF4 line 3 min (SOP). <b>Export OES Trend View now</b> (buffer holds 30 min).</td><td>Trend export file name</td></tr>
+<tr><td class="t">~1:56</td><td><b>Turbo STOP. Start a timer.</b> AV2 open + MECH1 on until fully stopped (LEVITATION). Copy DATALOG + OES CSV + trend to USB meanwhile.</td><td><b>Spin-down time</b> (never measured)</td></tr>
+<tr><td class="t">~2:15</td><td>Close GV1, AV2; MECH1 off; vent with latch loose; unload W2.</td><td>Time</td></tr>
+<tr><td class="t">~2:25</td><td>F20: <b>fresh baseline within 15 min</b>, bare-Si reference, nine-point map of W2 (same spots).</td><td>All readings + fit</td></tr>
+<tr><td class="t">~2:45</td><td>Alarms back as found, notes, photos. Spare ~10 min.</td><td></td></tr>
+</table>
+
+<div class="cols">
+<div>
+<h2>Recipe B1 (Save As; only these steps change)</h2>
+<table>
+<tr><th>Step</th><th>Set to</th></tr>
+<tr><td>7</td><td>Bias (RF2) Output Enable = <b>FALSE</b></td></tr>
+<tr><td>8</td><td>Wait For <b>Duration 2:00</b> "SET GV1 NOW, gas only, 8.0 mTorr"</td></tr>
+<tr><td>9</td><td>Bias (RF2) Output Enable = <b>TRUE</b></td></tr>
+<tr><td>10</td><td>PRES_CTL PID Enable = <b>FALSE</b> (fixed flow)</td></tr>
+<tr><td>15</td><td>Do process = <b>2:00.00</b> (read units in dialog)</td></tr>
+</table>
+<div class="small">Name: B1_SiO2_FIXEDFLOW_2MIN. <b>B1a</b> = same but step 10 = Wait For 0:05 (ignition fallback). Photograph steps 0-24 of both.</div>
+
+<h2>During the run</h2>
+<ul>
+<li>GV1 fully open at Run. At step 8 close GV1 steadily to <b>~8.0 mTorr</b> (7.5-8.5), then never touch it.</li>
+<li><b>15 s before the hold ends:</b> PRES2 not 7-9 mTorr → type <b>16</b> in Step (no plasma yet), re-Run.</li>
+<li>ICP does not light within 5 s (no glow, high reflected) → type 16, Open <b>B1a</b>, Run on same wafer.</li>
+<li>First minute: 703.4 and 685.3 clearly above zero (else CF4 not flowing: stop).</li>
+<li>Write: PRES2 at end of step 8, first light, ICP on, RF off. At +30 s and +90 s: PRES2, both flows, <b>DC bias photo</b>. <b>Scope View photo at ~+60 s</b> (zoom 680-710 and 380-395 nm; crop the login sticker).</li>
+<li>Watch water flow/temp every minute (alarms may be shelved).</li>
+</ul>
+</div>
+<div>
+<h2>Leak-up test (5 min, turbo running)</h2>
+<ul>
+<li>Only valve you move: <b>GV1</b>. <b>MECH1 ON, AV2 OPEN, AV1 CLOSED, vent CLOSED</b>, all flows 0.</li>
+<li>Pre-check: turbo normal (no warning, no noise), ≥15 min after start, PRES1 ≤ ~1e-4 Torr (gauge isolation open).</li>
+<li>Photo home screen. Close GV1 slowly and fully. Timer. <b>PRES1</b> every 30 s for 5 min (PRES2 cannot read below 5e-4).</li>
+<li>Re-open GV1 slowly (~10 s, fully). Wait until PRES1 falls back and turbo reads normal.</li>
+<li><b>Abort at 1e-3 Torr on PRES1</b> or any warning: re-open GV1. Never close AV2 / open AV1 / stop MECH1.</li>
+<li>Straight-line rise = leak; curve that flattens = outgassing.</li>
+</ul>
+
+<h2>Read-out: nm removed in 2:00</h2>
+<table>
+<tr><th>Removed</th><th>Means</th></tr>
+<tr><td>78 nm or more</td><td><b>Event was the clear</b> (39+ nm/min)</td></tr>
+<tr><td>50-78 nm</td><td>Middle: Session 3 decides</td></tr>
+<tr><td>44-50 nm</td><td>Too close to call</td></tr>
+<tr><td>under 44 nm</td><td><b>Event was not the clear</b></td></tr>
+</table>
+<div class="small">Mean of the 5 plan points. Over 100 nm: check times and map before believing. Valid only with B1. Rate = removed ÷ ICP seconds × 60.</div>
+
+<h2>Leave with</h2>
+<div class="small chk">☐ before + after 9-pt maps, fresh baselines, Si ref ☐ re-seat repeatability ☐ D3 result ☐ leak-up curve ☐ B1 step photos ☐ run times + DC bias photos + Scope photo ☐ DATALOG, OES CSV, Trend export on USB ☐ spin-down time ☐ T0, 1 mTorr, 3e-4, 1e-4 times</div>
+</div>
+</div>
+</body></html>

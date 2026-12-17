@@ -1,0 +1,39 @@
+{
+ "event_t1_median_big": 189.0,
+ "event_t2_median_big": 223.0,
+ "event_t1_range_big": [
+  188.0,
+  200.0
+ ],
+ "event_t2_range_big": [
+  206.0,
+  232.0
+ ],
+ "pressure_pre_event_mT_128_188_clean": 8.950985714285716,
+ "pressure_post_event_mT_226_286_clean": 9.066750576923077,
+ "pressure_step_mT": 0.11576486263736108,
+ "pressure_step_se_mT_white": 0.044376324659192314,
+ "offset_episodes_icp_step_n": 16,
+ "offset_episodes_icp_step_total_s": 137.10000000000002,
+ "offset_episodes_141_252_n": 7,
+ "offset_episodes_141_252_total_s": 70.0,
+ "mfc1_resid_sd_sccm": 0.013511276335902414,
+ "mfc1_max_abs_resid_in_event_sccm": 0.029378369576035013,
+ "mfc1_at_188": 5.733732,
+ "mfc1_at_226": 5.770588,
+ "mfc4_resid_sd_sccm": 0.04498910355301358,
+ "mfc4_max_abs_resid_in_event_sccm": 0.07615376855755329,
+ "mfc4_at_188": 25.96554,
+ "mfc4_at_226": 26.140539999999998,
+ "scc_delivered_MFC01('Ar')_at_ICPon_188_226": [
+  15.441635299999996,
+  33.13032656666665,
+  36.777431666666644
+ ],
+ "scc_delivered_MFC04(CF4)_at_ICPon_188_226": [
+  76.35468000000002,
+  156.2978916666666,
+  172.803858
+ ],
+ "gas_on_t_rel_icp_s": -182.9
+}

@@ -1,0 +1,184 @@
+=== matched-filter scan: family-wise 95 % thresholds on max |z| over 24 series x time x {step,kink} x {15,30 s} ===
+AR(1)-residual-bootstrap null: 8.20;  60 s block-bootstrap null (keeps this run's own slow wiggles): 12.72
+lag-1 autocorrelation of cubic-detrended late residuals per channel: Ar750 +0.43, Ar707 -0.04, Ar420 +0.48, F703 -0.10, F685 -0.13, H656 -0.08, X439 +0.24, CN387 +0.44, N337 +0.19, X298 -0.13
+effective sample size (late window): Ar750 n=1174 n_eff=44 (tau=26.8 pts); Ar707 n=1174 n_eff=1174 (tau=1.0 pts); Ar420 n=1174 n_eff=37 (tau=31.4 pts); F703 n=1174 n_eff=1174 (tau=1.0 pts); F685 n=1174 n_eff=1174 (tau=1.0 pts); H656 n=1174 n_eff=1174 (tau=1.0 pts); X439 n=1174 n_eff=46 (tau=25.7 pts); CN387 n=1174 n_eff=35 (tau=33.4 pts); N337 n=1174 n_eff=80 (tau=14.7 pts); X298 n=1174 n_eff=1174 (tau=1.0 pts)
+
+detections above the AR(1) family-wise threshold, clustered in 20 s bins (t = s after ICP on):
+      bin  n_det  n_series   max_abs_z  n_exceed_block     clock
+0    40.0      2         2    9.776502               0  11:32:41
+1    60.0     19        13   32.397096               5  11:33:01
+2    80.0      9         6   39.064587               5  11:33:21
+3   100.0      6         3   38.407920               3  11:33:41
+4   120.0     11         9   40.504645               8  11:34:01
+5   140.0      6         5   17.519676               2  11:34:21
+6   160.0      4         4   21.744965               1  11:34:41
+7   180.0     37        18  149.509414              31  11:35:01
+8   200.0     27        17   38.996788              15  11:35:21
+9   220.0     24        14  114.403691              15  11:35:41
+10  240.0      5         4   14.573504               1  11:36:01
+11  400.0      1         1    8.312030               0  11:38:41
+12  600.0      2         2    9.852829               0  11:42:01
+13  620.0      3         3   10.010791               0  11:42:21
+
+per-series strongest feature (whole window) and strongest feature after 270 s; empirical family-wise p (floor 1/201 = 0.005):
+         series best_filter  t_best_s   z_best  p_fw_ar1  p_fw_block late_best_filter  t_late_best_s  z_late_best  late_p_fw_ar1  late_p_fw_block
+0         Ar750      kink30     208.0  -23.268     0.005       0.005           kink30          624.0       -8.748          0.030            0.876
+1         Ar707      kink30     205.0   -8.868     0.025       0.856           kink30          630.5       -4.813          1.000            1.000
+2         Ar420      kink30      95.5   39.065     0.005       0.005           kink30          627.0      -10.011          0.005            0.627
+3          F703      kink30     187.5  -30.970     0.005       0.005           kink15          392.5        4.417          1.000            1.000
+4          F685      kink30     188.5  -28.860     0.005       0.005           kink15          536.0        3.330          1.000            1.000
+5          H656      kink30     204.0  -22.947     0.005       0.005           kink30          631.5       -3.071          1.000            1.000
+6          X439      kink30     210.5  -35.348     0.005       0.005           step30          610.5        6.501          0.786            1.000
+7         CN387      kink30     191.0  137.330     0.005       0.005           step30          610.5        9.853          0.010            0.677
+8          N337      kink30     126.0   40.505     0.005       0.005           kink30          630.0       -6.485          0.791            1.000
+9          X298      kink30     141.0   16.155     0.005       0.005           kink15          530.0        3.793          1.000            1.000
+10   F685/Ar750      kink30     188.5  -28.771     0.005       0.005           step15          542.5        3.076          1.000            1.000
+11   F703/Ar750      kink30     187.5  -30.890     0.005       0.005           step15          579.5       -3.355          1.000            1.000
+12   F703/Ar707      kink30     187.5  -26.591     0.005       0.005           step15          579.5       -4.183          1.000            1.000
+13   F685/Ar707      kink30     188.5  -24.853     0.005       0.005           step15          755.0       -3.563          1.000            1.000
+14   X439/Ar750      kink30     212.0  -32.969     0.005       0.005           step30          610.5        3.909          1.000            1.000
+15   X439/Ar420      kink30     212.5  -33.448     0.005       0.005           step15          709.5       -3.422          1.000            1.000
+16   X298/Ar750      kink30     141.0   17.520     0.005       0.005           step30          524.5       -3.570          1.000            1.000
+17  CN387/Ar750      kink30     191.5  149.509     0.005       0.005           step30          610.5        6.679          0.692            1.000
+18   CN387/N337      kink30     229.0  -77.597     0.005       0.005           step30          610.5        6.863          0.577            0.995
+19   N337/Ar750      kink30     126.0   39.514     0.005       0.005           kink15          721.0        3.600          1.000            1.000
+20   H656/Ar750      kink30     198.5  -17.139     0.005       0.005           kink30          661.5        3.022          1.000            1.000
+21  Ar420/Ar750      kink30     100.5   38.408     0.005       0.005           step30          757.0       -3.570          1.000            1.000
+22  Ar707/Ar750      kink30     182.0   -8.075     0.080       0.950           step15          704.0        3.582          1.000            1.000
+23    F685/F703      kink30     186.5    8.764     0.030       0.876           kink30          451.5        3.605          1.000            1.000
+
+=== the ~3.4 min event: ramp fit per series on 120-300 s (log scale), 95 % block-bootstrap intervals ===
+         series  onset_s  onset_lo  onset_hi  end_s  end_lo  end_hi  mid_s  duration_s  change_pct  change_lo  change_hi  slope_before_pct_min  slope_after_pct_min  resid_sd_pct  change_over_resid_sd  rss_ratio_vs_smooth_quadratic onset_clock end_clock
+0         Ar750    212.0     208.0     216.0  226.0  218.00  246.10  219.0        14.0       -1.00      -1.67      -0.13                  6.36                 1.47          0.40                  2.48                           0.50    11:35:33  11:35:47
+1         Ar707    198.0     193.9     204.0  230.0  222.95  239.05  214.0        32.0       -2.71      -3.13      -2.12                  6.16                 0.75          0.89                  3.10                           0.53    11:35:19  11:35:51
+2         Ar420    194.0     189.9     198.1  232.0  220.95  244.00  213.0        38.0       -4.82      -5.57      -3.95                 10.97                -0.41          0.54                  9.13                           0.13    11:35:15  11:35:53
+3          F703    188.0     185.9     188.0  224.0  222.00  226.00  206.0        36.0      -23.33     -24.22     -22.74                  4.17                -2.34          1.21                 21.92                           0.06    11:35:09  11:35:45
+4          F685    188.0     188.0     188.0  226.0  224.00  227.05  207.0        38.0      -19.97     -20.42     -19.49                  4.19                -3.90          1.13                 19.76                           0.07    11:35:09  11:35:47
+5          H656    202.0     200.0     204.0  230.0  226.95  233.05  216.0        28.0      -11.87     -12.68     -11.05                  1.94                -6.33          0.98                 12.88                           0.16    11:35:23  11:35:51
+6          X439    192.0     177.9     196.0  202.0  200.00  207.05  197.0        10.0       11.24       8.56      14.43                  7.99                -7.20          1.17                  9.08                           0.17    11:35:13  11:35:23
+7         CN387    190.0     188.0     192.0  228.0  226.00  230.00  209.0        38.0       65.84      62.54      68.51                  6.98                -5.36          0.79                 64.02                           0.01    11:35:11  11:35:49
+8          N337    190.0     185.9     192.0  206.0  204.00  208.00  198.0        16.0       11.47      10.20      13.37                  8.46                -7.74          0.67                 16.19                           0.07    11:35:11  11:35:27
+9          X298    160.0     160.0     190.3  196.0  188.95  220.80  178.0        36.0        7.81       1.80       9.72                  1.06                -4.87          1.43                  5.26                           0.53    11:34:41  11:35:17
+10   F685/Ar750    188.0     188.0     188.0  222.0  220.00  224.00  205.0        34.0      -20.68     -21.16     -20.18                 -2.14                -5.72          1.15                 20.15                           0.08    11:35:09  11:35:43
+11   F703/Ar707    188.0     188.0     188.0  218.0  216.00  220.00  203.0        30.0      -21.07     -21.80     -20.53                 -1.97                -3.99          1.25                 18.86                           0.08    11:35:09  11:35:39
+12   F685/Ar707    188.0     185.9     188.0  222.0  220.00  224.00  205.0        34.0      -17.84     -18.62     -17.27                 -2.36                -4.95          1.17                 16.81                           0.11    11:35:09  11:35:43
+13  CN387/Ar750    192.0     192.0     192.0  228.0  228.00  228.00  210.0        36.0       62.27      61.00      63.37                  1.48                -6.72          0.64                 75.35                           0.00    11:35:13  11:35:49
+14   CN387/N337    196.0     196.0     196.0  230.0  228.00  232.00  213.0        34.0       53.91      51.52      55.91                 -1.13                 1.47          0.89                 48.50                           0.01    11:35:17  11:35:51
+15   X439/Ar420    190.0     188.0     192.0  204.0  202.00  206.00  197.0        14.0       13.87      12.78      15.00                 -3.36                -5.00          0.77                 16.76                           0.06    11:35:11  11:35:25
+16   N337/Ar750    190.0     188.0     192.0  206.0  204.00  208.00  198.0        16.0        9.66       8.68      10.62                  2.22                -8.55          0.68                 13.46                           0.09    11:35:11  11:35:27
+17   H656/Ar750    196.0     196.0     196.0  230.0  228.00  232.00  213.0        34.0      -12.74     -13.19     -12.25                 -3.83                -7.94          0.92                 14.86                           0.18    11:35:17  11:35:51
+18  Ar420/Ar750    188.0     188.0     188.0  230.0  228.00  233.05  209.0        42.0       -5.67      -6.00      -5.43                  5.04                -1.81          0.37                 15.84                           0.08    11:35:09  11:35:51
+19  Ar707/Ar750    186.0     184.0     192.0  224.0  220.00  230.00  205.0        38.0       -3.56      -3.94      -3.28                  0.29                -0.73          0.82                  4.43                           0.63    11:35:07  11:35:45
+series with |change| > 8 residual sd: 16 of 20; onset median 190 s (range 188-202); end median 225 s (range 202-232)
+
+=== piecewise-linear segmentation (2 s bins; penalty = 3 params x sigma^2 x log(n) x tau_int; min segment 16 s) ===
+Ar750        tau_int  11.9 bins | optimal partitioning: 61 137 223 401 611 | binary segmentation: 61 85 133 213 237 401 611
+Ar420        tau_int  12.9 bins | optimal partitioning: 63 93 115 169 205 233 401 611 | binary segmentation: 63 93 127 173 215 233 401 611
+F685         tau_int   4.1 bins | optimal partitioning: 59 119 191 229 607 | binary segmentation: 93 187 207 233 607
+F703         tau_int   5.3 bins | optimal partitioning: 55 141 195 227 321 | binary segmentation: 47 119 189 207 233 321
+CN387        tau_int  13.9 bins | optimal partitioning: 111 191 227 257 455 611 | binary segmentation: 89 121 193 209 233 483
+N337         tau_int   8.9 bins | optimal partitioning: 51 77 117 135 189 207 225 403 561 777 | binary segmentation: 65 113 133 193 213 235 319 529 737
+X439         tau_int  13.9 bins | optimal partitioning: 65 97 189 207 241 401 | binary segmentation: 65 95 191 207 223 243 401
+X298         tau_int   3.5 bins | optimal partitioning: 79 139 205 235 | binary segmentation: 67 115 143 163 219 319
+H656         tau_int   5.0 bins | optimal partitioning: 55 163 205 233 751 | binary segmentation: 51 99 197 219 235 751
+Ar707        tau_int   4.9 bins | optimal partitioning: 57 171 223 619 | binary segmentation: 53 101 173 217 319 613
+F685/Ar750   tau_int   1.3 bins | optimal partitioning: 93 189 207 231 615 797 | binary segmentation: 93 189 205 233 651
+F703/Ar707   tau_int   1.1 bins | optimal partitioning: 75 193 209 229 581 | binary segmentation: 75 187 203 231 581
+F685/Ar707   tau_int   1.2 bins | optimal partitioning: 93 193 215 231 653 | binary segmentation: 93 187 203 233 653
+CN387/Ar750  tau_int  11.7 bins | optimal partitioning: 61 103 123 193 227 243 457 719 | binary segmentation: 61 87 107 127 193 209 233 491 729
+CN387/N337   tau_int   9.5 bins | optimal partitioning: 87 143 193 209 229 257 415 611 | binary segmentation: 79 105 139 195 217 235 467 611
+X439/Ar420   tau_int   7.2 bins | optimal partitioning: 65 99 191 209 249 401 | binary segmentation: 65 197 227 381
+Ar420/Ar750  tau_int   1.5 bins | optimal partitioning: 73 89 105 123 173 189 227 685 | binary segmentation: 73 89 111 131 187 209 233 687
+Ar707/Ar750  tau_int   1.0 bins | optimal partitioning: 91 181 227 | binary segmentation: 47 117 181 207 227
+optimal-partitioning changepoints pooled over series, per 20 s bin (bins with >= 4 series):
+     50-   70 s (11:32:51): 10 changepoints
+     70-   90 s (11:33:11): 6 changepoints
+     90-  110 s (11:33:31): 8 changepoints
+    110-  130 s (11:33:51): 6 changepoints
+    130-  150 s (11:34:11): 5 changepoints
+    170-  190 s (11:34:51): 7 changepoints
+    190-  210 s (11:35:11): 17 changepoints
+    210-  230 s (11:35:31): 12 changepoints
+    230-  250 s (11:35:51): 8 changepoints
+    390-  410 s (11:38:31): 5 changepoints
+    610-  630 s (11:42:11): 6 changepoints
+
+=== CUSUM of standardised cubic-detrended residuals, late window (max |CUSUM| / sqrt(n)); block-bootstrap p ===
+Ar750        max|CUSUM|   2.81 at   610 s  block-bootstrap p = 0.023
+Ar420        max|CUSUM|   2.65 at   610 s  block-bootstrap p = 0.063
+F685         max|CUSUM|   1.07 at   400 s  block-bootstrap p = 0.013
+F703         max|CUSUM|   1.09 at   400 s  block-bootstrap p = 0.053
+CN387        max|CUSUM|   2.88 at   400 s  block-bootstrap p = 0.040
+N337         max|CUSUM|   1.83 at   399 s  block-bootstrap p = 0.066
+X439         max|CUSUM|   2.38 at   400 s  block-bootstrap p = 0.030
+F685/Ar750   max|CUSUM|   0.63 at   402 s  block-bootstrap p = 0.050
+F703/Ar707   max|CUSUM|   0.68 at   400 s  block-bootstrap p = 0.017
+CN387/N337   max|CUSUM|   1.94 at   400 s  block-bootstrap p = 0.053
+X439/Ar420   max|CUSUM|   1.42 at   399 s  block-bootstrap p = 0.023
+Ar420/Ar750  max|CUSUM|   0.77 at   424 s  block-bootstrap p = 0.090
+  (a detrended residual always has a CUSUM excursion; p is NOT family-wise corrected over the 12 series: multiply by 12.)
+
+=== smoothed derivative (SG 20 s, %/min): extreme slopes; robust z vs the late-window slope distribution ===
+         series  t_max_s  slope_pct_min  robust_z  late_t_max_s  late_slope_pct_min  late_robust_z  late_median_slope  late_mad
+0         Ar750     96.5          11.70     13.03         607.5                6.27           5.89               1.79      0.76
+1         Ar707     30.0         -12.74     -8.52         617.0                6.77           3.09               1.57      1.68
+2         Ar420     30.0         -30.64    -43.21         610.0                5.14           6.94               0.19      0.71
+3          F703    199.5         -55.76    -26.79         397.0                6.80           3.74              -0.86      2.05
+4          F685    199.5         -40.81    -17.64         826.5                6.97           4.39              -2.55      2.17
+5          H656    218.5         -29.98    -14.50         404.5                0.04           3.09              -5.24      1.71
+6          X439    197.0          48.79     39.93         607.5                4.71           5.62              -2.52      1.28
+7         CN387    202.0          88.34     72.82         607.0                1.52           6.08              -6.39      1.30
+8          N337    197.0          40.34     46.64         826.5               -2.53           3.97              -6.53      1.00
+9          X298    113.0         -21.87    -10.18         826.5                5.48           4.20              -2.51      1.90
+10   F685/Ar750    198.5         -50.05    -24.96         826.5                5.35           5.39              -4.49      1.83
+11   F703/Ar707    199.5         -57.04    -25.85         826.5              -12.62          -4.85              -2.36      2.12
+12   CN387/N337    216.0          86.61     74.42         607.0                5.75           4.91               0.04      1.16
+13   X439/Ar420    197.5          45.30     43.14         605.0                0.97           3.36              -2.78      1.11
+14  Ar420/Ar750     75.0         -34.33    -67.59         778.5                0.19           3.73              -1.61      0.48
+
+=== Bayesian online changepoint detection on 5 s slopes (%/min), hazard 1/200 s ===
+F685/Ar750   run-length resets (P(r<3 bins) > 0.5) first detected at: 37 192
+F703/Ar707   run-length resets (P(r<3 bins) > 0.5) first detected at: 37 197 582
+CN387/N337   run-length resets (P(r<3 bins) > 0.5) first detected at: 37 197
+CN387/Ar750  run-length resets (P(r<3 bins) > 0.5) first detected at: 37 197 237
+X439/Ar420   run-length resets (P(r<3 bins) > 0.5) first detected at: 37 67 192
+Ar420/Ar750  run-length resets (P(r<3 bins) > 0.5) first detected at: 37
+Ar750        run-length resets (P(r<3 bins) > 0.5) first detected at: 37
+Ar420        run-length resets (P(r<3 bins) > 0.5) first detected at: 37
+F685         run-length resets (P(r<3 bins) > 0.5) first detected at: 37 192
+CN387        run-length resets (P(r<3 bins) > 0.5) first detected at: 37 197 237
+N337         run-length resets (P(r<3 bins) > 0.5) first detected at: 37 197
+  (online detection lags the true change by 1-3 bins = 5-15 s by construction.)
+
+=== late-window step-like features: size per channel (30 s local step fit) and process correlates ===
+                         0         1         2
+t_s                  400.5     610.5     625.0
+clock             11:38:42  11:42:12  11:42:26
+Ar750                 0.72      0.72      0.04
+Ar707                 0.43      0.84      0.12
+Ar420                 0.69       1.0     -0.03
+F703                  1.68      0.25      0.38
+F685                  1.08      0.13     -0.02
+H656                  0.89      0.58      0.23
+X439                  1.15      1.64     -0.26
+CN387                 1.36      1.98     -0.48
+N337                  0.67      0.52      0.04
+X298                  0.95      0.64      -0.3
+F685/Ar750            0.35     -0.59     -0.06
+F703/Ar707            1.25     -0.59      0.26
+CN387/N337            0.69      1.46     -0.52
+X439/Ar420            0.46      0.64     -0.23
+Ar420/Ar750          -0.03      0.28     -0.07
+P_before_mTorr        8.66       7.2       7.3
+P_after_mTorr         8.56      7.45      7.44
+P_min_within_30s      7.81      6.72      6.84
+dCF4dt_sccm_min       0.32      0.67      0.65
+lagged correlation (mid-band, 10 s smoothed, late window) between channel residual and pressure residual; lag > 0 = OES follows pressure:
+  Ar750        r(lag 0) = +0.40; strongest r = +0.60 at lag -10 s
+  Ar420        r(lag 0) = +0.31; strongest r = +0.52 at lag -12 s
+  CN387        r(lag 0) = +0.28; strongest r = +0.47 at lag -12 s
+  N337         r(lag 0) = +0.14; strongest r = +0.36 at lag -18 s
+  F685         r(lag 0) = +0.26; strongest r = +0.41 at lag -12 s
+  Ar420/Ar750  r(lag 0) = -0.17; strongest r = -0.20 at lag +24 s
+  F685/Ar750   r(lag 0) = -0.01; strongest r = -0.18 at lag +16 s
+autocorrelation of the pooled |step z| trace (late window): largest peak beyond 60 s at lag 70 s (r = 0.14) -> the three visible steps are spaced ~215 s apart, but three events cannot establish a period.

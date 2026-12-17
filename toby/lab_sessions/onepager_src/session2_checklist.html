@@ -1,0 +1,99 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Session 2 checklist</title>
+<style>
+@page{size:letter;margin:0.3in 0.35in}
+body{font-family:Arial,Helvetica,sans-serif;font-size:8.8pt;line-height:1.2;color:#171717;margin:0}
+h1{font-size:13pt;margin:0;color:#B50938}
+.sub{font-size:8.6pt;color:#444;margin:1px 0 3px}
+.warn{border:1.3px solid #B50938;background:#fbe9ee;padding:2px 5px;margin:2px 0 3px;font-size:8.5pt}
+.cols{column-count:2;column-gap:12px}
+h2{font-size:9.4pt;margin:4px 0 1px;color:#fff;background:#B50938;padding:1px 4px;break-after:avoid}
+ul{list-style:none;margin:0;padding:0}
+li{margin:0 0 1px;padding-left:11px;text-indent:-11px;break-inside:avoid}
+li:before{content:"\2610\00a0";}
+li.n:before{content:"";}
+li.n{padding-left:11px;color:#555;font-size:8.2pt}
+b{color:#000}
+.o{color:#315578;font-weight:bold}
+</style></head><body>
+<h1>Session 2 lab checklist, Dec 9: recipe B1 (fixed flow, 2:00 etch)</h1>
+<div class="sub"><b>Bold = time-critical.</b> <i>[m]</i> = measured 12-02; <i>[e]</i> = my estimate, not measured. <span class="o">ORDER</span> = sequence matters. All times = tool PC clock; write each one. Target from arrival: MECH1 0:30 · turbo ~1:00 · leak-up ~1:30 · <b>Run by 1:55 at the latest</b> · turbo STOP ~2:00 · after-map ~2:25.</div>
+<div class="warn"><b>STOP and tell staff:</b> turbo warning, odd noise or PRF red (press turbo STOP, close GV1). Reflected power &gt;15 W: RF off.
+<b>Never:</b> AV1 open with turbo on · close AV2 or stop MECH1 while turbo is on/spinning down · Gauge Isolation open with gas flowing or &gt;1 mTorr · vent with turbo on and GV1 open · open lid with RF cable on or before the 3-min Ar purge · touch gas regulators.</div>
+<div class="cols">
+
+<h2>1. SETUP (no wafer yet)</h2><ul>
+<li>Chiller on, 20 °C; flow ≥2.0 L/min, 17–28 °C (water-flow alarm on 12-03: check)</li>
+<li>Gas room: open Ar and CF4 tank valves ¼ turn; H2 closed; N2 vent regulator reads ≤3 psig (don't adjust)</li>
+<li>Manifold: CH1 = Ar, CH4 = CF4, rest OFF, N2 vent on. Photo</li>
+<li>PLASMICON: Alarms → ACK ALL. Graphs: DATALOG running</li>
+<li>OES, chamber dark/plasma off: Start Scan → Get Background (Subtract Dark + Background ticked) → Scans = 2 → Start Scan. <i>~3 min [e]</i> Don't change exposure. All 12 rows show numbers (done: rows 6, 9 OK)</li>
+<li>Recipes: B1 built ✓. Make <b style="font-weight:normal">B1a</b>: Save As copy of B1, step 10 = Wait For Duration 00:00:05.00, Save As. Never Save. <i>~8 min [e]; do during pump-down if short</i></li>
+<li>F20 before-map ✓ (9 pts, same order after). Bare-Si reference <i>~10 min [e]</i></li>
+</ul>
+
+<h2>2. LOAD WAFER (~5 min [e])</h2><ul>
+<li>Check AV2, GV1, AV1 closed; turbo off (only POWER lit, LEVITATION); MECH1 off</li>
+<li>Unscrew RF cable (left of lid). Loosen latch, leave it hanging open</li>
+<li>Gas screen: Open Vent Valve → lift lid (under 1 min) → Close Vent Valve</li>
+<li>W2 on chuck, flat toward front (note it). Lid down, latch finger-tight (vent closed)</li>
+</ul>
+
+<h2>3. PUMP DOWN (T0 = MECH1 start; ~30-35 min to 0.5 mTorr)</h2><ul>
+<li>Gas screen: Start MECH1. <b>Write T0</b></li>
+<li>Open AV1 and AV2 fully. <i>28 min to 1 mTorr [m]; 0.5 mTorr ~4 min later [e]</i></li>
+<li>Wait Process Pressure ≤0.5 mTorr (SOP). 1 mTorr only if professor OK'd in writing</li>
+<li><span class="o">ORDER</span> Close AV1 fully → open GV1 fully → press green turbo START. Write time</li>
+<li>Watch ACCEL → NORMAL (<i>time not recorded</i>). Any noise/warning: STOP, close GV1, call staff</li>
+<li>Screw RF cable on (left of lid)</li>
+<li>At NORMAL: open Gauge Isolation valve (alarm is normal; ACK). Write times at 3e-4 and 1e-4 Torr. <i>3e-4 at ~10 min, 1e-4 at ~29 min after turbo start [m]</i></li>
+<li>While waiting, in this order, drop from the bottom: <b>D3 dry test (required)</b> <i>~15 min [e]</i>; photo Pressure Control gear (Cancel, never OK); Si reference if not done</li>
+<li class="n">D3: New recipe: 0 Notify "start"; 1 Wait For Duration 05:00; 2 Notify "jumped"; 3 ICP Output Enable FALSE; 4 Bias Output Enable FALSE. Run. In step 1 tap Pause (does countdown stop?), Continue, then type 2 in Step box (does it jump?). Fail = no plasma unless professor accepts manual abort</li>
+</ul>
+
+<h2>4. LEAK-UP TEST (~12 min total [e]: 5 min of data; needs professor OK)</h2>
+<ul><li class="n">Start only if: ≥15 min after turbo start, Vacuum Pressure ≈1e-4, turbo NORMAL, MECH1 on, AV2 open, AV1 closed, vent closed, flows 0, Gauge Isolation open</li>
+<li>Photo home screen. Close GV1 slowly and fully (~10 s). Start timer</li>
+<li><b>Write Vacuum Pressure every 30 s for 5 min</b>. <b>Abort at 1e-3 Torr or any turbo warning: reopen GV1</b></li>
+<li>Reopen GV1 slowly, fully (~10 s). Wait for pressure to recover, turbo NORMAL</li>
+<li>Close Gauge Isolation valve (before any gas)</li></ul>
+
+<h2>5. BEFORE RUN</h2><ul>
+<li>Recipe page: Open B1; title has no *; steps 7 F, 8 02:00.00, 9 T, 10 F, 15 02:00.00</li>
+<li>Alarms → ACK ALL. Water ≥2.0 L/min</li>
+<li>OES: Enable Logging (file "12-09 S2 Run 1", 1000 ms), Start Scan, rows 6/9 not NaN. Note start time</li>
+<li>Gas screen on display (Process Pressure). Hand on GV1. Camera ready for Biasing screen</li>
+<li>Go only if: D3 passed · professor saw B1 · water OK · Gauge Isolation closed</li>
+</ul>
+
+<h2>6. RUN B1 (~4.5 min)</h2><ul>
+<li><b>Press Run. Write time</b></li>
+<li>~0:20 gas settles (Ar 5, CF4 25 sccm); step 8 "Set GV1 now" starts a 2:00 countdown, no plasma</li>
+<li><b>Close GV1 slowly until Process Pressure = 8.0 mTorr (7.5–8.5), done by 1:30 into step 8. Then never touch GV1</b></li>
+<li><b>At 1:45 into step 8: read pressure. Not 7–9 mTorr: type 16 in Step box (no plasma yet), then Run again</b></li>
+<li><b>Countdown ends: plasma starts. No glow in 5 s: type 16, Open B1a, Run (same wafer)</b></li>
+<li><b>First minute: 703.4 and 685.3 above zero.</b> No: CF4 not flowing, stop</li>
+<li><b>+30 s: photo Biasing screen (DC bias). Write pressure and both flows</b></li>
+<li>+60 s: photo Scope View (crop login sticker)</li>
+<li><b>+90 s: photo Biasing screen again</b></li>
+<li>+120 s: plasma stops itself. Check RF 0 W, flows 0.0, valves closed, PID FALSE</li>
+</ul>
+
+<h2>7. AFTER RUN</h2><ul>
+<li><b>OES Trend View: export now (30-min buffer).</b> Stop OES log, write time</li>
+<li>Ar chamber purge: open Ar valve, MFC01 = 50 sccm, 3 min <i>[m]</i> (GV1 untouched), then 0 sccm, close valve</li>
+<li>CF4-line purge: manifold CH4 → Ar; open CF4 valve, MFC04 = 50 sccm, 3 min <i>[m]</i>; then 0, close valve; manifold CH4 back to OFF</li>
+<li>Manifold all OFF. Close Ar and CF4 tank valves (not ones others use)</li>
+<li><b>Turbo STOP. Start timer.</b> AV2 stays open, MECH1 on until fully stopped. <b>Write spin-down time</b> <i>never timed; guess 10–20 min [e]</i></li>
+<li>Meanwhile copy to USB: DATALOG_2026-12-09.csv, OES "12-09 S2 Run 1", Trend export, photos <i>~3 min [e]</i></li>
+<li>Turbo stopped: close GV1 and AV2 (AV1 stays closed); Stop MECH1</li>
+<li>Unscrew RF cable, loosen latch. Open Vent Valve → lid → Close Vent Valve. Remove W2 <i>~5 min [e]</i></li>
+<li>Lid down, valves closed, as found</li>
+</ul>
+
+<h2>8. MEASURE (F20, ~2:25; ~20 min [e])</h2><ul>
+<li><b>Fresh baseline, then W2 within 15 min</b>; Si reference; nine points in the same order</li>
+<li>Removed = Before − After per spot; mean of plan points #1, 2, 5, 6, 8</li>
+<li class="n">≥78 nm: event was the clear · 50–78: middle · 44–50: too close · &lt;44: not the clear</li>
+<li>Notes: T0, 0.5 mTorr, turbo start/NORMAL, 3e-4, 1e-4, leak-up, Run, spin-down, DC bias</li>
+</ul>
+</div></body></html>

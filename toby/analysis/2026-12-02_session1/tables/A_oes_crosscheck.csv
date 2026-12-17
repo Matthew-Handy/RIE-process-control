@@ -1,0 +1,13 @@
+check,result
+OES CSV rows found in trend export (all 12 channels equal to 0.005),856 of 856
+trend-sample step between consecutive OES CSV rows,{3: 855}
+OES CSV timestamp minus trend time label [s] (min / median / max),+0.019 / +0.019 / +0.022
+DATALOG rows (main scan) found in trend export,1284 of 1284
+trend-sample step between consecutive DATALOG rows,"{2: 1281, 1: 1, 3: 1}"
+DATALOG timestamp minus trend time label [s] (min / median / max),+0.10 / +0.30 / +0.70
+DATALOG phase slips (step not equal to 2 trend samples),11:36:17.7 (step 1); 11:36:18.7 (step 3)
+first / last trend sample,11:26:44.5 / 11:48:07.5
+first / last OES CSV row,11:26:44.519 / 11:48:07.019
+first / last fresh DATALOG OES row of the main scan,11:26:44.6 / 11:48:07.9
+H-beta column identical to CO-related2 column (both left at 179.8 nm),True
+"value x 7 is an integer (OES CSV, |7v - round(7v)| < 0.011)",100.0 % of cells
