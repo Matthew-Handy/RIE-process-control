@@ -7,8 +7,8 @@ both gas flows up by ~20 %. Nobody has recorded the controller settings or knows
 their units. This script pulls out the part of the log you need and stops there.
 The model fitting is yours.
 
-Run:     python scripts/pid_starter.py
-Writes:  output/pid_window_session1.csv   (one row per second while the PID was on)
+Run:     python matthew/scripts/pid_starter.py
+Writes:  matthew/output/pid_window_session1.csv   (one row per second while the PID was on)
          output/pid_window_session1.png
 
 Things to know about the data:
@@ -21,6 +21,7 @@ Things to know about the data:
   * PRES2 is good to roughly 1 mTorr at this pressure and jumps by ~0.6 mTorr when the
     RF matching network is busy. The controller sees those jumps too.
 """
+import sys
 from pathlib import Path
 
 import matplotlib
@@ -29,10 +30,11 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "tools"))
 from plasmicon_io import load_datalog, on_periods
 
 HERE = Path(__file__).resolve().parent
-DATA = HERE.parent / "data"
+DATA = HERE.parents[1] / "data"
 OUT = HERE.parent / "output"
 OUT.mkdir(exist_ok=True)
 
