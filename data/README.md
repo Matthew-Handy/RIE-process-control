@@ -15,7 +15,8 @@ Raw files are as they came off the tool. All times are the tool PC clock.
 - `photos/`
 
 ## session3_2026-12-16 (aborted before the etch)
-- `photos/`: data log channel list, PID settings window, recipe, substrate settings
+- `photos/`: data log channel list, recipe, substrate settings
+- `photos/pid_config_window_1425.jpg`: PID settings window (Gain 10, Ti 2 s, Td 1 s, Deadband 1.0E-3 Torr, MFC01 and MFC04)
 
 ## last_quarter_FALL_2026
 Last quarter's OES data. Different recipe and setup. See its README.

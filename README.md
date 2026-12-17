@@ -12,7 +12,8 @@ Shared data and work for the RIE in M138.
 | Matthew's work (PID / pressure control) | [matthew/](matthew/README.md) |
 | Toby's work (OES endpoint detection) | [toby/](toby/README.md) |
 | Loaders for the tool's file formats | [tools/](tools) |
-| Manuals, SOP Rev 5, the starter brief | [reference/](reference) |
+| Project brief (start here), manuals, SOP Rev 5 | [reference/](reference) |
+| Papers, patents and pages we have cited | [reference/sources/](reference/sources/README.md) |
 
 ## Run something
 
