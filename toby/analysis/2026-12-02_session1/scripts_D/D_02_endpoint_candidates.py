@@ -12,7 +12,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-OUT = r"C:/Users/lingtg/Desktop/NE490 RIE/2026_Winter_Directed_Study/analysis/2026-12-02_session1"
+OUT = r"<project>/2026_Winter_Directed_Study/analysis/2026-12-02_session1"
 TD, FD = OUT + "/tables_D", OUT + "/figures_D"
 d = pd.read_csv(OUT + "/tables/A_oes_trend_0p5s.csv")
 d = d[(d.t_since_icp_on_s >= 1) & (d.t_since_icp_on_s <= 828)].reset_index(drop=True)

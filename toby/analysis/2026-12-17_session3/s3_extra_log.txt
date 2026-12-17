@@ -1,0 +1,75 @@
+######## EXTRA CHECKS ########
+S1 ICP-on in OES trend clock: 2026-12-02 11:32:01.500000
+
+== S1 ramp re-fit (same model, window 150-290 s; bounds start 160-220, end 200-280) ==
+  S1 703.4: ramp 187.9 -> 220.8 s (mid 204.4, 33.0 s long), step -22.2 %
+  S1 685.3: ramp 188.1 -> 224.2 s (mid 206.1, 36.1 s long), step -18.8 %
+  S1 387.2: ramp 192.6 -> 229.4 s (mid 211.0, 36.9 s long), step +65.0 %
+  S1 336.9: ramp 191.6 -> 206.4 s (mid 199.0, 14.8 s long), step +10.7 %
+  S1 439.4: ramp 191.3 -> 202.8 s (mid 197.0, 11.6 s long), step +12.8 %
+  S1 706.9: ramp 199.0 -> 227.5 s (mid 213.2, 28.5 s long), step -3.7 %
+  S1 750.6: ramp 212.0 -> 225.5 s (mid 218.7, 13.5 s long), step -1.7 %
+  S1 387/703: ramp 191.9 -> 229.1, step +115.9 %
+  S3 387/703: ramp 102.9 -> 134.8, step +99.4 %
+  S3 387/451: ramp 104.3 -> 137.2, step +87.4 %
+
+== Onset of the S3 change: first time the 5 s trailing mean leaves the 60-90 s straight-line trend by >4 SD of the residuals (and stays 10 s) ==
+  387.2: onset 98.0 s (trend slope +1.4 %/min before)
+  703.4: onset 109.0 s (trend slope -7.6 %/min before)
+  685.3: onset 109.5 s (trend slope -5.5 %/min before)
+  451.0: onset 123.0 s (trend slope -9.9 %/min before)
+  336.9: onset 104.5 s (trend slope +11.0 %/min before)
+  387/703: onset 101.0 s (trend slope +8.9 %/min before)
+
+== The same for S1 (trend 150-185 s) ==
+  387.2: onset 195.0 s
+  703.4: onset 193.0 s
+  387/703: onset 193.0 s
+
+== Matched comparison, same wafer and recipe: S2 (no clear) vs S3, means over 105-118 s relative to each run's 60-75 s mean ==
+   ch    S2    S3
+387.2 -11.7  22.5
+703.4   2.4 -11.5
+685.3   4.4  -8.2
+451.0 -16.3  -5.8
+336.9  -3.0  15.8
+420.0 -17.4  -6.3
+439.4 -15.4   6.9
+750.6   0.2  -9.6
+706.9  -0.8  -9.5
+
+== Start-up: level at 3-8 s and 60-75 s (counts), S1 / S2 / S3 ==
+  750.6: S1 17200 -> 17288 | S2 30910 -> 22025 | S3 43244 -> 21395
+  706.9: S1 3274 -> 3032 | S2 5826 -> 3728 | S3 7613 -> 3574
+  420.0: S1 33851 -> 23889 | S2 52778 -> 30518 | S3 49981 -> 23405
+  451.0: S1 21 -> 32 | S2 30607 -> 11997 | S3 25045 -> 9360
+  703.4: S1 2604 -> 2445 | S2 3752 -> 2530 | S3 4014 -> 2341
+  387.2: S1 12166 -> 9627 | S2 10188 -> 6441 | S3 9904 -> 5375
+  336.9: S1 17521 -> 18521 | S2 8533 -> 8993 | S3 9849 -> 8484
+  656.5: S1 4411 -> 2975 | S2 5839 -> 2119 | S3 4964 -> 2165
+   time for 750.6 to fall to within 10 percent of its 80-90 s level: S2 49 s, S3 62 s
+
+== S2 pressure (graph export) for comparison ==
+  Pressure - Process Pressure: plasma mean 7.270e-03 sd 3.3e-04
+  S3 first 120 s of plasma: mean 8.42 mTorr sd 0.40
+  S1 first 228 s after ICP on: mean 8.67 mTorr sd 0.42
+
+== Rate arithmetic ==
+  W2 before today (9 Dec after-map): mean 76.6, min 69.1, max 84.5 nm; S2 removed mean 90.4 nm in 120-123 s -> 45.2 to 44.1 nm/min
+  S3 ramp fit 101-133 s: mean/mid 39.3 nm/min; thinnest/start 41.0; thickest/end 38.1; extreme pairings 31.2 to 50.2
+  S3 onset-to-flat 96-140 s: mean/mid 39.0 nm/min; thinnest/start 43.2; thickest/end 36.2; extreme pairings 29.6 to 52.8
+  S3 if the S2 rate (45.2 nm/min) held: mean clear at 102 s -> observed midpoint 117 s is 15 s late; = dead time, or a rate -13 % lower
+  W2 both runs: 167.0 nm in 120 + 117 s -> 42.3 nm/min average
+  S1 145.0 nm: clear midpoint 207.5 s -> 41.9 nm/min (ramp 189-226 s: 38.5 to 46.0)
+  S1 148.6 nm: clear midpoint 207.5 s -> 43.0 nm/min (ramp 189-226 s: 39.5 to 47.2)
+  S1 152.0 nm: clear midpoint 207.5 s -> 44.0 nm/min (ramp 189-226 s: 40.4 to 48.3)
+  time ratio S3/S1 midpoints 0.564; thickness ratio 0.516
+  ramp length / midpoint: S3 27 %, S1 18 %; W2 thickness spread (max-min)/mean 20 %
+  silicon exposure after local clear in S3: 167 to 199 s
+
+== Does a start-up delay shared by every run explain the 15 s? ==
+  dead time 0 s in both runs: S2 steady rate 45.2 nm/min -> S3 mean clear predicted at 101.7 s (observed 117)
+  dead time 10 s in both runs: S2 steady rate 49.3 nm/min -> S3 mean clear predicted at 103.2 s (observed 117)
+  dead time 15 s in both runs: S2 steady rate 51.7 nm/min -> S3 mean clear predicted at 104.0 s (observed 117)
+  dead time 20 s in both runs: S2 steady rate 54.2 nm/min -> S3 mean clear predicted at 104.7 s (observed 117)
+  line through S1 and S3 points: 47.7 nm/min, offset 20.7 s -> predicts S2 removal in 120 s = 78.9 nm (measured 90.4)

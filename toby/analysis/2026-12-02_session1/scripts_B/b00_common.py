@@ -8,7 +8,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-ROOT = Path(r"C:/Users/lingtg/Desktop/NE490 RIE")
+ROOT = Path(r"<project>")
 RAW = ROOT / "Session 1 12-2-26"
 OUT = ROOT / "2026_Winter_Directed_Study/analysis/2026-12-02_session1"
 TAB = OUT / "tables_B"

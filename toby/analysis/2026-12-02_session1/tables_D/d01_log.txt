@@ -1,6 +1,6 @@
-C:\Users\lingtg\Desktop\NE490 RIE\2026_Winter_Directed_Study\analysis\2026-12-02_session1\scripts_D\D_01_line_identification.py:60: OptimizeWarning: Covariance of the parameters could not be estimated
+<project>\2026_Winter_Directed_Study\analysis\2026-12-02_session1\scripts_D\D_01_line_identification.py:60: OptimizeWarning: Covariance of the parameters could not be estimated
   p, cov = curve_fit(gauss_lin, x, y, p0=p0, maxfev=20000)
-C:\Users\lingtg\Desktop\NE490 RIE\2026_Winter_Directed_Study\analysis\2026-12-02_session1\scripts_D\D_01_line_identification.py:60: OptimizeWarning: Covariance of the parameters could not be estimated
+<project>\2026_Winter_Directed_Study\analysis\2026-12-02_session1\scripts_D\D_01_line_identification.py:60: OptimizeWarning: Covariance of the parameters could not be estimated
   p, cov = curve_fit(gauss_lin, x, y, p0=p0, maxfev=20000)
 {
  "n_pixels": 3648,

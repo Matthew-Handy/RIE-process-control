@@ -16,7 +16,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-ROOT = r"C:/Users/lingtg/Desktop/NE490 RIE"
+ROOT = r"<project>"
 ARCH = ROOT + "/RIE_OES_SOP_Fall_Archive"
 OUT = ROOT + "/2026_Winter_Directed_Study/analysis/2026-12-02_session1"
 TD, FD = OUT + "/tables_D", OUT + "/figures_D"

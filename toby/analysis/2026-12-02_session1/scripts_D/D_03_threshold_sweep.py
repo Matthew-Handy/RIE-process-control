@@ -1,7 +1,7 @@
 """D_03: threshold sweep (z = 3, 5, 8) for the trend-deviation rule, and start-up excursions. Reuses D_02 definitions. Output: tables_D/D_trend_rule_threshold_sweep.csv. Run: python D_03_threshold_sweep.py"""
 import numpy as np, pandas as pd, sys
 sys.argv=['x']
-src=open(r"C:/Users/lingtg/Desktop/NE490 RIE/2026_Winter_Directed_Study/analysis/2026-12-02_session1/scripts_D/D_02_endpoint_candidates.py",encoding='utf-8').read()
+src=open(r"<project>/2026_Winter_Directed_Study/analysis/2026-12-02_session1/scripts_D/D_02_endpoint_candidates.py",encoding='utf-8').read()
 src=src.split("rows, lev_rows")[0]
 exec(src)
 out=[]
@@ -23,4 +23,4 @@ for name in ["(703.4+685.3)/(706.9+750.6)","703.4/750.6","685.3/750.6","703.4/70
     r["level_60s_vs_pre_pct"]=round(m(x,55,65)-pre,1); r["level_end_vs_post_pct"]=round(m(x,800,828)-m(x,226,256),1)
     out.append(r)
 o=pd.DataFrame(out); pd.set_option('display.width',250); print(o.to_string())
-o.to_csv(r"C:/Users/lingtg/Desktop/NE490 RIE/2026_Winter_Directed_Study/analysis/2026-12-02_session1/tables_D/D_trend_rule_threshold_sweep.csv",index=False)
+o.to_csv(r"<project>/2026_Winter_Directed_Study/analysis/2026-12-02_session1/tables_D/D_trend_rule_threshold_sweep.csv",index=False)

@@ -1,0 +1,131 @@
+== Signal levels: max rise of each candidate above its running minimum (arm 45 s, 5 s trailing mean), percent ==
+                 S1 trend  S1 disk  S2 disk  S3 trend  S3 disk
+signal                                                        
+387/703             124.0    126.0      1.3     138.6    139.6
+387/451               NaN      NaN     15.7     132.7    132.4
+703/706.9 (inv)      67.1     68.9      1.8      24.8     24.2
+387 raw              78.5     78.8      0.1      66.9     68.3
+1/703 raw            41.9     43.1      8.4      57.1     57.0
+750.6/451             NaN      NaN     28.0      23.5     23.3
+(S2 has no clear: its number is the largest false excursion. S1 has no 451 nm channel.)
+
+== Rule replay: START = +rise over running min held 5 s; DONE = START and <3 % change over last 10 s held 5 s ==
+         signal  rise_pct      run  start_flag_s  done_flag_s  start_minus_ramp_start  start_minus_ramp_end  done_minus_ramp_end
+        387/703      20.0 S1 trend         204.0        244.5                    15.0                 -22.0                 18.5
+        387/703      20.0  S1 disk         204.0        246.0                    15.0                 -22.0                 20.0
+        387/703      20.0  S2 disk           NaN          NaN                     NaN                   NaN                  NaN
+        387/703      20.0 S3 trend         112.5        154.5                    11.5                 -20.5                 21.5
+        387/703      20.0  S3 disk         114.0        153.0                    13.0                 -19.0                 20.0
+        387/703      30.0 S1 trend         207.5        244.5                    18.5                 -18.5                 18.5
+        387/703      30.0  S1 disk         207.0        246.0                    18.0                 -19.0                 20.0
+        387/703      30.0  S2 disk           NaN          NaN                     NaN                   NaN                  NaN
+        387/703      30.0 S3 trend         115.5        154.5                    14.5                 -17.5                 21.5
+        387/703      30.0  S3 disk         115.5        153.0                    14.5                 -17.5                 20.0
+        387/703      50.0 S1 trend         213.5        244.5                    24.5                 -12.5                 18.5
+        387/703      50.0  S1 disk         213.0        246.0                    24.0                 -13.0                 20.0
+        387/703      50.0  S2 disk           NaN          NaN                     NaN                   NaN                  NaN
+        387/703      50.0 S3 trend         120.0        154.5                    19.0                 -13.0                 21.5
+        387/703      50.0  S3 disk         120.0        153.0                    19.0                 -13.0                 20.0
+        387 raw      20.0 S1 trend         205.5        242.5                    16.5                 -20.5                 16.5
+        387 raw      20.0  S1 disk         205.5        243.0                    16.5                 -20.5                 17.0
+        387 raw      20.0  S2 disk           NaN          NaN                     NaN                   NaN                  NaN
+        387 raw      20.0 S3 trend         118.0        149.0                    17.0                 -15.0                 16.0
+        387 raw      20.0  S3 disk         118.5        150.0                    17.5                 -14.5                 17.0
+        387 raw      30.0 S1 trend         211.0        242.5                    22.0                 -15.0                 16.5
+        387 raw      30.0  S1 disk         210.0        243.0                    21.0                 -16.0                 17.0
+        387 raw      30.0  S2 disk           NaN          NaN                     NaN                   NaN                  NaN
+        387 raw      30.0 S3 trend         122.0        149.0                    21.0                 -11.0                 16.0
+        387 raw      30.0  S3 disk         121.5        150.0                    20.5                 -11.5                 17.0
+703/706.9 (inv)       8.0 S1 trend         202.5        239.0                    13.5                 -23.5                 13.0
+703/706.9 (inv)       8.0  S1 disk         201.0        240.0                    12.0                 -25.0                 14.0
+703/706.9 (inv)       8.0  S2 disk           NaN          NaN                     NaN                   NaN                  NaN
+703/706.9 (inv)       8.0 S3 trend         118.5        136.0                    17.5                 -14.5                  3.0
+703/706.9 (inv)       8.0  S3 disk         118.5        147.0                    17.5                 -14.5                 14.0
+703/706.9 (inv)      12.0 S1 trend         205.5        239.0                    16.5                 -20.5                 13.0
+703/706.9 (inv)      12.0  S1 disk         204.0        240.0                    15.0                 -22.0                 14.0
+703/706.9 (inv)      12.0  S2 disk           NaN          NaN                     NaN                   NaN                  NaN
+703/706.9 (inv)      12.0 S3 trend         123.0        136.0                    22.0                 -10.0                  3.0
+703/706.9 (inv)      12.0  S3 disk         124.5        147.0                    23.5                  -8.5                 14.0
+        387/451      30.0  S2 disk           NaN          NaN                     NaN                   NaN                  NaN
+        387/451      30.0 S3 trend         116.5        156.5                    15.5                 -16.5                 23.5
+        387/451      30.0  S3 disk         117.0        156.0                    16.0                 -16.0                 23.0
+      750.6/451       8.0  S2 disk          79.5          NaN                     NaN                   NaN                  NaN
+      750.6/451       8.0 S3 trend         132.0        149.5                    31.0                  -1.0                 16.5
+      750.6/451       8.0  S3 disk         132.0        150.0                    31.0                  -1.0                 17.0
+
+== Sensitivity of the proposed rule (387/703): arm time x smoothing x rise; START flag time (s) ==
+ arm  smooth  rise  S1 disk S2 disk  S3 disk
+  20       3   0.2    201.0    None    108.0
+  20       3   0.2    202.5    None    111.0
+  20       3   0.3    207.0    None    114.0
+  20       3   0.4    210.0    None    117.0
+  20       3   0.5    213.0    None    118.5
+  20       5   0.2    202.5    None    108.0
+  20       5   0.2    204.0    None    112.5
+  20       5   0.3    207.0    None    115.5
+  20       5   0.4    210.0    None    117.0
+  20       5   0.5    213.0    None    120.0
+  20      10   0.2    205.5    None    111.0
+  20      10   0.2    207.0    None    114.0
+  20      10   0.3    210.0    None    118.5
+  20      10   0.4    213.0    None    120.0
+  20      10   0.5    216.0    None    123.0
+  30       3   0.2    201.0    None    108.0
+  30       3   0.2    202.5    None    111.0
+  30       3   0.3    207.0    None    114.0
+  30       3   0.4    210.0    None    117.0
+  30       3   0.5    213.0    None    118.5
+  30       5   0.2    202.5    None    108.0
+  30       5   0.2    204.0    None    112.5
+  30       5   0.3    207.0    None    115.5
+  30       5   0.4    210.0    None    117.0
+  30       5   0.5    213.0    None    120.0
+  30      10   0.2    205.5    None    111.0
+  30      10   0.2    207.0    None    114.0
+  30      10   0.3    210.0    None    118.5
+  30      10   0.4    213.0    None    120.0
+  30      10   0.5    216.0    None    123.0
+  45       3   0.2    201.0    None    111.0
+  45       3   0.2    202.5    None    112.5
+  45       3   0.3    207.0    None    115.5
+  45       3   0.4    210.0    None    118.5
+  45       3   0.5    213.0    None    120.0
+  45       5   0.2    202.5    None    111.0
+  45       5   0.2    204.0    None    114.0
+  45       5   0.3    207.0    None    115.5
+  45       5   0.4    210.0    None    118.5
+  45       5   0.5    213.0    None    120.0
+  45      10   0.2    205.5    None    112.5
+  45      10   0.2    207.0    None    115.5
+  45      10   0.3    210.0    None    118.5
+  45      10   0.4    213.0    None    121.5
+  45      10   0.5    216.0    None    123.0
+  60       3   0.2    201.0    None    112.5
+  60       3   0.2    202.5    None    114.0
+  60       3   0.3    207.0    None    117.0
+  60       3   0.4    210.0    None    118.5
+  60       3   0.5    213.0    None    121.5
+  60       5   0.2    202.5    None    114.0
+  60       5   0.2    204.0    None    114.0
+  60       5   0.3    207.0    None    117.0
+  60       5   0.4    210.0    None    120.0
+  60       5   0.5    213.0    None    121.5
+  60      10   0.2    205.5    None    115.5
+  60      10   0.2    207.0    None    117.0
+  60      10   0.3    210.0    None    120.0
+  60      10   0.4    213.0    None    123.0
+  60      10   0.5    216.0    None    124.5
+
+== Pre-event wander of 387/703 (5 s trailing mean): max rise above running min BEFORE the ramp start (arm 20/45 s) ==
+  S1 trend, arm 20: 3.4 %
+  S1 trend, arm 45: 3.4 %
+  S1 disk, arm 20: 3.4 %
+  S1 disk, arm 45: 3.4 %
+  S2 disk, arm 20: 7.1 %
+  S2 disk, arm 45: 1.3 %
+  S3 trend, arm 20: 12.2 %
+  S3 trend, arm 45: 10.2 %
+  S3 disk, arm 20: 13.2 %
+  S3 disk, arm 45: 10.9 %
+
+== S1 bias-only phase check (before ICP on) is outside the rule: arming is counted from ICP on. ==

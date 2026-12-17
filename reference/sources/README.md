@@ -117,3 +117,7 @@ What we have cited or used to check something. Links only: most of these are cop
 | Coburn and Chen, J. Appl. Phys. 51, 3134 (1980), [doi:10.1063/1.328060](https://doi.org/10.1063/1.328060) | F/Ar actinometry. Not opened; content taken from a review |
 | "2024 RIE with OES" (lab document) | Earlier work on this tool, not uploaded |
 | Agarwal and Kushner 2008; Klimecky et al. | Chamber-wall studies, cited second-hand, not re-checked |
+
+## Added 2026-12-17
+
+The Session 3 analysis has its own source table with read depth: [S3_ANALYSIS](../../toby/analysis/2026-12-17_session3/S3_ANALYSIS.md).

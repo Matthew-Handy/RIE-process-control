@@ -3,10 +3,10 @@
 Date: 2026-12-01. Tool: Plasmionique FLRIE300-C, PLASMICON + OES Capture (MiNDs M138).
 Nothing here has been tried on the tool yet. Every answer comes from the manuals and last quarter's data files; each one has a short in-lab test to settle it.
 
-Paths below are relative to `C:/Users/lingtg/Desktop/NE490 RIE/RIE_OES_SOP_Fall_Archive/` (read-only).
+Paths below are relative to `<project>/RIE_OES_SOP_Fall_Archive/` (read-only).
 - OES manual = `Lab 3/analysis_generated/OES_Capture_Manual_utf8.txt` (2014 edition)
 - RIE manual = `Lab 3/analysis_generated/FLRIE300C_Manual_utf8.txt`
-- SOP = Rev 5, `C:/Users/lingtg/Desktop/NE490 RIE/FLRIE300C_SOP_2026 (1).docx` (line numbers refer to its extracted text)
+- SOP = Rev 5, `<project>/FLRIE300C_SOP_2026 (1).docx` (line numbers refer to its extracted text)
 
 ## Short answers
 

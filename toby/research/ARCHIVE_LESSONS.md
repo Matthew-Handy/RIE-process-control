@@ -2,7 +2,7 @@
 
 Written 2026-12-01 for the Winter directed study. Nothing in `RIE_OES_SOP_Fall_Archive/` was changed to produce this file.
 
-`ARCHIVE/` below means `C:/Users/lingtg/Desktop/NE490 RIE/RIE_OES_SOP_Fall_Archive/` (read-only).
+`ARCHIVE/` below means `<project>/RIE_OES_SOP_Fall_Archive/` (read-only).
 
 ## How to read the tags
 

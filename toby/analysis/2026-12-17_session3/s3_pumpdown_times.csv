@@ -1,0 +1,16 @@
+gauge,level_Torr,2026-12-02,2026-12-16
+PRES1 (turbo),0.001,36.6,77.2
+PRES1 (turbo),0.0005,38.9,78.2
+PRES1 (turbo),0.0003,42.5,80.7
+PRES1 (turbo),0.0002,46.9,
+PRES1 (turbo),0.0001,61.1,
+PRES2 on MECH1 only,1.0,0.6,0.6
+PRES2 on MECH1 only,0.1,0.9,0.9
+PRES2 on MECH1 only,0.02,2.0,1.9
+PRES2 on MECH1 only,0.01,3.3,4.2
+PRES2 on MECH1 only,0.005,10.1,14.9
+PRES2 on MECH1 only,0.003,16.5,22.7
+PRES2 on MECH1 only,0.0025,18.6,27.7
+PRES2 on MECH1 only,0.002,21.5,42.8
+PRES2 on MECH1 only,0.0015,24.8,
+PRES2 on MECH1 only,0.001,28.0,

@@ -8,8 +8,8 @@ import sys, os, hashlib
 import numpy as np
 import pandas as pd
 
-RAW_DEFAULT = r"C:/Users/lingtg/Desktop/NE490 RIE/Session 1 12-2-26"
-OUT_DEFAULT = r"C:/Users/lingtg/Desktop/NE490 RIE/2026_Winter_Directed_Study/analysis/2026-12-02_session1"
+RAW_DEFAULT = r"<project>/Session 1 12-2-26"
+OUT_DEFAULT = r"<project>/2026_Winter_Directed_Study/analysis/2026-12-02_session1"
 
 # stale label -> real wavelength (nm), from the OES CSV header itself
 STALE2WL = {

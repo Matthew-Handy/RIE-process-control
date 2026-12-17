@@ -2,7 +2,7 @@
 
 Written 2026-12-01. Audience: you, before the first Winter session. Plain language on purpose.
 
-`ARCHIVE/` means `C:/Users/lingtg/Desktop/NE490 RIE/RIE_OES_SOP_Fall_Archive/` (read-only).
+`ARCHIVE/` means `<project>/RIE_OES_SOP_Fall_Archive/` (read-only).
 
 ## 0. How much to trust this review
 

@@ -9,7 +9,7 @@ from pptx.enum.shapes import MSO_SHAPE
 from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-TEMPLATE = r"C:\Users\lingtg\Downloads\OE 416 - Template - Individual Design Review.pptx"
+TEMPLATE = r"<home>\Downloads\OE 416 - Template - Individual Design Review.pptx"
 OUT = os.path.join(HERE, "Week02_2026-12-09.pptx")
 FIG = os.path.join(HERE, "week02_figs")
 RED = RGBColor(0xB5, 0x09, 0x38); K = RGBColor(0x17, 0x17, 0x17); G = RGBColor(0x66, 0x66, 0x66)
